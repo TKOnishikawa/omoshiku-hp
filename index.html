@@ -1835,6 +1835,15 @@ body.hide-kari .m-kari{display:none}
   .hero .hero-sub br{display:none}
 }
 
+/* ===== 支援の領域の柱: 縦を短く ===== */
+@media (min-width:761px){
+  .mk .m-col{min-height:clamp(400px,54vh,500px)}
+  .mk .m-col .m-one{min-height:0;margin-bottom:20px}
+}
+@media (max-width:760px){
+  .mk .m-col-in{padding-top:84px}
+}
+
 /* 本番: 仮の印は表示しない */
 .mk .m-kari{display:none!important}
 </style>
@@ -2076,13 +2085,13 @@ body.hide-kari .m-kari{display:none}
 </div>
   <div class="m-cols4" data-rvg>
     <article class="m-col"><img src="img/svc-keiei.jpg" alt="" loading="lazy" onerror="this.remove()"><div class="m-col-in"><span class="m-ol"></span><p class="m-en">Management</p><h3>経営支援</h3><p class="m-one">数字を見て、次の一手をその週のうちに決めたい社長に。</p>
-      <a class="m-lk" href="#svc-keiei">経営支援を詳しく見る<i>→</i></a><a class="m-lk" href="#svc-keiei">経営コクピット（3日間）<i>→</i></a><a class="m-lk" href="#svc-keiei">データ活用の支援<i>→</i></a></div></article>
+      <a class="m-lk" href="#svc-keiei">経営支援を詳しく見る<i>→</i></a></div></article>
     <article class="m-col"><img src="img/svc-ai.jpg" alt="" loading="lazy" onerror="this.remove()"><div class="m-col-in"><span class="m-ol"></span><p class="m-en">AI &amp; Operations</p><h3>生成AIを活用した<br>業務改善</h3><p class="m-one">入力と転記に追われ、考える時間が取れない会社に。</p>
-      <a class="m-lk" href="#svc-ai">業務改善を詳しく見る<i>→</i></a><a class="m-lk" href="#svc-ai">事務の仕事での使いどころ<i>→</i></a><a class="m-lk" href="#svc-ai">よくある失敗と、正しい順番<i>→</i></a></div></article>
+      <a class="m-lk" href="#svc-ai">業務改善を詳しく見る<i>→</i></a></div></article>
     <article class="m-col"><img src="img/svc-sales.jpg" alt="" loading="lazy" onerror="this.remove()"><div class="m-col-in"><span class="m-ol"></span><p class="m-en">Sales</p><h3>営業強化支援</h3><p class="m-one">売れる人のやり方を、チーム全員のものにしたい会社に。</p>
-      <a class="m-lk" href="#contact">まず相談する<i>→</i></a><a class="m-lk" href="#sol-sales-efficiency">営業とお客様の管理を楽にする<i>→</i></a><a class="m-lk m-soon" href="#contact">詳しいページ（準備中）</a></div></article>
+      <a class="m-lk" href="#contact">まず相談する<i>→</i></a></div></article>
     <article class="m-col"><img src="img/svc-ec.jpg" alt="" loading="lazy" onerror="this.remove()"><div class="m-col-in"><span class="m-ol"></span><p class="m-en">Customer LTV</p><h3>顧客のLTV<br>最大化支援</h3><p class="m-one">新規は取れるのに、2回目・3回目が続かないECに。</p>
-      <a class="m-lk" href="#svc-ec">LTV最大化を詳しく見る<i>→</i></a><a class="m-lk" href="#svc-ec">2回目の購入が増えた時の試算<i>→</i></a><a class="m-lk" href="#sol-customer-engagement">お客様との接点を強くする<i>→</i></a></div></article>
+      <a class="m-lk" href="#svc-ec">LTV最大化を詳しく見る<i>→</i></a></div></article>
   </div>
 </section>
 
@@ -2261,19 +2270,6 @@ body.hide-kari .m-kari{display:none}
     <dl class="m-facts"><div><dt>Cockpit</dt><dd>3<small>日間</small></dd><dd class="m-j">数字の画面と、次の一手まで</dd></div><div><dt>Weekly</dt><dd>毎週</dd><dd class="m-j">数字を見て決める場</dd></div><div><dt>Hand over</dt><dd>すべて</dd><dd class="m-j">画面・定義・記録をお渡し</dd></div></dl>
   </div>
 </section>
-<section class="m-sec"><div class="m-wrap">
-  <p class="m-eye">Check</p><h2>こんな経営になっていませんか</h2>
-  <div class="m-types">
-    <div><b>月次待ち型</b><p>数字が出るのは月に1回。悪くなったと分かるのは、翌月の半ば。打てる手が残っていない。</p></div>
-    <div><b>どんぶり型</b><p>見えるのは全社の合計だけ。どの商品、どのお客様でもうかっているのかは、聞かれても答えられない。</p></div>
-    <div><b>社長ハブ型</b><p>すべての判断が社長を通る。社長が出張すると、決まることが止まる。</p></div>
-    <div><b>声の大きい順型</b><p>会議は、数字ではなく声の大きさで決まる。翌月、同じ話をもう一度している。</p></div>
-    <div><b>Excel職人型</b><p>集計を作れるのは1人だけ。その人が休むと、会議の資料が出てこない。</p></div>
-    <div><b>打ちっぱなし型</b><p>施策は打つが、効いたかどうかを測っていない。続けるか、やめるかを決められない。</p></div>
-  </div>
-  <p class="m-note">どれか1つだけ、という会社は少なく、たいてい2つ3つが重なっています。<span class="m-kari">仮</span></p>
-</div></section>
-
 <section class="m-sec m-dark"><div class="m-wrap">
   <p class="m-eye">Why</p><h2>なぜ、数字は遅れるのか</h2>
   <div class="m-loops">
@@ -2947,10 +2943,14 @@ body.hide-kari .m-kari{display:none}
   // 画面の切り替え: #svc-keiei や #sol-xxx は下層ページ、それ以外はトップ
   var mainEl=$('#top'),pages=$$('.m-pg');
   function route(first,hx){
-    var h=(typeof hx==='string'?hx:(location.hash||'')).replace('#',''),pg=h?document.getElementById('pg-'+h):null;
+    var h=(typeof hx==='string'?hx:(location.hash||'')).replace('#',''),pg=h?document.getElementById('pg-'+h):null,inner=null;
+    if(!pg&&h){var el0=document.getElementById(h),host=el0&&el0.closest?el0.closest('.m-pg'):null;if(host){pg=host;inner=el0}}
     pages.forEach(function(p){p.hidden=(p!==pg)});
     mainEl.hidden=!!pg;
-    if(pg){window.scrollTo({top:0,left:0,behavior:'instant'})}
+    if(pg){
+      window.scrollTo({top:0,left:0,behavior:'instant'});
+      if(inner){var goIn=function(){var nh0=(document.querySelector('header.nav')||{}).offsetHeight||0;window.scrollTo({top:Math.max(0,inner.getBoundingClientRect().top+window.pageYOffset-nh0-6),left:0,behavior:'instant'})};setTimeout(goIn,60);setTimeout(goIn,420)}
+    }
     else{
       if(window.ScrollTrigger&&!first){ScrollTrigger.refresh()}
       var t=h?document.getElementById(h):null;
