@@ -1601,9 +1601,6 @@ body.hide-kari .m-kari{display:none}
   .nav.open .wrap>nav a:last-child{border-bottom:0}
 }
 
-/* 本番: 仮の印は表示しない */
-.mk .m-kari{display:none!important}
-
 /* ===== 冒頭: ご相談の多いテーマ ===== */
 .hero .hero-mid{word-break:auto-phrase;line-break:strict}
 .hero .hero-themes{margin-top:clamp(26px,3.2vw,40px);padding-top:18px;border-top:1px solid rgba(255,255,255,.12);max-width:860px}
@@ -1650,6 +1647,13 @@ body.hide-kari .m-kari{display:none}
 @media (max-width:640px){.hero .hero-themes ul{flex-direction:initial;gap:10px}.hero .hero-themes a{font-size:13.5px;padding:12px 10px 12px 12px;gap:10px}.hero .ht-ico{width:32px;height:32px}.hero .ht-arw{display:none}}
 @media (prefers-reduced-motion:reduce){.hero .hero-themes a,.hero .ht-arw,.hero .ht-ico{transition:none}}
 
+/* ===== プロフィールの写真: 前の版と同じ入れ方（切り抜き＋後ろの光＋足元の影） ===== */
+.prof-photo.prof-cut{position:relative;background:none;border-radius:0;overflow:visible;aspect-ratio:262/300;max-width:340px;width:100%;margin-inline:auto;display:flex;align-items:flex-end;justify-content:center}
+.prof-photo.prof-cut::before{content:"";position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);width:91%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(255,110,20,.32) 0%,rgba(245,58,22,.10) 42%,transparent 68%);z-index:0}
+.prof-photo.prof-cut::after{content:"";position:absolute;left:50%;bottom:1.4%;transform:translateX(-50%);width:69%;height:7.4%;border-radius:50%;background:rgba(0,0,0,.45);filter:blur(12px);z-index:0}
+.prof-photo.prof-cut img{position:relative;z-index:1;width:90%;height:auto;object-fit:contain;object-position:center;border:none;border-radius:0;filter:grayscale(.28) sepia(.16) saturate(1.32) brightness(1.07) contrast(1.02) drop-shadow(0 14px 24px rgba(0,0,0,.5))}
+@media (max-width:900px){.cred.sec.cred-prof .prof-photo.prof-cut{max-width:230px;width:230px;aspect-ratio:262/300}}
+
 /* ===== 冒頭のカード: 画像のアイコン ===== */
 .hero .ht-ico.ht-img{width:46px;height:46px;border-radius:0;background:none}
 .hero .ht-ico.ht-img img{display:block;width:100%;height:100%;object-fit:contain;transition:transform .35s}
@@ -1657,13 +1661,6 @@ body.hide-kari .m-kari{display:none}
 .hero .hero-themes a:hover .ht-ico.ht-img img{transform:scale(1.1) rotate(-4deg)}
 @media (max-width:640px){.hero .ht-ico.ht-img{width:38px;height:38px}}
 @media (prefers-reduced-motion:reduce){.hero .ht-ico.ht-img img{transition:none}}
-
-/* ===== プロフィールの写真: 前の版と同じ入れ方（切り抜き＋後ろの光＋足元の影） ===== */
-.prof-photo.prof-cut{position:relative;background:none;border-radius:0;overflow:visible;aspect-ratio:262/300;max-width:340px;width:100%;margin-inline:auto;display:flex;align-items:flex-end;justify-content:center}
-.prof-photo.prof-cut::before{content:"";position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);width:91%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(255,110,20,.32) 0%,rgba(245,58,22,.10) 42%,transparent 68%);z-index:0}
-.prof-photo.prof-cut::after{content:"";position:absolute;left:50%;bottom:1.4%;transform:translateX(-50%);width:69%;height:7.4%;border-radius:50%;background:rgba(0,0,0,.45);filter:blur(12px);z-index:0}
-.prof-photo.prof-cut img{position:relative;z-index:1;width:90%;height:auto;object-fit:contain;object-position:center;border:none;border-radius:0;filter:grayscale(.28) sepia(.16) saturate(1.32) brightness(1.07) contrast(1.02) drop-shadow(0 14px 24px rgba(0,0,0,.5))}
-@media (max-width:900px){.cred.sec.cred-prof .prof-photo.prof-cut{max-width:230px;width:230px;aspect-ratio:262/300}}
 
 /* ===== 2つの文: スマホでは読点の後で改行する ===== */
 @media (max-width:760px){
@@ -1695,6 +1692,142 @@ body.hide-kari .m-kari{display:none}
 .o8.o8-light .pb-lead .nw{display:inline-block}
 .o8.o8-light .pb-logo{display:inline-block;margin-top:clamp(20px,2.6vw,30px);background:#0a0a14;border-radius:22px;padding:clamp(20px,2.6vw,30px) clamp(30px,5vw,64px);box-shadow:0 24px 50px -30px rgba(10,10,20,.7)}
 .o8.o8-light .pb-logo img{display:block;height:clamp(52px,7vw,88px);width:auto}
+
+/* ===== 冒頭: ボタンと、相談で手に入る物 ===== */
+.hero .hero-cta{display:flex;align-items:center;flex-wrap:wrap;gap:22px 34px;margin-top:clamp(30px,3.6vw,44px)}
+.hero .hero-btn{min-height:68px;padding:0 44px;font-size:19px;letter-spacing:.04em;gap:12px;box-shadow:0 18px 44px rgba(255,90,31,.42)}
+.hero .hero-btn .arw{font-size:1.15em;transition:transform .25s}
+.hero .hero-btn:hover .arw{transform:translateX(5px)}
+.hero .hero-assure{padding-left:30px;border-left:1px solid rgba(255,255,255,.16)}
+.hero .ha-main{font-size:15.5px;line-height:1.75;color:var(--text);margin:0}
+.hero .ha-main b{color:#ffa867;font-weight:700}
+.hero .ha-list{list-style:none;margin:9px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:4px 18px}
+.hero .ha-list li{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--text-dim)}
+.hero .ha-list svg{width:14px;height:14px;color:#ff8a3d;flex:none}
+@media (max-width:760px){
+  .hero .hero-cta{flex-direction:column;align-items:stretch;gap:18px}
+  .hero .hero-btn{width:100%;min-height:62px;font-size:18px;padding:0 20px}
+  .hero .hero-assure{padding-left:0;border-left:0;text-align:center}
+  .hero .ha-main{font-size:14.5px}
+  .hero .ha-list{justify-content:center;gap:4px 14px}
+  .hero .ha-list li{font-size:12.5px}
+}
+
+/* ===== スマホの幅での見直し ===== */
+.nwx{display:inline-block}
+.hero .ha-s{display:none}
+@media (max-width:760px){
+  /* 冒頭: 条件の3つを1行に */
+  .hero .ha-l{display:none}
+  .hero .ha-s{display:inline}
+  .hero .ha-list{flex-wrap:nowrap;gap:0 12px}
+  .hero .ha-list li{font-size:12px;white-space:nowrap}
+  /* 失敗する理由: イラストを小さくして、カードの縦を詰める */
+  .o8.o8-light .pcard{padding:22px 18px 20px;gap:8px}
+  .o8.o8-light .pcard-ill{width:150px;margin:0 auto}
+  .o8.o8-light .pcard-title{font-size:1.02rem}
+  .o8.o8-light .pcard-desc{font-size:.86rem;line-height:1.75}
+  /* 支援の領域: 写真の柱の縦を詰める */
+  .mk .m-col{min-height:0}
+  .mk .m-col-in{padding:120px 18px 18px}
+  .mk .m-col h3{font-size:22px;margin:4px 0 6px}
+  .mk .m-col .m-one{margin-bottom:12px}
+  .mk .m-col-in a.m-lk:nth-of-type(n+2){display:none}
+  /* 課題から探す: 説明と、状況の3つ目以降はページの中で読む */
+  .mk .sx{padding:18px 18px 16px;gap:8px}
+  .mk .sx-sum{display:none}
+  .mk .sx-list span:nth-child(n+3){display:none}
+  .mk .sx-iss{padding-top:10px}
+  .mk .sx-head svg{margin-top:22px}
+  .mk .sx-arw{right:14px;top:14px;width:32px;height:32px}
+  .mk .sx-head{padding-right:40px}
+}
+
+/* ===== ロゴ: 明るい地の版（枠なし。白い地は背景になじませる） ===== */
+.o8.o8-light .pb-logo.pb-light{display:block;background:none;box-shadow:none;border-radius:0;padding:0;margin-top:clamp(14px,2vw,24px)}
+.o8.o8-light .pb-logo.pb-light img{display:block;margin:0 auto;height:auto;width:min(100%,clamp(280px,44vw,560px));mix-blend-mode:multiply;filter:brightness(1.02)}
+
+/* ===== 目で分かる作り 1: 冒頭 ===== */
+.hero .hero-face{float:right;width:clamp(200px,23vw,310px);aspect-ratio:1;margin:0 0 18px clamp(20px,3vw,44px);border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffb347,#ff6e16 55%,#f53a16);border:4px solid #f3efe9;box-shadow:10px 10px 0 rgba(255,110,22,.28),0 30px 60px -20px rgba(255,90,31,.55);overflow:hidden;position:relative;shape-outside:circle(50%)}
+.hero .hero-face img{position:absolute;left:50%;top:6%;width:96%;height:auto;transform:translateX(-50%);filter:saturate(1.05) contrast(1.02) drop-shadow(0 8px 14px rgba(0,0,0,.3))}
+.hero h1{line-height:1.2}
+.hero h1 .h1-s{display:inline-block;font-size:.5em;font-weight:800;letter-spacing:.04em;color:var(--text);line-height:1.5}
+.hero h1 .h1-l{display:inline-block;font-size:1.16em;letter-spacing:0;line-height:1.15;margin-top:.06em;white-space:nowrap}
+.hero .hero-mid{display:inline-block;background:#fff;color:#151826;border:2.5px solid #151826;border-left:2.5px solid #151826;border-radius:14px;padding:10px 22px;font-weight:900;transform:rotate(-1.6deg);box-shadow:6px 6px 0 #ff6e16;margin-top:clamp(18px,2.2vw,28px)}
+.hero .hero-sub{margin-top:clamp(20px,2.4vw,30px)}
+.hero .hero-themes{clear:both}
+@media (max-width:760px){
+  .hero .hero-face{width:104px;margin:2px 0 6px 10px;border-width:3px;box-shadow:5px 5px 0 rgba(255,110,22,.3)}
+  .hero h1 .h1-s{font-size:.56em;display:inline}
+  .hero h1 .h1-l{font-size:1.2em;white-space:normal;display:inline}
+  .hero .hero-mid{font-size:17px;padding:9px 14px;box-shadow:5px 5px 0 #ff6e16}
+}
+/* ===== 目で分かる作り 1: 英字の印を札の形に ===== */
+.label,.o8 .section-label,.mk .sx-eye,.apx .apx-eye{display:inline-block;border-radius:999px;padding:6px 16px;font-size:11.5px;font-weight:700;letter-spacing:.2em;line-height:1.4;text-transform:uppercase}
+.label{background:rgba(255,110,22,.14);border:1px solid rgba(255,122,24,.5);color:#ffa867}
+.cred.sec.cred-top .label{background:#151826;border-color:#151826;color:#fff}
+.o8 .section-label{background:rgba(255,110,22,.14);border:1px solid rgba(255,122,24,.5);color:#ffa867;margin:0 0 14px}
+.o8.o8-light .section-label{background:#151826;border-color:#151826;color:#fff}
+.mk .sx-eye{background:#151826;color:#fff}
+.apx .apx-eye{background:rgba(255,110,22,.12);border:1px solid rgba(226,86,14,.45);color:#c94a10}
+.mk .m-eye{display:inline-flex;border-radius:999px;padding:6px 16px;font-size:11.5px;font-weight:700;letter-spacing:.2em;background:rgba(255,110,22,.14);border:1px solid rgba(255,122,24,.5);color:#ffa867;gap:0}
+.mk .m-eye::before{display:none}
+.mk.mk-light .m-eye{background:#151826;border-color:#151826;color:#fff}
+
+/* ===== 課題のカード: 立体のアイコン ===== */
+.mk .sx-head{gap:14px;align-items:center}
+.mk .sx-ico{flex:none;width:60px;height:60px;object-fit:contain;transition:transform .35s}
+.mk .sx:hover .sx-ico{transform:scale(1.1) rotate(-5deg)}
+@media(max-width:640px){.mk .sx-ico{width:50px;height:50px}}
+@media(prefers-reduced-motion:reduce){.mk .sx-ico{transition:none}}
+
+/* ===== Why オモシク？ の後: 想いと仕組みの一文とロゴ ===== */
+.cred.sec.cred-top .label{text-transform:none;letter-spacing:.14em;font-size:13px}
+.cred.sec.cred-top .wbrand{text-align:center;margin:clamp(18px,2.4vw,28px) auto clamp(30px,4vw,52px)}
+.cred.sec.cred-top .wb-lead{font-size:clamp(22px,3vw,38px);font-weight:900;line-height:1.5;color:#151826;letter-spacing:.01em;margin:0}
+.cred.sec.cred-top .wb-lead b{color:#e2560e;font-weight:900}
+.cred.sec.cred-top .wb-lead .nw{display:inline-block}
+.cred.sec.cred-top .wb-logo{margin-top:clamp(12px,1.8vw,22px)}
+.cred.sec.cred-top .wb-logo img{display:block;margin:0 auto;height:auto;width:min(100%,clamp(260px,40vw,520px));mix-blend-mode:multiply;filter:brightness(1.02)}
+.cred.sec.cred-top .apx{margin-top:0}
+/* ===== スマホ: 「戦略から実装まで。」を1行に ===== */
+@media (max-width:760px){
+  .hero .hero-face{width:78px;margin:0 0 4px 10px;box-shadow:4px 4px 0 rgba(255,110,22,.3)}
+  .hero h1 .h1-l{display:block;clear:both;white-space:nowrap;font-size:clamp(28px,9.7vw,42px);line-height:1.2;margin-top:.12em}
+  .hero h1 .h1-l .p{display:inline}
+  .hero h1 br{display:none}
+}
+
+/* ===== 冒頭: 顔の丸（紺の地）と名前の札、画面の札。白い札はまっすぐ ===== */
+.hero .hero-face{background:none;border:0;box-shadow:none;overflow:visible;border-radius:0;shape-outside:none;aspect-ratio:auto;position:relative}
+.hero .hf-disc{display:block;position:relative;aspect-ratio:1;border-radius:50%;overflow:hidden;background:radial-gradient(circle at 50% 38%,#2a2d49 0%,#151729 62%,#0d0e1a 100%);border:3px solid #ff8a3d;box-shadow:0 0 0 8px rgba(255,110,22,.12),0 26px 70px -14px rgba(255,90,31,.6)}
+.hero .hf-disc img{position:absolute;left:50%;top:6%;width:96%;height:auto;transform:translateX(-50%);filter:grayscale(.2) sepia(.12) saturate(1.25) brightness(1.06) drop-shadow(0 8px 14px rgba(0,0,0,.35))}
+.hero .hero-face>img{display:none}
+.hero .hf-name{position:relative;z-index:2;width:max-content;max-width:100%;margin:-18px auto 0;padding:8px 18px;border-radius:999px;background:#fff;color:#151826;text-align:center;line-height:1.3;box-shadow:0 10px 24px -10px rgba(0,0,0,.6)}
+.hero .hf-name b{display:block;font-size:15px;font-weight:900;letter-spacing:.06em}
+.hero .hf-name span{display:block;font-size:11px;color:#5a5d6b}
+.hero .hf-shot{position:absolute;left:-34%;bottom:16%;width:60%;border-radius:10px;overflow:hidden;border:1px solid rgba(255,255,255,.22);box-shadow:0 20px 40px -14px rgba(0,0,0,.8);transition:transform .3s;z-index:1}
+.hero .hero-face .hf-shot img{display:block;position:static;left:auto;top:auto;transform:none;filter:none;width:100%;height:auto}
+.hero .hf-shot:hover{transform:translateY(-4px)}
+.hero .hero-mid{transform:none;box-shadow:0 4px 0 #ff6e16;border-width:2px;border-left-width:2px}
+@media (min-width:761px){
+  .hero .hero-grid>div{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:clamp(40px,6vw,90px);align-items:start}
+  .hero .hero-grid>div>*{grid-column:1}
+  .hero .hero-grid>div>.hero-face{float:none;grid-column:2;grid-row:1/span 4;align-self:center;margin:0;width:clamp(210px,22vw,300px)}
+  .hero .hero-mid{justify-self:start}
+  .hero .hero-grid>div>.hero-themes{grid-column:1/-1}
+  .hero h1 .h1-l{white-space:nowrap}
+}
+@media (max-width:760px){
+  .hero .hero-face{width:78px;margin:0 0 4px 10px}
+  .hero .hf-disc{border-width:2px;box-shadow:0 0 0 4px rgba(255,110,22,.14),0 10px 24px -8px rgba(255,90,31,.6)}
+  .hero .hf-name,.hero .hf-shot{display:none}
+  .hero .hero-mid{box-shadow:0 3px 0 #ff6e16}
+}
+@media (prefers-reduced-motion:reduce){.hero .hf-shot{transition:none}}
+
+/* 本番: 仮の印は表示しない */
+.mk .m-kari{display:none!important}
 </style>
 </head>
 <body>
@@ -1721,13 +1854,21 @@ body.hide-kari .m-kari{display:none}
   <div class="hero-particles" id="heroParticles" aria-hidden="true"></div>
   <div class="wrap hero-grid">
     <div>
-      <h1><span class="p">売上・利益を伸ばす</span><span class="p">仕組みを、</span><br><span class="p"><span class="accent">戦略</span>から<span class="accent">実装</span>まで。</span></h1>
+      <div class="hero-face"><a class="hf-disc" href="#profile" aria-label="代表 西川太雄の紹介へ"><img src="images/profile-cutout.png" alt="合同会社オモシク 代表 西川太雄" width="236" height="278"></a><p class="hf-name"><b>西川 太雄</b><span>合同会社オモシク 代表</span></p><a class="hf-shot" href="#svc-keiei" aria-label="経営コクピットの紹介へ"><img src="img/cockpit-heat.jpg" alt="経営コクピットの画面の見本" width="1280" height="845" loading="lazy"></a></div>
+      <h1><span class="h1-s"><span class="p">売上・利益を伸ばす</span><span class="p">仕組みを、</span></span><br><span class="h1-l"><span class="p"><span class="accent">戦略</span>から</span><span class="p"><span class="accent">実装</span>まで。</span></span></h1>
       <p class="hero-mid">社長がいなくても成長する組織をつくる</p>
       <p class="hero-sub"><span class="p">戦略づくりから、</span><span class="p">AI・データ・システムづくり、</span><span class="p">現場での定着まで、</span><span class="p">一貫して伴走します。</span></p>
-      <div class="cta-row">
-        <a class="btn btn-primary btn-lg" href="#contact">無料相談する<span class="arw">→</span></a>
+      <div class="hero-cta">
+        <a class="btn btn-primary hero-btn" href="#contact">無料相談する<span class="arw">→</span></a>
+        <div class="hero-assure">
+          <p class="ha-main">相談の後、1週間以内に<br><b>「最初の3か月でやること」を1枚</b>でお渡しします。</p>
+          <ul class="ha-list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.200 4.200L19 7"/></svg>60分・オンライン</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.200 4.200L19 7"/></svg>無料</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.200 4.200L19 7"/></svg><span class="ha-l">営業のお電話はしません</span><span class="ha-s">営業の電話なし</span></li>
+          </ul>
+        </div>
       </div>
-      <p class="cta-note">60分・オンライン。1週間以内に、伸ばす数字・止めている所・3か月の一手を1枚のプランにしてお渡しします。</p>
       <div class="hero-themes">
         <p class="ht-label">ご相談の多いテーマ</p>
         <ul>
@@ -1810,10 +1951,6 @@ body.hide-kari .m-kari{display:none}
       <p>不要な作業を仕組みにしても、<b>不要な作業が早くなるだけ。</b></p>
       <p>現場を置き去りにして進めても、<b>現場の気持ちが離れるだけ。</b></p>
     </div>
-    <div class="pbrand">
-      <p class="pb-lead">だから、<b>想い</b>と<b>仕組み</b>の<span class="nw">両方が必要です。</span></p>
-      <div class="pb-logo"><img src="images/logo-2026.png" alt="オモシク 想いと仕組みで面白く" width="552" height="128" loading="lazy"></div>
-    </div>
   </div>
 
 </section>
@@ -1822,7 +1959,11 @@ body.hide-kari .m-kari{display:none}
 <section class="cred sec cred-top" id="cred" aria-label="オモシクが選ばれる理由">
   <div class="wrap">
     <div class="cred-head">
-      <p class="label">Why Omoshiku?</p>
+      <p class="label">Why オモシク？</p>
+    </div>
+    <div class="wbrand">
+      <p class="wb-lead"><b>想い</b>と<b>仕組み</b>をつなぐのを<span class="nw">大事にしています</span></p>
+      <div class="wb-logo"><img src="images/logo-light.png" alt="オモシク 想いと仕組みで面白く" width="1200" height="326" loading="lazy"></div>
     </div>
     <div class="apx">
       <p class="apx-eye">Omoshiku Approach</p>
@@ -1910,8 +2051,8 @@ body.hide-kari .m-kari{display:none}
   <h2 data-rv>ほかの頼み先と並べると</h2>
   <p class="m-lead" data-rv>左から右へ、会社の上流にある想いから、現場で担当が回す所までを7つの段階で並べました。帯は、それぞれがどこからどこまでを扱うかを表しています。</p>
   <div class="cmpx-box" data-rv>
-<svg class="cmpx cmpx-d" viewBox="0 0 1120 540" role="img" aria-label="ほかの頼み先との比較の図。道具を入れる会社はデータをつなぐ所からAIの実装まで、業務改善のコンサルは数字の定義から業務の流れまで、研修の会社は担当が自分で回す所だけ、オモシクは想い・方針から担当が自分で回す所までの7つの段階すべてを扱う。" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="cmpxh1" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="12" height="12" fill="#e6e1d8"/><rect width="6" height="12" fill="#d9d3c8"/></pattern></defs><line x1="214" y1="82" x2="1120" y2="82" stroke="#ddd8ce"/><text x="278.7" y="52" text-anchor="middle" font-size="18" font-weight="700" fill="#c94a10">想い・方針</text><circle cx="278.7" cy="82" r="5" fill="#ff6e16"/><text x="408.1" y="52" text-anchor="middle" font-size="18" font-weight="700" fill="#c94a10">戦略</text><circle cx="408.1" cy="82" r="5" fill="#ff6e16"/><text x="537.6" y="52" text-anchor="middle" font-size="18" font-weight="700" fill="#c94a10">数字の定義</text><circle cx="537.6" cy="82" r="5" fill="#ff6e16"/><text x="667.0" y="52" text-anchor="middle" font-size="18" font-weight="700" fill="#c94a10">業務の流れ</text><circle cx="667.0" cy="82" r="5" fill="#ff6e16"/><text x="796.4" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#c94a10">データを</text><text x="796.4" y="54" text-anchor="middle" font-size="18" font-weight="700" fill="#c94a10">つなぐ</text><circle cx="796.4" cy="82" r="5" fill="#ff6e16"/><text x="925.9" y="52" text-anchor="middle" font-size="18" font-weight="700" fill="#c94a10">AIの実装</text><circle cx="925.9" cy="82" r="5" fill="#ff6e16"/><text x="1055.3" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#c94a10">担当が</text><text x="1055.3" y="54" text-anchor="middle" font-size="18" font-weight="700" fill="#c94a10">自分で回す</text><circle cx="1055.3" cy="82" r="5" fill="#ff6e16"/><text x="0" y="155" font-size="20" font-weight="700" fill="#151826">道具を入れる会社</text><text x="0" y="181" font-size="15.5" fill="#5a5d6b">ツール・AIの導入</text><rect x="737.7" y="132.0" width="246.9" height="52" rx="26.0" fill="url(#cmpxh1)"/><text x="861.1" y="165" text-anchor="middle" font-size="18" font-weight="700" fill="#151826">道具の機能から</text><line x1="0" y1="212" x2="1120" y2="212" stroke="#ddd8ce"/><text x="0" y="259" font-size="20" font-weight="700" fill="#151826">業務改善のコンサル</text><text x="0" y="285" font-size="15.5" fill="#5a5d6b">調査と提案</text><rect x="478.9" y="236.0" width="246.9" height="52" rx="26.0" fill="url(#cmpxh1)"/><text x="602.3" y="269" text-anchor="middle" font-size="18" font-weight="700" fill="#151826">特定の業務から</text><line x1="0" y1="316" x2="1120" y2="316" stroke="#ddd8ce"/><text x="0" y="363" font-size="20" font-weight="700" fill="#151826">研修の会社</text><text x="0" y="389" font-size="15.5" fill="#5a5d6b">使い方を教える</text><rect x="996.6" y="340.0" width="117.4" height="52" rx="26.0" fill="#d9d3c8"/><text x="1055.3" y="373" text-anchor="middle" font-size="18" font-weight="700" fill="#151826">使い方から</text><line x1="0" y1="420" x2="1120" y2="420" stroke="#ddd8ce"/><text x="0" y="488" font-size="28" font-weight="900" letter-spacing="1.5" fill="#c94a10">オモシク</text><rect x="220.0" y="444.0" width="894.0" height="68" rx="34.0" fill="#ff6e16"/><text x="667.0" y="485" text-anchor="middle" font-size="21" font-weight="700" fill="#1a0d02">想いと数字から。作って、担当に渡す所まで、1人で通します</text></svg>
-<svg class="cmpx cmpx-m" viewBox="0 0 360 542" role="img" aria-label="ほかの頼み先との比較の図。道具を入れる会社はデータをつなぐ所からAIの実装まで、業務改善のコンサルは数字の定義から業務の流れまで、研修の会社は担当が自分で回す所だけ、オモシクは想い・方針から担当が自分で回す所までの7つの段階すべてを扱う。" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="cmpxh2" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="12" height="12" fill="#e6e1d8"/><rect width="6" height="12" fill="#d9d3c8"/></pattern></defs><text x="160.5" y="36" text-anchor="middle" font-size="11" font-weight="700" fill="#151826">道具を</text><text x="160.5" y="52" text-anchor="middle" font-size="11" font-weight="700" fill="#151826">入れる会社</text><text x="217.5" y="36" text-anchor="middle" font-size="11" font-weight="700" fill="#151826">業務改善の</text><text x="217.5" y="52" text-anchor="middle" font-size="11" font-weight="700" fill="#151826">コンサル</text><text x="274.5" y="36" text-anchor="middle" font-size="11" font-weight="700" fill="#151826">研修の</text><text x="274.5" y="52" text-anchor="middle" font-size="11" font-weight="700" fill="#151826">会社</text><text x="331.5" y="46" text-anchor="middle" font-size="13" font-weight="900" fill="#c94a10">オモシク</text><line x1="0" y1="70" x2="360" y2="70" stroke="#ddd8ce"/><circle cx="5" cy="108.0" r="3.5" fill="#ff6e16"/><text x="16" y="113.0" font-size="13" font-weight="700" fill="#151826">想い・方針</text><line x1="0" y1="134" x2="360" y2="134" stroke="#ddd8ce" stroke-dasharray="2 4"/><circle cx="5" cy="162.0" r="3.5" fill="#ff6e16"/><text x="16" y="167.0" font-size="13" font-weight="700" fill="#151826">戦略</text><line x1="0" y1="188" x2="360" y2="188" stroke="#ddd8ce" stroke-dasharray="2 4"/><circle cx="5" cy="216.0" r="3.5" fill="#ff6e16"/><text x="16" y="221.0" font-size="13" font-weight="700" fill="#151826">数字の定義</text><line x1="0" y1="242" x2="360" y2="242" stroke="#ddd8ce" stroke-dasharray="2 4"/><circle cx="5" cy="270.0" r="3.5" fill="#ff6e16"/><text x="16" y="275.0" font-size="13" font-weight="700" fill="#151826">業務の流れ</text><line x1="0" y1="296" x2="360" y2="296" stroke="#ddd8ce" stroke-dasharray="2 4"/><circle cx="5" cy="324.0" r="3.5" fill="#ff6e16"/><text x="16" y="329.0" font-size="13" font-weight="700" fill="#151826">データをつなぐ</text><line x1="0" y1="350" x2="360" y2="350" stroke="#ddd8ce" stroke-dasharray="2 4"/><circle cx="5" cy="378.0" r="3.5" fill="#ff6e16"/><text x="16" y="383.0" font-size="13" font-weight="700" fill="#151826">AIの実装</text><line x1="0" y1="404" x2="360" y2="404" stroke="#ddd8ce" stroke-dasharray="2 4"/><circle cx="5" cy="432.0" r="3.5" fill="#ff6e16"/><text x="16" y="437.0" font-size="13" font-weight="700" fill="#151826">担当が自分で回す</text><line x1="0" y1="458" x2="360" y2="458" stroke="#ddd8ce" stroke-dasharray="2 4"/><rect x="143.5" y="304" width="34" height="92" rx="17.0" fill="url(#cmpxh2)"/><rect x="200.5" y="196" width="34" height="92" rx="17.0" fill="url(#cmpxh2)"/><rect x="257.5" y="412" width="34" height="38" rx="17.0" fill="#d9d3c8"/><rect x="311.5" y="88" width="40" height="362" rx="20.0" fill="#ff6e16"/><text x="180.0" y="486" text-anchor="middle" font-size="13" font-weight="700" fill="#c94a10">オモシクは、想いと数字から。作って、</text><text x="180.0" y="508" text-anchor="middle" font-size="13" font-weight="700" fill="#c94a10">担当に渡す所まで、1人で通します</text></svg>
+<svg class="cmpx cmpx-d" viewBox="0 0 1120 540" role="img" aria-label="ほかの頼み先との比較の図。道具を入れる会社はデータをつなぐ所からAIの実装まで、業務改善のコンサルは数字の定義から業務の流れまで、研修の会社は担当が自分で回す所だけ、オモシクは想い・方針から担当が自分で回す所までの7つの段階すべてを扱う。" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="cmpxh1" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="12" height="12" fill="#e6e1d8"/><rect width="6" height="12" fill="#d9d3c8"/></pattern></defs><line x1="214" y1="82" x2="1120" y2="82" stroke="#ddd8ce"/><text x="278.7" y="52" text-anchor="middle" font-size="18" font-weight="700" fill="#c94a10">想い・方針</text><circle cx="278.7" cy="82" r="5" fill="#ff6e16"/><text x="408.1" y="52" text-anchor="middle" font-size="18" font-weight="700" fill="#c94a10">戦略</text><circle cx="408.1" cy="82" r="5" fill="#ff6e16"/><text x="537.6" y="52" text-anchor="middle" font-size="18" font-weight="700" fill="#c94a10">数字の定義</text><circle cx="537.6" cy="82" r="5" fill="#ff6e16"/><text x="667.0" y="52" text-anchor="middle" font-size="18" font-weight="700" fill="#c94a10">業務の流れ</text><circle cx="667.0" cy="82" r="5" fill="#ff6e16"/><text x="796.4" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#c94a10">データを</text><text x="796.4" y="54" text-anchor="middle" font-size="18" font-weight="700" fill="#c94a10">つなぐ</text><circle cx="796.4" cy="82" r="5" fill="#ff6e16"/><text x="925.9" y="52" text-anchor="middle" font-size="18" font-weight="700" fill="#c94a10">AIの実装</text><circle cx="925.9" cy="82" r="5" fill="#ff6e16"/><text x="1055.3" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#c94a10">担当が</text><text x="1055.3" y="54" text-anchor="middle" font-size="18" font-weight="700" fill="#c94a10">自分で回す</text><circle cx="1055.3" cy="82" r="5" fill="#ff6e16"/><text x="0" y="155" font-size="20" font-weight="700" fill="#151826">道具を入れる会社</text><text x="0" y="181" font-size="15.5" fill="#5a5d6b">ツール・AIの導入</text><rect x="737.7" y="132.0" width="246.9" height="52" rx="26.0" fill="url(#cmpxh1)"/><text x="861.1" y="165" text-anchor="middle" font-size="18" font-weight="700" fill="#151826">道具の機能から</text><line x1="0" y1="212" x2="1120" y2="212" stroke="#ddd8ce"/><text x="0" y="259" font-size="20" font-weight="700" fill="#151826">業務改善のコンサル</text><text x="0" y="285" font-size="15.5" fill="#5a5d6b">調査と提案</text><rect x="478.9" y="236.0" width="246.9" height="52" rx="26.0" fill="url(#cmpxh1)"/><text x="602.3" y="269" text-anchor="middle" font-size="18" font-weight="700" fill="#151826">特定の業務から</text><line x1="0" y1="316" x2="1120" y2="316" stroke="#ddd8ce"/><text x="0" y="363" font-size="20" font-weight="700" fill="#151826">研修の会社</text><text x="0" y="389" font-size="15.5" fill="#5a5d6b">使い方を教える</text><rect x="996.6" y="340.0" width="117.4" height="52" rx="26.0" fill="#d9d3c8"/><text x="1055.3" y="373" text-anchor="middle" font-size="18" font-weight="700" fill="#151826">使い方から</text><line x1="0" y1="420" x2="1120" y2="420" stroke="#ddd8ce"/><text x="0" y="488" font-size="28" font-weight="900" letter-spacing="1.5" fill="#c94a10">オモシク</text><rect x="220.0" y="444.0" width="894.0" height="68" rx="34.0" fill="#ff6e16"/><text x="667.0" y="485" text-anchor="middle" font-size="21" font-weight="700" fill="#1a0d02">想いと数字から。作って、現場で定着する所まで、1人で通します</text></svg>
+<svg class="cmpx cmpx-m" viewBox="0 0 360 542" role="img" aria-label="ほかの頼み先との比較の図。道具を入れる会社はデータをつなぐ所からAIの実装まで、業務改善のコンサルは数字の定義から業務の流れまで、研修の会社は担当が自分で回す所だけ、オモシクは想い・方針から担当が自分で回す所までの7つの段階すべてを扱う。" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="cmpxh2" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="12" height="12" fill="#e6e1d8"/><rect width="6" height="12" fill="#d9d3c8"/></pattern></defs><text x="160.5" y="36" text-anchor="middle" font-size="11" font-weight="700" fill="#151826">道具を</text><text x="160.5" y="52" text-anchor="middle" font-size="11" font-weight="700" fill="#151826">入れる会社</text><text x="217.5" y="36" text-anchor="middle" font-size="11" font-weight="700" fill="#151826">業務改善の</text><text x="217.5" y="52" text-anchor="middle" font-size="11" font-weight="700" fill="#151826">コンサル</text><text x="274.5" y="36" text-anchor="middle" font-size="11" font-weight="700" fill="#151826">研修の</text><text x="274.5" y="52" text-anchor="middle" font-size="11" font-weight="700" fill="#151826">会社</text><text x="331.5" y="46" text-anchor="middle" font-size="13" font-weight="900" fill="#c94a10">オモシク</text><line x1="0" y1="70" x2="360" y2="70" stroke="#ddd8ce"/><circle cx="5" cy="108.0" r="3.5" fill="#ff6e16"/><text x="16" y="113.0" font-size="13" font-weight="700" fill="#151826">想い・方針</text><line x1="0" y1="134" x2="360" y2="134" stroke="#ddd8ce" stroke-dasharray="2 4"/><circle cx="5" cy="162.0" r="3.5" fill="#ff6e16"/><text x="16" y="167.0" font-size="13" font-weight="700" fill="#151826">戦略</text><line x1="0" y1="188" x2="360" y2="188" stroke="#ddd8ce" stroke-dasharray="2 4"/><circle cx="5" cy="216.0" r="3.5" fill="#ff6e16"/><text x="16" y="221.0" font-size="13" font-weight="700" fill="#151826">数字の定義</text><line x1="0" y1="242" x2="360" y2="242" stroke="#ddd8ce" stroke-dasharray="2 4"/><circle cx="5" cy="270.0" r="3.5" fill="#ff6e16"/><text x="16" y="275.0" font-size="13" font-weight="700" fill="#151826">業務の流れ</text><line x1="0" y1="296" x2="360" y2="296" stroke="#ddd8ce" stroke-dasharray="2 4"/><circle cx="5" cy="324.0" r="3.5" fill="#ff6e16"/><text x="16" y="329.0" font-size="13" font-weight="700" fill="#151826">データをつなぐ</text><line x1="0" y1="350" x2="360" y2="350" stroke="#ddd8ce" stroke-dasharray="2 4"/><circle cx="5" cy="378.0" r="3.5" fill="#ff6e16"/><text x="16" y="383.0" font-size="13" font-weight="700" fill="#151826">AIの実装</text><line x1="0" y1="404" x2="360" y2="404" stroke="#ddd8ce" stroke-dasharray="2 4"/><circle cx="5" cy="432.0" r="3.5" fill="#ff6e16"/><text x="16" y="437.0" font-size="13" font-weight="700" fill="#151826">担当が自分で回す</text><line x1="0" y1="458" x2="360" y2="458" stroke="#ddd8ce" stroke-dasharray="2 4"/><rect x="143.5" y="304" width="34" height="92" rx="17.0" fill="url(#cmpxh2)"/><rect x="200.5" y="196" width="34" height="92" rx="17.0" fill="url(#cmpxh2)"/><rect x="257.5" y="412" width="34" height="38" rx="17.0" fill="#d9d3c8"/><rect x="311.5" y="88" width="40" height="362" rx="20.0" fill="#ff6e16"/><text x="180.0" y="486" text-anchor="middle" font-size="13" font-weight="700" fill="#c94a10">オモシクは、想いと数字から。作って、</text><text x="180.0" y="508" text-anchor="middle" font-size="13" font-weight="700" fill="#c94a10">現場で定着する所まで、1人で通します</text></svg>
   </div>
   <p class="m-cmp-note">それぞれの一般的な範囲を、オモシクが整理したものです。会社によって扱う範囲は異なります。<span class="m-kari">仮・位置づけは仮説</span></p>
   <a class="m-tlink" href="#method">オモシクの進め方を読む<i>→</i></a>
@@ -1922,7 +2063,7 @@ body.hide-kari .m-kari{display:none}
 <div class="mk">
 <section class="m-sec" id="service" style="padding-bottom:0"><div class="m-wrap">
   <p class="m-eye">Services</p>
-  <h2 data-rv>支援の領域は4つ。<br>どの入口からでも、同じ順番で進めます。</h2>
+  <h2 data-rv>支援の領域は4つ。<br>どの入口からでも、<span class="nwx">同じ順番で進めます。</span></h2>
 </div>
   <div class="m-cols4" data-rvg>
     <article class="m-col"><img src="img/svc-keiei.jpg" alt="" loading="lazy" onerror="this.remove()"><div class="m-col-in"><span class="m-ol"></span><p class="m-en">Management</p><h3>経営支援</h3><p class="m-one">数字を見て、次の一手をその週のうちに決めたい社長に。</p>
@@ -1945,55 +2086,55 @@ body.hide-kari .m-kari{display:none}
     <div class="sx-grid" data-rvg>
     <a class="sx" href="#sol-knowledge-silo">
       <span class="sx-arw" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      <span class="sx-head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><path d="M17 8.5h4M19 6.5v4"/></svg><strong class="sx-name"><small class="sx-kick">属人化</small>誰が休んでも、仕事が止まらない会社へ</strong></span>
+      <span class="sx-head"><img class="sx-ico" src="img/sol-silo.png" alt="" width="224" height="224" loading="lazy"><strong class="sx-name"><small class="sx-kick">属人化</small>誰が休んでも、仕事が止まらない会社へ</strong></span>
       <span class="sx-sum">特定の人しか分からない仕事を、手順・判断・知識の順に、仕組みへ移します。</span>
       <span class="sx-iss"><span class="sx-label">こんな状況に</span><span class="sx-list"><span>担当が休んだ日は、その仕事が進まない</span><span>ベテランの退職までに、引き継ぎが終わりそうにない</span><span>質問が、いつも同じ人に集まる</span><span>手順書はあるが、古くて誰も開かない</span></span></span>
     </a>
     <a class="sx" href="#sol-inquiry-automation">
       <span class="sx-arw" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      <span class="sx-head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5h16v10H9.5L5.5 19v-3.5H4z"/><path d="M8 9.5h8M8 12.5h5"/></svg><strong class="sx-name"><small class="sx-kick">問い合わせ対応</small>同じ質問に、何度も答えなくて済むように</strong></span>
+      <span class="sx-head"><img class="sx-ico" src="img/sol-inquiry.png" alt="" width="224" height="224" loading="lazy"><strong class="sx-name"><small class="sx-kick">問い合わせ対応</small>同じ質問に、何度も答えなくて済むように</strong></span>
       <span class="sx-sum">電話とメールに追われる窓口を、自分で調べられる場所と自動の応答で軽くします。</span>
       <span class="sx-iss"><span class="sx-label">こんな状況に</span><span class="sx-list"><span>毎日、同じ質問に答え続けている</span><span>答えられる人が少なく、お客様を待たせる</span><span>夜や休みの日の問い合わせに、応えられていない</span><span>社内からの質問で、管理部の手が止まる</span></span></span>
     </a>
     <a class="sx" href="#sol-genai-adoption">
       <span class="sx-arw" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      <span class="sx-head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5l1.9 5.1 5.1 1.9-5.1 1.9L12 17.5l-1.9-5.1L5 10.500l5.1-1.9z"/><path d="M18.5 16.500v4M16.500 18.500h4"/></svg><strong class="sx-name"><small class="sx-kick">生成AIの定着</small>AIを、全員が毎日使う道具に</strong></span>
+      <span class="sx-head"><img class="sx-ico" src="img/sol-genai.png" alt="" width="224" height="224" loading="lazy"><strong class="sx-name"><small class="sx-kick">生成AIの定着</small>AIを、全員が毎日使う道具に</strong></span>
       <span class="sx-sum">入れただけで終わらせず、毎日の仕事の中で使われる形を作ります。</span>
       <span class="sx-iss"><span class="sx-label">こんな状況に</span><span class="sx-list"><span>AIを入れたが、使うのは数人だけ</span><span>入れてよい情報が決まらず、先へ進めない</span><span>どこにでもある答えしか出ず、仕事に使えない</span><span>試しはしたが、ふだんの仕事に入れられない</span></span></span>
     </a>
     <a class="sx" href="#sol-customer-engagement">
       <span class="sx-arw" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      <span class="sx-head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19.500s-7-4.300-7-9.400A3.900 3.900 0 0 1 12 7.800a3.900 3.900 0 0 1 7 2.300c0 5.100-7 9.400-7 9.400z"/></svg><strong class="sx-name"><small class="sx-kick">お客様との接点</small>1回きりのお客様を、<span class="nw">また来るお客様に</span></strong></span>
+      <span class="sx-head"><img class="sx-ico" src="img/sol-engage.png" alt="" width="224" height="224" loading="lazy"><strong class="sx-name"><small class="sx-kick">お客様との接点</small>1回きりのお客様を、<span class="nw">また来るお客様に</span></strong></span>
       <span class="sx-sum">1回きりで終わらせず、また選んでもらうための接点を作ります。</span>
       <span class="sx-iss"><span class="sx-label">こんな状況に</span><span class="sx-list"><span>紙のカードなので、誰が来ているのか分からない</span><span>全員に送る配信の反応が、年々下がっている</span><span>お店とECで、会員の情報がつながっていない</span><span>作ったアプリが、開かれなくなった</span></span></span>
     </a>
     <a class="sx" href="#sol-web-leads">
       <span class="sx-arw" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      <span class="sx-head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.500"/><path d="M3.500 12h17M12 3.500c2.600 2.400 2.600 14.600 0 17M12 3.500c-2.600 2.400-2.600 14.600 0 17"/></svg><strong class="sx-name"><small class="sx-kick">Web集客</small>見られているサイトを、<span class="nw">問い合わせが来るサイトに</span></strong></span>
+      <span class="sx-head"><img class="sx-ico" src="img/sol-web.png" alt="" width="224" height="224" loading="lazy"><strong class="sx-name"><small class="sx-kick">Web集客</small>見られているサイトを、<span class="nw">問い合わせが来るサイトに</span></strong></span>
       <span class="sx-sum">サイトを訪れた人が問い合わせに進むまでの流れを、調べた結果にもとづいて直します。</span>
       <span class="sx-iss"><span class="sx-label">こんな状況に</span><span class="sx-list"><span>サイトはあるが、問い合わせがほとんど無い</span><span>見られてはいるが、問い合わせまで進まない</span><span>広告をやめると、問い合わせも止まる</span><span>少し直すだけでも、制作会社に頼むしかない</span></span></span>
     </a>
     <a class="sx" href="#sol-sales-efficiency">
       <span class="sx-arw" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      <span class="sx-head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.500h16"/><path d="M6.500 16v-4M11 16V8.500M15.500 16v-6M20 16V5.500"/></svg><strong class="sx-name"><small class="sx-kick">営業・顧客管理</small>案件の進み具合が、<span class="nw">会議の前に分かる</span></strong></span>
+      <span class="sx-head"><img class="sx-ico" src="img/sol-sales.png" alt="" width="224" height="224" loading="lazy"><strong class="sx-name"><small class="sx-kick">営業・顧客管理</small>案件の進み具合が、<span class="nw">会議の前に分かる</span></strong></span>
       <span class="sx-sum">案件とお客様の情報を1か所に集め、営業が売る活動に使える時間を増やします。</span>
       <span class="sx-iss"><span class="sx-label">こんな状況に</span><span class="sx-list"><span>お客様の情報を、担当がそれぞれ持っている</span><span>案件の進み具合が、会議で聞くまで分からない</span><span>道具は入れたが、誰も入力していない</span><span>見積と受注を、何度も打ち直している</span></span></span>
     </a>
     <a class="sx" href="#sol-security">
       <span class="sx-arw" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      <span class="sx-head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.500l7 2.800v5.200c0 4.300-2.900 7.400-7 9-4.100-1.600-7-4.700-7-9V6.300z"/><path d="M9 12l2.200 2.200L15.200 10"/></svg><strong class="sx-name"><small class="sx-kick">セキュリティ</small>取引先の安全確認に、すぐ答えられる</strong></span>
+      <span class="sx-head"><img class="sx-ico" src="img/sol-security.png" alt="" width="224" height="224" loading="lazy"><strong class="sx-name"><small class="sx-kick">セキュリティ</small>取引先の安全確認に、すぐ答えられる</strong></span>
       <span class="sx-sum">取引先からの求めや、もしもの時への不安に、点検と決まりづくりで応えます。</span>
       <span class="sx-iss"><span class="sx-label">こんな状況に</span><span class="sx-list"><span>取引先の安全確認の質問票に、答えを書けない</span><span>公開しているサイトや仕組みを、長く更新していない</span><span>辞めた人・異動した人の利用権が残ったまま</span><span>AIに入れてよい情報の決まりが無い</span></span></span>
     </a>
     <a class="sx" href="#sol-labor-shortage">
       <span class="sx-arw" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      <span class="sx-head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="8" width="14" height="10.500" rx="2"/><path d="M12 8V4.500M9.300 12.500v1.500M14.700 12.500v1.500M3 12.500v3M21 12.500v3"/><circle cx="12" cy="3.800" r=".8"/></svg><strong class="sx-name"><small class="sx-kick">人手不足</small>人を増やさずに、仕事が回る</strong></span>
+      <span class="sx-head"><img class="sx-ico" src="img/sol-labor.png" alt="" width="224" height="224" loading="lazy"><strong class="sx-name"><small class="sx-kick">人手不足</small>人を増やさずに、仕事が回る</strong></span>
       <span class="sx-sum">採用で埋まらない手を、決まった作業の自動化と、AIによる受付や下書きで補います。</span>
       <span class="sx-iss"><span class="sx-label">こんな状況に</span><span class="sx-list"><span>事務が終わらず、残業が続く</span><span>電話とメールの対応だけで、1日が過ぎる</span><span>現場の人が、事務に時間を取られている</span><span>人が辞めるたびに、仕事が回らなくなる</span></span></span>
     </a>
     <a class="sx" href="#sol-system-integration">
       <span class="sx-arw" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      <span class="sx-head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4 4 0 0 0 5.700 0l3-3a4 4 0 0 0-5.700-5.700l-1 1"/><path d="M14 10a4 4 0 0 0-5.700 0l-3 3a4 4 0 0 0 5.700 5.700l1-1"/></svg><strong class="sx-name"><small class="sx-kick">システム連携</small>同じ数字を打つのは、1回だけに</strong></span>
+      <span class="sx-head"><img class="sx-ico" src="img/sol-integration.png" alt="" width="224" height="224" loading="lazy"><strong class="sx-name"><small class="sx-kick">システム連携</small>同じ数字を打つのは、1回だけに</strong></span>
       <span class="sx-sum">同じデータを何度も打ち直す作業を、つなぐ仕組みに置き換えます。</span>
       <span class="sx-iss"><span class="sx-label">こんな状況に</span><span class="sx-list"><span>同じ受注を、いくつものシステムに入れている</span><span>CSVの書き出しと取り込みを、毎日手でやっている</span><span>部門ごとに、お客様や商品の番号が違う</span><span>在庫や進み具合の数字が、いまの状態と合っていない</span></span></span>
     </a>
@@ -2022,7 +2163,7 @@ body.hide-kari .m-kari{display:none}
 
     <ol class="method-list">
       <li class="method-step"><span class="method-phase">決める</span><span class="method-num">1</span><div class="method-body"><h3>想いを言葉にする<small>コーチング</small></h3><p>社長との対話で、何のために、どこへ向かうのかを、言葉と数字にします。</p></div></li>
-      <li class="method-step"><span class="method-num">2</span><div class="method-body"><h3>現場と一緒に、いまを並べる<small>コーチング × 業務設計</small></h3><p>担当の方に聞きながら、仕事の流れを、最後に要る物から順に並べます。</p></div></li>
+      <li class="method-step"><span class="method-num">2</span><div class="method-body"><h3>現場と一緒に、仕事の流れを書き出す<small>コーチング × 業務設計</small></h3><p>担当の方に聞きながら、いまの仕事の手順を、1つずつ書き出します。</p></div></li>
       <li class="method-step"><span class="method-num">3</span><div class="method-body"><h3>業務を再設計する<small>業務設計</small></h3><p>やめる作業、残す作業、AIに任せる作業を、責任者の方と決めます。</p></div></li>
       <li class="method-step"><span class="method-phase">作る</span><span class="method-num">4</span><div class="method-body"><h3>見せながら作る<small>エンジニアリング</small></h3><p>試作を早く見せ、現場の声で直しながら、仕組みにします。</p></div></li>
       <li class="method-step"><span class="method-phase">根づかせる</span><span class="method-num">5</span><div class="method-body"><h3>現場が自分で回す<small>コーチング</small></h3><p>担当の方が自分で直せるように、手順と考え方をお渡しします。</p></div></li>
@@ -2061,7 +2202,7 @@ body.hide-kari .m-kari{display:none}
 <section class="sec" id="contact" aria-labelledby="contact-title" style="background:var(--ink)">
   <div class="wrap contact-grid">
     <div>
-      <p class="label">Free diagnosis</p>
+      <p class="label">Free consultation</p>
       <h2 class="h2" id="contact-title"><span class="p">無料相談で、</span><span class="p">最初の3か月の</span><span class="p">サクセスプランを。</span></h2>
       <p class="lead" style="color:var(--text-dim)">オンラインでお話を伺い、1週間以内に、伸ばす数字・伸びを止めている所・3か月の一手を1枚にまとめてご提案します。課題がまとまっていなくても構いません。</p>
       <div class="flow">
