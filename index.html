@@ -1950,6 +1950,37 @@ body.hide-kari .m-kari{display:none}
   .vision.sec{padding-top:176px}
 }
 
+/* ===== スマホのVISION: 文字は左、写真は右 ===== */
+@media (max-width:760px){
+  .vision::before{height:345px;transform:none;background-size:auto 100%;background-position:100% 50%;opacity:.78;
+    -webkit-mask-image:linear-gradient(90deg,transparent 0,transparent 26%,#000 74%),linear-gradient(180deg,#000 0,#000 58%,transparent 100%);
+    mask-image:linear-gradient(90deg,transparent 0,transparent 26%,#000 74%),linear-gradient(180deg,#000 0,#000 58%,transparent 100%);
+    -webkit-mask-composite:source-in;mask-composite:intersect}
+  .vision.sec{padding-top:64px}
+}
+
+/* ===== 冒頭の説明の実績 ===== */
+.hero .hero-sub .hs-proof{color:var(--text);display:block}
+.hero .hero-sub .hs-proof b{color:#ffa867;font-weight:800}
+@media (min-width:761px){.hero .hero-sub .hs-proof{display:block}.hero .hero-grid{padding-block:clamp(30px,4.2vw,58px)}}
+
+/* ===== テーマのカード: 区切りの中では折らない ===== */
+.hero .ht-tx .nb{display:inline-block;white-space:nowrap}
+@media (max-width:640px){
+  .hero .hero-themes a{font-size:13px;padding:12px 8px 12px 10px;gap:8px;line-height:1.5}
+  .hero .ht-ico.ht-img{width:34px;height:34px}
+  .hero .ht-tx .nb{display:block}
+}
+@media (max-width:359px){.hero .hero-themes a{font-size:12px}}
+header.nav .btn{white-space:nowrap}
+
+/* ===== 冒頭のボタンの下の文: 2行 ===== */
+.hero .ha-main .ha-l2{display:inline-block;white-space:nowrap}
+@media (max-width:760px){
+  .hero .ha-main b{display:inline}
+  .hero .ha-main{font-size:clamp(12.5px,3.8vw,14.5px)}
+}
+
 /* 本番: 仮の印は表示しない */
 .mk .m-kari{display:none!important}
 </style>
@@ -1981,11 +2012,11 @@ body.hide-kari .m-kari{display:none}
       <div class="hero-face"><a class="hf-disc" href="#profile" aria-label="代表 西川太雄の紹介へ"><img src="images/profile-cutout.png" alt="合同会社オモシク 代表 西川太雄" width="236" height="278"></a></div>
       <h1><span class="h1-s"><span class="p">売上・利益を伸ばす</span><span class="p">仕組みを、</span></span><br><span class="h1-l"><span class="p"><span class="accent">戦略</span>から</span><span class="p"><span class="accent">実装</span>まで。</span></span></h1>
       <p class="hero-mid">社長がいなくても成長する組織をつくる</p>
-      <p class="hero-sub"><span class="p">外資コンサル、</span><span class="p">マーケティング責任者、</span><span class="p">開発マネージャーを経験した代表が、</span><br><span class="p hs-pc">戦略づくりから、</span><span class="p hs-pc">AI・データ・システムづくり、</span><span class="p hs-pc">現場での定着まで、</span><span class="p">一貫して伴走します。</span></p>
+      <p class="hero-sub"><span class="p hs-proof">新規事業で<b>初年度売上10億円</b>。</span><span class="p">外資コンサル、</span><span class="p">マーケティング責任者、</span><span class="p">開発マネージャーを経験した代表が、</span><br><span class="p hs-pc">戦略づくりから、</span><span class="p hs-pc">AI・データ・システムづくり、</span><span class="p hs-pc">現場での定着まで、</span><span class="p">一貫して伴走します。</span></p>
       <div class="hero-cta">
         <a class="btn btn-primary hero-btn" href="#contact">無料相談する<span class="arw">→</span></a>
         <div class="hero-assure">
-          <p class="ha-main">相談の後、1週間以内に<br><b>「伸びを止めている所と、次の一手」を1枚</b>でお渡しします。</p>
+          <p class="ha-main">相談の後、3日以内に<br><span class="ha-l2"><b>「伸びを止めている所と、次の一手」</b>をお渡し</span></p>
           <p class="ha-note">ご依頼に進まなくても、社内でそのまま使えます。</p>
           <ul class="ha-list">
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.200 4.200L19 7"/></svg>60分・オンライン</li>
@@ -1996,10 +2027,10 @@ body.hide-kari .m-kari{display:none}
       <div class="hero-themes">
         <p class="ht-label">ご相談の多いテーマ</p>
         <ul>
-          <li><a href="#svc-keiei"><span class="ht-ico ht-img"><img src="img/ico-keiei.png" alt="" width="224" height="224"></span><span class="ht-tx">数字で経営を見える化する</span><svg class="ht-arw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
-          <li><a href="#svc-ai"><span class="ht-ico ht-img"><img src="img/ico-ai.png" alt="" width="224" height="224"></span><span class="ht-tx">AIで業務自動化</span><svg class="ht-arw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
-          <li><a href="#service"><span class="ht-ico ht-img"><img src="img/ico-sales.png" alt="" width="224" height="224"></span><span class="ht-tx">トップ営業のやり方を全員に</span><svg class="ht-arw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
-          <li><a href="#svc-ec"><span class="ht-ico ht-img"><img src="img/ico-ltv.png" alt="" width="224" height="224"></span><span class="ht-tx">顧客のLTVを最大化する</span><svg class="ht-arw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+          <li><a href="#svc-keiei"><span class="ht-ico ht-img"><img src="img/ico-keiei.png" alt="" width="224" height="224"></span><span class="ht-tx"><span class="nb">数字で経営を</span><span class="nb">見える化する</span></span><svg class="ht-arw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+          <li><a href="#svc-ai"><span class="ht-ico ht-img"><img src="img/ico-ai.png" alt="" width="224" height="224"></span><span class="ht-tx"><span class="nb">AIで業務自動化</span></span><svg class="ht-arw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+          <li><a href="#service"><span class="ht-ico ht-img"><img src="img/ico-sales.png" alt="" width="224" height="224"></span><span class="ht-tx"><span class="nb">トップ営業の</span><span class="nb">やり方を全員に</span></span><svg class="ht-arw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+          <li><a href="#svc-ec"><span class="ht-ico ht-img"><img src="img/ico-ltv.png" alt="" width="224" height="224"></span><span class="ht-tx"><span class="nb">顧客のLTVを</span><span class="nb">最大化する</span></span><svg class="ht-arw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
         </ul>
       </div>
     </div>
@@ -2153,7 +2184,6 @@ body.hide-kari .m-kari{display:none}
           <div><small>定期注文率</small><b>28→42<em>%</em></b></div>
         </div>
         <p class="pc-desc">戦略・施策の実行から、データ活用の内製化まで担当。</p>
-        <p class="pc-desc">別事例: B2B EC のサイト改善で、売上効果 年換算 +7億円（6施策中4施策でCVR改善）</p>
       </article>
       <article class="piece">
         <p class="pc-meta">03 BUILD</p>
@@ -2332,24 +2362,23 @@ body.hide-kari .m-kari{display:none}
     <div>
       <p class="label">Free consultation</p>
       <h2 class="h2" id="contact-title"><span class="p">無料相談で、</span><span class="p">次の一手が分かる</span><span class="p">1枚を。</span></h2>
-      <p class="lead" style="color:var(--text-dim)">オンラインでお話を伺い、1週間以内に、伸ばす数字・伸びを止めている所・次の一手を1枚にまとめてお渡しします。ご依頼に進まなくても、社内でそのまま使えます。課題がまとまっていなくても構いません。</p>
+      <p class="lead" style="color:var(--text-dim)">オンラインでお話を伺い、3日以内に、伸ばす数字・伸びを止めている所・次の一手を1枚にまとめてお渡しします。ご依頼に進まなくても、社内でそのまま使えます。課題がまとまっていなくても構いません。</p>
       <div class="flow">
         <div><i>01</i><p><b>無料相談（60分・オンライン）</b><span>売上・利益を分けて見ながら、伸びを止めている所を一緒に探します</span></p></div>
-        <div><i>02</i><p><b>1枚のまとめをお渡し（1週間以内）</b><span>伸ばす数字・止めている所・次の一手を1枚にまとめます</span></p></div>
+        <div><i>02</i><p><b>1枚のまとめをお渡し（3日以内）</b><span>伸ばす数字・止めている所・次の一手を1枚にまとめます</span></p></div>
         <div><i>03</i><p><b>伴走の開始</b><span>お渡しした1枚に納得いただけた場合だけ、契約に進みます</span></p></div>
       </div>
     </div>
     <form id="contactForm" novalidate>
       <h3>無料相談の申し込み</h3>
-      <label for="f-topic">気になっているメニュー
+      <label for="f-topic">気になっているテーマ
         <select id="f-topic" name="category">
           <option>まだ決まっていない</option>
-          <option>経営データドリブン化</option>
-          <option>AI業務活用スタート</option>
-          <option>SaaSツール内製化</option>
-          <option>社外CTO・CDO（顧問）</option>
-          <option>LTV最大化（データ・CRM）</option>
-          <option>セキュリティ診断</option>
+          <option>経営支援（数字で経営を見える化）</option>
+          <option>生成AIを活用した業務改善</option>
+          <option>営業強化支援</option>
+          <option>顧客のLTV最大化支援</option>
+          <option>そのほか</option>
         </select>
       </label>
       <label for="f-name">お名前（必須）<input id="f-name" name="name" autocomplete="name" required placeholder="山田 太郎"></label>
@@ -2474,7 +2503,7 @@ body.hide-kari .m-kari{display:none}
   <p class="m-eye">FAQ</p><h2>よくある不安</h2>
   <div class="m-faq"><details><summary>データが整っていません。それでも始められますか</summary><p>始められます。整っていないことが前提です。判断に使う数字から順に整え、全部を一度に集めることはしません。</p></details><details><summary>いまの会計ソフトや表計算は、そのまま使えますか</summary><p>使えます。入力の場所は変えず、集める所と見る所を足す進め方が基本です。</p></details><details><summary>画面を作っても、使われなくなりませんか</summary><p>使われなくなる原因は、見る数字と見る場が決まっていないことです。先にそこを決めてから作ります。</p></details><details><summary>途中でやめられますか</summary><p>やめられます。月ごとに、続けるか見直すかを決められます。そこまでに作ったものは、すべてお渡しします。<span class="m-kari">仮</span></p></details></div>
 </div></section>
-<div class="m-band"><div class="m-wrap"><div><h2>まずは、いまの数字の出し方を聞かせてください。</h2><p>60分・オンライン・無料。1週間以内に、どこから手を付けると変わるかを1枚でお渡しします。</p></div><a class="m-btn" href="#contact">無料で相談する<span class="m-ar">→</span></a></div></div>
+<div class="m-band"><div class="m-wrap"><div><h2>まずは、いまの数字の出し方を聞かせてください。</h2><p>60分・オンライン・無料。3日以内に、どこから手を付けると変わるかを1枚でお渡しします。</p></div><a class="m-btn" href="#contact">無料で相談する<span class="m-ar">→</span></a></div></div>
 </div>
 <div class="m-pg" id="pg-svc-ai" hidden>
 <section class="m-pgh m-on-photo">
