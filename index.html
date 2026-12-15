@@ -1672,6 +1672,29 @@ body.hide-kari .m-kari{display:none}
   .o8.o8-light .pnote p+p{margin-top:18px}
   .o8.o8-light .pnote b{display:block;font-size:1.12em;margin-top:2px}
 }
+
+/* ===== 課題のカード: 小さな札と、結果を言う見出し ===== */
+.mk .sx-head{min-height:86px}
+.mk .sx-head svg{margin-top:24px}
+.mk .sx-name .nw{display:inline-block}
+.mk .sx-kick{display:block;font-size:12px;font-weight:700;letter-spacing:.08em;color:#c94a10;margin-bottom:4px;line-height:1.4}
+.mk .sx-name{font-size:18px;line-height:1.5;word-break:auto-phrase;line-break:strict}
+@media(max-width:640px){.mk .sx-head{min-height:0}.mk .sx-name{font-size:17px}}
+
+/* ===== メソッド: 役割の札と、3つの段 ===== */
+.o8 .method-list{max-width:820px;gap:10px}
+.o8 .method-body h3{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;font-size:1.16rem}
+.o8 .method-body h3 small{font-size:.72rem;font-weight:700;letter-spacing:.04em;color:#ffa867;border:1px solid rgba(255,122,24,.45);border-radius:999px;padding:2px 11px;line-height:1.6}
+.o8 .method-step{padding-left:0}
+.o8 .method-phase{position:absolute;right:0;top:12px;font-size:.78rem;font-weight:800;letter-spacing:.12em;color:rgba(243,239,233,.5);border-bottom:1px solid rgba(255,255,255,.18);padding-bottom:3px}
+@media(max-width:640px){.o8 .method-phase{position:static;display:none}}
+/* ===== 2つの文の後: 想いと仕組み、ロゴ ===== */
+.o8.o8-light .pbrand{margin:clamp(34px,4.6vw,56px) auto 0;text-align:center}
+.o8.o8-light .pb-lead{font-size:clamp(22px,3vw,38px);font-weight:900;line-height:1.5;color:#151826;letter-spacing:.01em}
+.o8.o8-light .pb-lead b{color:#e2560e;font-weight:900}
+.o8.o8-light .pb-lead .nw{display:inline-block}
+.o8.o8-light .pb-logo{display:inline-block;margin-top:clamp(20px,2.6vw,30px);background:#0a0a14;border-radius:22px;padding:clamp(20px,2.6vw,30px) clamp(30px,5vw,64px);box-shadow:0 24px 50px -30px rgba(10,10,20,.7)}
+.o8.o8-light .pb-logo img{display:block;height:clamp(52px,7vw,88px);width:auto}
 </style>
 </head>
 <body>
@@ -1786,6 +1809,10 @@ body.hide-kari .m-kari{display:none}
   <div class="pnote">
       <p>不要な作業を仕組みにしても、<b>不要な作業が早くなるだけ。</b></p>
       <p>現場を置き去りにして進めても、<b>現場の気持ちが離れるだけ。</b></p>
+    </div>
+    <div class="pbrand">
+      <p class="pb-lead">だから、<b>想い</b>と<b>仕組み</b>の<span class="nw">両方が必要です。</span></p>
+      <div class="pb-logo"><img src="images/logo-2026.png" alt="オモシク 想いと仕組みで面白く" width="552" height="128" loading="lazy"></div>
     </div>
   </div>
 
@@ -1918,55 +1945,55 @@ body.hide-kari .m-kari{display:none}
     <div class="sx-grid" data-rvg>
     <a class="sx" href="#sol-knowledge-silo">
       <span class="sx-arw" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      <span class="sx-head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><path d="M17 8.5h4M19 6.5v4"/></svg><strong class="sx-name">属人化をなくす</strong></span>
+      <span class="sx-head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><path d="M17 8.5h4M19 6.5v4"/></svg><strong class="sx-name"><small class="sx-kick">属人化</small>誰が休んでも、仕事が止まらない会社へ</strong></span>
       <span class="sx-sum">特定の人しか分からない仕事を、手順・判断・知識の順に、仕組みへ移します。</span>
       <span class="sx-iss"><span class="sx-label">こんな状況に</span><span class="sx-list"><span>担当が休んだ日は、その仕事が進まない</span><span>ベテランの退職までに、引き継ぎが終わりそうにない</span><span>質問が、いつも同じ人に集まる</span><span>手順書はあるが、古くて誰も開かない</span></span></span>
     </a>
     <a class="sx" href="#sol-inquiry-automation">
       <span class="sx-arw" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      <span class="sx-head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5h16v10H9.5L5.5 19v-3.5H4z"/><path d="M8 9.5h8M8 12.5h5"/></svg><strong class="sx-name">問い合わせ対応を軽くする</strong></span>
+      <span class="sx-head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5h16v10H9.5L5.5 19v-3.5H4z"/><path d="M8 9.5h8M8 12.5h5"/></svg><strong class="sx-name"><small class="sx-kick">問い合わせ対応</small>同じ質問に、何度も答えなくて済むように</strong></span>
       <span class="sx-sum">電話とメールに追われる窓口を、自分で調べられる場所と自動の応答で軽くします。</span>
       <span class="sx-iss"><span class="sx-label">こんな状況に</span><span class="sx-list"><span>毎日、同じ質問に答え続けている</span><span>答えられる人が少なく、お客様を待たせる</span><span>夜や休みの日の問い合わせに、応えられていない</span><span>社内からの質問で、管理部の手が止まる</span></span></span>
     </a>
     <a class="sx" href="#sol-genai-adoption">
       <span class="sx-arw" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      <span class="sx-head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5l1.9 5.1 5.1 1.9-5.1 1.9L12 17.5l-1.9-5.1L5 10.500l5.1-1.9z"/><path d="M18.5 16.500v4M16.500 18.500h4"/></svg><strong class="sx-name">生成AIを仕事に根づかせる</strong></span>
+      <span class="sx-head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5l1.9 5.1 5.1 1.9-5.1 1.9L12 17.5l-1.9-5.1L5 10.500l5.1-1.9z"/><path d="M18.5 16.500v4M16.500 18.500h4"/></svg><strong class="sx-name"><small class="sx-kick">生成AIの定着</small>AIを、全員が毎日使う道具に</strong></span>
       <span class="sx-sum">入れただけで終わらせず、毎日の仕事の中で使われる形を作ります。</span>
       <span class="sx-iss"><span class="sx-label">こんな状況に</span><span class="sx-list"><span>AIを入れたが、使うのは数人だけ</span><span>入れてよい情報が決まらず、先へ進めない</span><span>どこにでもある答えしか出ず、仕事に使えない</span><span>試しはしたが、ふだんの仕事に入れられない</span></span></span>
     </a>
     <a class="sx" href="#sol-customer-engagement">
       <span class="sx-arw" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      <span class="sx-head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19.500s-7-4.300-7-9.400A3.900 3.900 0 0 1 12 7.800a3.900 3.900 0 0 1 7 2.300c0 5.100-7 9.400-7 9.400z"/></svg><strong class="sx-name">お客様との接点を強くする</strong></span>
+      <span class="sx-head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19.500s-7-4.300-7-9.400A3.900 3.900 0 0 1 12 7.800a3.900 3.900 0 0 1 7 2.300c0 5.100-7 9.400-7 9.400z"/></svg><strong class="sx-name"><small class="sx-kick">お客様との接点</small>1回きりのお客様を、<span class="nw">また来るお客様に</span></strong></span>
       <span class="sx-sum">1回きりで終わらせず、また選んでもらうための接点を作ります。</span>
       <span class="sx-iss"><span class="sx-label">こんな状況に</span><span class="sx-list"><span>紙のカードなので、誰が来ているのか分からない</span><span>全員に送る配信の反応が、年々下がっている</span><span>お店とECで、会員の情報がつながっていない</span><span>作ったアプリが、開かれなくなった</span></span></span>
     </a>
     <a class="sx" href="#sol-web-leads">
       <span class="sx-arw" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      <span class="sx-head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.500"/><path d="M3.500 12h17M12 3.500c2.600 2.400 2.600 14.600 0 17M12 3.500c-2.600 2.400-2.600 14.600 0 17"/></svg><strong class="sx-name">Webからの問い合わせを増やす</strong></span>
+      <span class="sx-head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.500"/><path d="M3.500 12h17M12 3.500c2.600 2.400 2.600 14.600 0 17M12 3.500c-2.600 2.400-2.600 14.600 0 17"/></svg><strong class="sx-name"><small class="sx-kick">Web集客</small>見られているサイトを、<span class="nw">問い合わせが来るサイトに</span></strong></span>
       <span class="sx-sum">サイトを訪れた人が問い合わせに進むまでの流れを、調べた結果にもとづいて直します。</span>
       <span class="sx-iss"><span class="sx-label">こんな状況に</span><span class="sx-list"><span>サイトはあるが、問い合わせがほとんど無い</span><span>見られてはいるが、問い合わせまで進まない</span><span>広告をやめると、問い合わせも止まる</span><span>少し直すだけでも、制作会社に頼むしかない</span></span></span>
     </a>
     <a class="sx" href="#sol-sales-efficiency">
       <span class="sx-arw" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      <span class="sx-head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.500h16"/><path d="M6.500 16v-4M11 16V8.500M15.500 16v-6M20 16V5.500"/></svg><strong class="sx-name">営業とお客様の管理を楽にする</strong></span>
+      <span class="sx-head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.500h16"/><path d="M6.500 16v-4M11 16V8.500M15.500 16v-6M20 16V5.500"/></svg><strong class="sx-name"><small class="sx-kick">営業・顧客管理</small>案件の進み具合が、<span class="nw">会議の前に分かる</span></strong></span>
       <span class="sx-sum">案件とお客様の情報を1か所に集め、営業が売る活動に使える時間を増やします。</span>
       <span class="sx-iss"><span class="sx-label">こんな状況に</span><span class="sx-list"><span>お客様の情報を、担当がそれぞれ持っている</span><span>案件の進み具合が、会議で聞くまで分からない</span><span>道具は入れたが、誰も入力していない</span><span>見積と受注を、何度も打ち直している</span></span></span>
     </a>
     <a class="sx" href="#sol-security">
       <span class="sx-arw" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      <span class="sx-head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.500l7 2.800v5.200c0 4.300-2.900 7.400-7 9-4.100-1.600-7-4.700-7-9V6.300z"/><path d="M9 12l2.200 2.200L15.200 10"/></svg><strong class="sx-name">安全に使える状態にする</strong></span>
+      <span class="sx-head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.500l7 2.800v5.200c0 4.300-2.900 7.400-7 9-4.100-1.600-7-4.700-7-9V6.300z"/><path d="M9 12l2.200 2.200L15.200 10"/></svg><strong class="sx-name"><small class="sx-kick">セキュリティ</small>取引先の安全確認に、すぐ答えられる</strong></span>
       <span class="sx-sum">取引先からの求めや、もしもの時への不安に、点検と決まりづくりで応えます。</span>
       <span class="sx-iss"><span class="sx-label">こんな状況に</span><span class="sx-list"><span>取引先の安全確認の質問票に、答えを書けない</span><span>公開しているサイトや仕組みを、長く更新していない</span><span>辞めた人・異動した人の利用権が残ったまま</span><span>AIに入れてよい情報の決まりが無い</span></span></span>
     </a>
     <a class="sx" href="#sol-labor-shortage">
       <span class="sx-arw" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      <span class="sx-head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="8" width="14" height="10.500" rx="2"/><path d="M12 8V4.500M9.300 12.500v1.500M14.700 12.500v1.500M3 12.500v3M21 12.500v3"/><circle cx="12" cy="3.800" r=".8"/></svg><strong class="sx-name">人手不足を自動化で補う</strong></span>
+      <span class="sx-head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="8" width="14" height="10.500" rx="2"/><path d="M12 8V4.500M9.300 12.500v1.500M14.700 12.500v1.500M3 12.500v3M21 12.500v3"/><circle cx="12" cy="3.800" r=".8"/></svg><strong class="sx-name"><small class="sx-kick">人手不足</small>人を増やさずに、仕事が回る</strong></span>
       <span class="sx-sum">採用で埋まらない手を、決まった作業の自動化と、AIによる受付や下書きで補います。</span>
       <span class="sx-iss"><span class="sx-label">こんな状況に</span><span class="sx-list"><span>事務が終わらず、残業が続く</span><span>電話とメールの対応だけで、1日が過ぎる</span><span>現場の人が、事務に時間を取られている</span><span>人が辞めるたびに、仕事が回らなくなる</span></span></span>
     </a>
     <a class="sx" href="#sol-system-integration">
       <span class="sx-arw" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      <span class="sx-head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4 4 0 0 0 5.700 0l3-3a4 4 0 0 0-5.700-5.700l-1 1"/><path d="M14 10a4 4 0 0 0-5.700 0l-3 3a4 4 0 0 0 5.700 5.700l1-1"/></svg><strong class="sx-name">システムをつなぎ、二重入力をなくす</strong></span>
+      <span class="sx-head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4 4 0 0 0 5.700 0l3-3a4 4 0 0 0-5.700-5.700l-1 1"/><path d="M14 10a4 4 0 0 0-5.700 0l-3 3a4 4 0 0 0 5.700 5.700l1-1"/></svg><strong class="sx-name"><small class="sx-kick">システム連携</small>同じ数字を打つのは、1回だけに</strong></span>
       <span class="sx-sum">同じデータを何度も打ち直す作業を、つなぐ仕組みに置き換えます。</span>
       <span class="sx-iss"><span class="sx-label">こんな状況に</span><span class="sx-list"><span>同じ受注を、いくつものシステムに入れている</span><span>CSVの書き出しと取り込みを、毎日手でやっている</span><span>部門ごとに、お客様や商品の番号が違う</span><span>在庫や進み具合の数字が、いまの状態と合っていない</span></span></span>
     </a>
@@ -1994,55 +2021,12 @@ body.hide-kari .m-kari{display:none}
 
 
     <ol class="method-list">
-
-      <li class="method-step">
-
-        <span class="method-num">1</span>
-
-        <div class="method-body"><h3>現状分析・戦略設計</h3><p>事業課題を深くヒアリングし、データと経験から最適な戦略を設計。</p></div>
-
-      </li>
-
-      <li class="method-step">
-
-        <span class="method-num">2</span>
-
-        <div class="method-body"><h3>要件定義</h3><p>戦略をもとに、必要な機能・データ・運用を整理し、作るべきものを明確に定義。</p></div>
-
-      </li>
-
-      <li class="method-step">
-
-        <span class="method-num">3</span>
-
-        <div class="method-body"><h3>実装・システム開発</h3><p>戦略を実行可能なシステム・施策に落とし込み、高速で実装。</p></div>
-
-      </li>
-
-      <li class="method-step">
-
-        <span class="method-num">4</span>
-
-        <div class="method-body"><h3>運用・定着支援</h3><p>現場に寄り添い、運用設計と改善で成果が出る状態へ定着。</p></div>
-
-      </li>
-
-      <li class="method-step">
-
-        <span class="method-num">5</span>
-
-        <div class="method-body"><h3>成果改善・拡張</h3><p>データで効果検証し、改善を繰り返して成果を最大化・拡張。</p></div>
-
-      </li>
-
-      <li class="method-step">
-
-        <span class="method-num">6</span>
-
-        <div class="method-body"><h3>事業成長の加速</h3><p>仕組みが自走する状態をつくり、事業成長を加速させます。</p></div>
-
-      </li>
-
+      <li class="method-step"><span class="method-phase">決める</span><span class="method-num">1</span><div class="method-body"><h3>想いを言葉にする<small>コーチング</small></h3><p>社長との対話で、何のために、どこへ向かうのかを、言葉と数字にします。</p></div></li>
+      <li class="method-step"><span class="method-num">2</span><div class="method-body"><h3>現場と一緒に、いまを並べる<small>コーチング × 業務設計</small></h3><p>担当の方に聞きながら、仕事の流れを、最後に要る物から順に並べます。</p></div></li>
+      <li class="method-step"><span class="method-num">3</span><div class="method-body"><h3>業務を再設計する<small>業務設計</small></h3><p>やめる作業、残す作業、AIに任せる作業を、責任者の方と決めます。</p></div></li>
+      <li class="method-step"><span class="method-phase">作る</span><span class="method-num">4</span><div class="method-body"><h3>見せながら作る<small>エンジニアリング</small></h3><p>試作を早く見せ、現場の声で直しながら、仕組みにします。</p></div></li>
+      <li class="method-step"><span class="method-phase">根づかせる</span><span class="method-num">5</span><div class="method-body"><h3>現場が自分で回す<small>コーチング</small></h3><p>担当の方が自分で直せるように、手順と考え方をお渡しします。</p></div></li>
+      <li class="method-step"><span class="method-num">6</span><div class="method-body"><h3>数字で確かめ、次へ広げる<small>コンサルティング</small></h3><p>結果を数字で見て、次の業務、次の部門へ広げます。</p></div></li>
     </ol>
 
   </div>
