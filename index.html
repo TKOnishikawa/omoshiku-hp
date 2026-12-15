@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>オモシク | 売上・利益を伸ばすAI・DXを、戦略から実装まで。</title>
+<title>オモシク | 売上と利益をのばすAI・DX参謀</title>
 <meta name="description" content="売上・利益の伸びを止めている所を見つけ、AI・データ・システムで仕組みにして実装します。外資コンサル出身の代表が、戦略づくりから現場での定着まで一貫して担当。まずは無料相談から。">
-<meta property="og:title" content="オモシク | 売上・利益を伸ばすAI・DXを、戦略から実装まで。">
+<meta property="og:title" content="オモシク | 売上と利益をのばすAI・DX参謀">
 <meta property="og:description" content="売上・利益の伸びを止めている所を見つけ、AI・データ・システムで仕組みにして実装します。まずは無料相談から。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://omoshiku.jp/">
@@ -2025,6 +2025,25 @@ header.nav .btn{white-space:nowrap}
   .hero h1 .h1-s{min-height:86px;font-size:21px}
 }
 
+/* ===== スマホの冒頭: 大きい見出しを少し小さく、顔の丸の位置を調整 ===== */
+@media (max-width:760px){
+  .hero h1 .h1-l{font-size:clamp(25px,8.7vw,38px)}
+  .hero .hero-face,.hero .hero-grid>div>.hero-face{width:92px;margin:-12px 0 4px 10px}
+  .hero h1 .h1-s{min-height:80px}
+}
+
+/* ===== 見出し: 売上と利益をのばすAI・DX参謀 ===== */
+@media (max-width:760px){
+  .hero h1 .h1-s{display:block;min-height:0;font-size:23px;line-height:1.5}
+  .hero h1 .h1-l{clear:none;display:block;font-size:clamp(31px,9.9vw,41px);line-height:1.25;margin-top:0}
+  .hero .hero-face,.hero .hero-grid>div>.hero-face{width:clamp(84px,24vw,96px);margin:-4px 0 6px 8px}
+  .hero .hero-mid{clear:both}
+}
+
+/* ===== 見出しの中黒を詰める ===== */
+.hero h1 .h1-dot{display:inline-block;margin:0 -.24em}
+@media (max-width:760px){.hero h1 .h1-l{font-size:clamp(36px,12vw,50px);line-height:1.2}.hero h1 .h1-s{font-size:22px}}
+
 /* 本番: 仮の印は表示しない */
 .mk .m-kari{display:none!important}
 </style>
@@ -2054,7 +2073,7 @@ header.nav .btn{white-space:nowrap}
   <div class="wrap hero-grid">
     <div>
       <div class="hero-face"><a class="hf-disc" href="#profile" aria-label="代表 西川太雄の紹介へ"><img src="images/profile-cutout.png" alt="合同会社オモシク 代表 西川太雄" width="236" height="278"></a></div>
-      <h1><span class="h1-s"><span class="p">売上・利益を伸ばす</span><span class="p">AI・DXを、</span></span><br><span class="h1-l"><span class="p"><span class="accent">戦略</span>から</span><span class="p"><span class="accent">実装</span>まで。</span></span></h1>
+      <h1><span class="h1-s"><span class="p">売上と利益をのばす</span></span><br><span class="h1-l"><span class="p"><span class="accent">AI<span class="h1-dot">・</span>DX参謀</span></span></span></h1>
       <p class="hero-mid">社長がいなくても成長する組織をつくる</p>
       <p class="hero-sub"><span class="kb">外資コンサル、</span><span class="kb">マーケティング責任者、</span><span class="kb">開発マネージャーを経験し、</span><span class="kb hs-num">事業を<b>一年で10億円</b>伸ばした代表が、</span><br class="hs-pc"><span class="kb hs-pc">戦略づくりから、</span><span class="kb hs-pc">AI・データ・システムづくり、</span><span class="kb hs-pc">現場での定着まで、</span><span class="kb">一貫して伴走します。</span></p>
       <div class="hero-cta">
