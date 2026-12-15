@@ -1631,6 +1631,39 @@ body.hide-kari .m-kari{display:none}
   .mk .ckshots img{position:static;width:100%}
   .mk .ck-note{text-align:left}
 }
+
+/* ===== 冒頭: ご相談の多いテーマ（カード） ===== */
+.hero .hero-themes{max-width:1040px;border-top:0;padding-top:0;margin-top:clamp(28px,3.4vw,44px)}
+.hero .ht-label{display:flex;align-items:center;gap:14px;margin:0 0 14px;color:var(--text-dim)}
+.hero .ht-label::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(255,255,255,.18),transparent)}
+.hero .hero-themes ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.hero .hero-themes a{display:flex;align-items:center;gap:12px;height:100%;padding:14px 14px 14px 16px;border-radius:14px;border:1px solid rgba(255,255,255,.12);border-bottom:1px solid rgba(255,255,255,.12);background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.02));color:var(--text);font-size:14.5px;font-weight:700;line-height:1.45;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);transition:transform .3s,border-color .3s,background .3s,box-shadow .3s}
+.hero .hero-themes a::before{content:none}
+.hero .ht-ico{flex:none;width:38px;height:38px;border-radius:10px;display:grid;place-items:center;color:#ff8a3d;background:rgba(255,110,22,.13);transition:background .3s,color .3s}
+.hero .ht-ico svg{width:20px;height:20px}
+.hero .ht-tx{flex:1;word-break:auto-phrase}
+.hero .ht-arw{flex:none;width:16px;height:16px;color:var(--text-mut);transition:transform .3s,color .3s}
+.hero .hero-themes a:hover,.hero .hero-themes a:focus-visible{transform:translateY(-3px);border-color:rgba(255,122,24,.6);background:linear-gradient(180deg,rgba(255,110,22,.14),rgba(255,110,22,.04));box-shadow:0 16px 34px -18px rgba(255,90,31,.55);color:#fff}
+.hero .hero-themes a:hover .ht-ico{background:linear-gradient(135deg,#ff8a1e,#f53a16);color:#fff}
+.hero .hero-themes a:hover .ht-arw{transform:translateX(4px);color:#ff8a3d}
+@media (max-width:1080px){.hero .hero-themes ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.hero .hero-themes ul{flex-direction:initial;gap:10px}.hero .hero-themes a{font-size:13.5px;padding:12px 10px 12px 12px;gap:10px}.hero .ht-ico{width:32px;height:32px}.hero .ht-arw{display:none}}
+@media (prefers-reduced-motion:reduce){.hero .hero-themes a,.hero .ht-arw,.hero .ht-ico{transition:none}}
+
+/* ===== 冒頭のカード: 画像のアイコン ===== */
+.hero .ht-ico.ht-img{width:46px;height:46px;border-radius:0;background:none}
+.hero .ht-ico.ht-img img{display:block;width:100%;height:100%;object-fit:contain;transition:transform .35s}
+.hero .hero-themes a:hover .ht-ico.ht-img{background:none}
+.hero .hero-themes a:hover .ht-ico.ht-img img{transform:scale(1.1) rotate(-4deg)}
+@media (max-width:640px){.hero .ht-ico.ht-img{width:38px;height:38px}}
+@media (prefers-reduced-motion:reduce){.hero .ht-ico.ht-img img{transition:none}}
+
+/* ===== プロフィールの写真: 前の版と同じ入れ方（切り抜き＋後ろの光＋足元の影） ===== */
+.prof-photo.prof-cut{position:relative;background:none;border-radius:0;overflow:visible;aspect-ratio:262/300;max-width:340px;width:100%;margin-inline:auto;display:flex;align-items:flex-end;justify-content:center}
+.prof-photo.prof-cut::before{content:"";position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);width:91%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(255,110,20,.32) 0%,rgba(245,58,22,.10) 42%,transparent 68%);z-index:0}
+.prof-photo.prof-cut::after{content:"";position:absolute;left:50%;bottom:1.4%;transform:translateX(-50%);width:69%;height:7.4%;border-radius:50%;background:rgba(0,0,0,.45);filter:blur(12px);z-index:0}
+.prof-photo.prof-cut img{position:relative;z-index:1;width:90%;height:auto;object-fit:contain;object-position:center;border:none;border-radius:0;filter:grayscale(.28) sepia(.16) saturate(1.32) brightness(1.07) contrast(1.02) drop-shadow(0 14px 24px rgba(0,0,0,.5))}
+@media (max-width:900px){.cred.sec.cred-prof .prof-photo.prof-cut{max-width:230px;width:230px;aspect-ratio:262/300}}
 </style>
 </head>
 <body>
@@ -1667,10 +1700,10 @@ body.hide-kari .m-kari{display:none}
       <div class="hero-themes">
         <p class="ht-label">ご相談の多いテーマ</p>
         <ul>
-          <li><a href="#svc-keiei">数字で経営を見えるようにする</a></li>
-          <li><a href="#svc-ai">手作業をAIで減らす</a></li>
-          <li><a href="#service">売れる人のやり方を全員に</a></li>
-          <li><a href="#svc-ec">ECのリピート売上を伸ばす</a></li>
+          <li><a href="#svc-keiei"><span class="ht-ico ht-img"><img src="img/ico-keiei.png" alt="" width="224" height="224"></span><span class="ht-tx">数字で経営を見える化する</span><svg class="ht-arw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+          <li><a href="#svc-ai"><span class="ht-ico ht-img"><img src="img/ico-ai.png" alt="" width="224" height="224"></span><span class="ht-tx">AIで業務自動化</span><svg class="ht-arw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+          <li><a href="#service"><span class="ht-ico ht-img"><img src="img/ico-sales.png" alt="" width="224" height="224"></span><span class="ht-tx">トップ営業のやり方を全員に</span><svg class="ht-arw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+          <li><a href="#svc-ec"><span class="ht-ico ht-img"><img src="img/ico-ltv.png" alt="" width="224" height="224"></span><span class="ht-tx">顧客のLTVを最大化する</span><svg class="ht-arw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
         </ul>
       </div>
     </div>
@@ -1772,7 +1805,7 @@ body.hide-kari .m-kari{display:none}
       <h2 class="h2" id="cred-title"><span class="p"><span class="accent">外資コンサル品質</span>で、</span><span class="p">戦略と実装まで</span><span class="p">一気通貫で支援します。</span></h2>
     </div>
     <div class="prof">
-      <div class="prof-photo"><img src="images/profile-2026.png" alt="代表 西川太雄の写真" width="777" height="910"></div>
+      <div class="prof-photo prof-cut"><img src="images/profile-cutout.png" alt="代表 西川太雄の写真" width="236" height="278"></div>
       <div>
         <p class="prof-en">Takao Nishikawa</p>
         <p class="prof-role">合同会社オモシク 代表<b>西川 太雄</b></p>
