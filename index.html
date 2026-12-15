@@ -1826,6 +1826,15 @@ body.hide-kari .m-kari{display:none}
 }
 @media (prefers-reduced-motion:reduce){.hero .hf-shot{transition:none}}
 
+/* ===== 冒頭の顔の丸: すっきりした形（オレンジの地、札なし） ===== */
+.hero .hf-disc{background:radial-gradient(circle at 35% 30%,#ffb347,#ff6e16 55%,#f53a16);border:4px solid #f3efe9;box-shadow:10px 10px 0 rgba(255,110,22,.28),0 30px 60px -20px rgba(255,90,31,.55)}
+.hero .hf-disc img{filter:saturate(1.05) contrast(1.02) drop-shadow(0 8px 14px rgba(0,0,0,.3))}
+@media (min-width:761px){.hero .hero-grid{padding-block:clamp(40px,5.4vw,76px)}}
+@media (max-width:760px){
+  .hero .hf-disc{border-width:3px;box-shadow:4px 4px 0 rgba(255,110,22,.3)}
+  .hero .hero-sub br{display:none}
+}
+
 /* 本番: 仮の印は表示しない */
 .mk .m-kari{display:none!important}
 </style>
@@ -1854,10 +1863,10 @@ body.hide-kari .m-kari{display:none}
   <div class="hero-particles" id="heroParticles" aria-hidden="true"></div>
   <div class="wrap hero-grid">
     <div>
-      <div class="hero-face"><a class="hf-disc" href="#profile" aria-label="代表 西川太雄の紹介へ"><img src="images/profile-cutout.png" alt="合同会社オモシク 代表 西川太雄" width="236" height="278"></a><p class="hf-name"><b>西川 太雄</b><span>合同会社オモシク 代表</span></p><a class="hf-shot" href="#svc-keiei" aria-label="経営コクピットの紹介へ"><img src="img/cockpit-heat.jpg" alt="経営コクピットの画面の見本" width="1280" height="845" loading="lazy"></a></div>
+      <div class="hero-face"><a class="hf-disc" href="#profile" aria-label="代表 西川太雄の紹介へ"><img src="images/profile-cutout.png" alt="合同会社オモシク 代表 西川太雄" width="236" height="278"></a></div>
       <h1><span class="h1-s"><span class="p">売上・利益を伸ばす</span><span class="p">仕組みを、</span></span><br><span class="h1-l"><span class="p"><span class="accent">戦略</span>から</span><span class="p"><span class="accent">実装</span>まで。</span></span></h1>
       <p class="hero-mid">社長がいなくても成長する組織をつくる</p>
-      <p class="hero-sub"><span class="p">戦略づくりから、</span><span class="p">AI・データ・システムづくり、</span><span class="p">現場での定着まで、</span><span class="p">一貫して伴走します。</span></p>
+      <p class="hero-sub"><span class="p">外資コンサル、</span><span class="p">マーケティング責任者、</span><span class="p">開発マネージャーを経験した代表が、</span><br><span class="p">戦略づくりから、</span><span class="p">AI・データ・システムづくり、</span><span class="p">現場での定着まで、</span><span class="p">一貫して伴走します。</span></p>
       <div class="hero-cta">
         <a class="btn btn-primary hero-btn" href="#contact">無料相談する<span class="arw">→</span></a>
         <div class="hero-assure">
