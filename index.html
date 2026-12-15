@@ -1603,6 +1603,34 @@ body.hide-kari .m-kari{display:none}
 
 /* 本番: 仮の印は表示しない */
 .mk .m-kari{display:none!important}
+
+/* ===== 冒頭: ご相談の多いテーマ ===== */
+.hero .hero-mid{word-break:auto-phrase;line-break:strict}
+.hero .hero-themes{margin-top:clamp(26px,3.2vw,40px);padding-top:18px;border-top:1px solid rgba(255,255,255,.12);max-width:860px}
+.hero .ht-label{font-size:12.5px;font-weight:700;letter-spacing:.12em;color:var(--text-mut);margin:0 0 10px}
+.hero .hero-themes ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px 22px}
+.hero .hero-themes a{display:inline-flex;align-items:center;gap:8px;font-size:14.5px;color:var(--text-dim);padding:6px 0;border-bottom:1px solid transparent;transition:color .25s,border-color .25s}
+.hero .hero-themes a::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent);flex:none}
+.hero .hero-themes a:hover,.hero .hero-themes a:focus-visible{color:var(--text);border-bottom-color:var(--accent)}
+@media (max-width:640px){.hero .hero-themes ul{flex-direction:column;gap:2px}.hero .hero-themes a{font-size:15px;padding:9px 0}}
+
+/* ===== 経営コクピット: 画面の見本を2枚ずらして重ねる ===== */
+.mk .ckshots{position:relative;aspect-ratio:100/84;margin-bottom:14px}
+.mk .ckshots img{position:absolute;width:82%;height:auto;border-radius:10px;border:1px solid rgba(255,255,255,.18);box-shadow:0 26px 50px -20px rgba(0,0,0,.75);transition:transform .35s}
+.mk .ckshots .ck1{left:0;top:0}
+.mk .ckshots .ck2{right:0;bottom:0}
+.mk .ckshots img:hover{transform:translateY(-4px);z-index:2}
+@media(prefers-reduced-motion:reduce){.mk .ckshots img{transition:none}}
+
+/* ===== 経営コクピットの見本: 横幅いっぱい、重なりを小さく ===== */
+.mk .ckshots{aspect-ratio:100/47;margin:clamp(36px,5vw,64px) 0 12px}
+.mk .ckshots img{width:59%}
+.mk .ck-note{text-align:right}
+@media(max-width:760px){
+  .mk .ckshots{aspect-ratio:auto;display:grid;gap:14px}
+  .mk .ckshots img{position:static;width:100%}
+  .mk .ck-note{text-align:left}
+}
 </style>
 </head>
 <body>
@@ -1631,12 +1659,20 @@ body.hide-kari .m-kari{display:none}
     <div>
       <h1><span class="p">売上・利益を伸ばす</span><span class="p">仕組みを、</span><br><span class="p"><span class="accent">戦略</span>から<span class="accent">実装</span>まで。</span></h1>
       <p class="hero-mid">社長がいなくても成長する組織をつくる</p>
-      <p class="hero-sub"><span class="p">外資コンサル品質の戦略と、</span><span class="p">AI・データ・システムの実装力で、</span><span class="p">売上・利益のボトルネックを解消します。</span><br><span class="p">戦略づくりから現場での定着まで、</span><span class="p">一貫して伴走します。</span></p>
+      <p class="hero-sub"><span class="p">戦略づくりから、</span><span class="p">AI・データ・システムづくり、</span><span class="p">現場での定着まで、</span><span class="p">一貫して伴走します。</span></p>
       <div class="cta-row">
         <a class="btn btn-primary btn-lg" href="#contact">無料相談する<span class="arw">→</span></a>
-        <a class="btn btn-outline btn-lg" href="#service">支援の領域を見る<span class="arw">→</span></a>
       </div>
       <p class="cta-note">60分・オンライン。1週間以内に、伸ばす数字・止めている所・3か月の一手を1枚のプランにしてお渡しします。</p>
+      <div class="hero-themes">
+        <p class="ht-label">ご相談の多いテーマ</p>
+        <ul>
+          <li><a href="#svc-keiei">数字で経営を見えるようにする</a></li>
+          <li><a href="#svc-ai">手作業をAIで減らす</a></li>
+          <li><a href="#service">売れる人のやり方を全員に</a></li>
+          <li><a href="#svc-ec">ECのリピート売上を伸ばす</a></li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>
@@ -1827,8 +1863,8 @@ body.hide-kari .m-kari{display:none}
       <a class="m-lk" href="#svc-ai">業務改善を詳しく見る<i>→</i></a><a class="m-lk" href="#svc-ai">事務の仕事での使いどころ<i>→</i></a><a class="m-lk" href="#svc-ai">よくある失敗と、正しい順番<i>→</i></a></div></article>
     <article class="m-col"><img src="img/svc-sales.jpg" alt="" loading="lazy" onerror="this.remove()"><div class="m-col-in"><span class="m-ol"></span><p class="m-en">Sales</p><h3>営業強化支援</h3><p class="m-one">売れる人のやり方を、チーム全員のものにしたい会社に。</p>
       <a class="m-lk" href="#contact">まず相談する<i>→</i></a><a class="m-lk" href="#sol-sales-efficiency">営業とお客様の管理を楽にする<i>→</i></a><a class="m-lk m-soon" href="#contact">詳しいページ（準備中）</a></div></article>
-    <article class="m-col"><img src="img/svc-ec.jpg" alt="" loading="lazy" onerror="this.remove()"><div class="m-col-in"><span class="m-ol"></span><p class="m-en">E-commerce</p><h3>ECのリピート<br>売上向上支援</h3><p class="m-one">新規は取れるのに、2回目・3回目が続かないECに。</p>
-      <a class="m-lk" href="#svc-ec">ECリピートを詳しく見る<i>→</i></a><a class="m-lk" href="#svc-ec">2回目の購入が増えた時の試算<i>→</i></a><a class="m-lk" href="#sol-customer-engagement">お客様との接点を強くする<i>→</i></a></div></article>
+    <article class="m-col"><img src="img/svc-ec.jpg" alt="" loading="lazy" onerror="this.remove()"><div class="m-col-in"><span class="m-ol"></span><p class="m-en">Customer LTV</p><h3>顧客のLTV<br>最大化支援</h3><p class="m-one">新規は取れるのに、2回目・3回目が続かないECに。</p>
+      <a class="m-lk" href="#svc-ec">LTV最大化を詳しく見る<i>→</i></a><a class="m-lk" href="#svc-ec">2回目の購入が増えた時の試算<i>→</i></a><a class="m-lk" href="#sol-customer-engagement">お客様との接点を強くする<i>→</i></a></div></article>
   </div>
 </section>
 
@@ -2112,20 +2148,15 @@ body.hide-kari .m-kari{display:none}
       <p class="m-note" style="color:var(--on-dark-2)">「3日間の後」は目指す姿です。まだ測っていません。</p>
     </div>
     <div>
-      <div class="m-dash"><b>会社の今月（見本）</b>
-        <div class="m-br"><span>全社</span><i style="--w:71%"></i><em>目標まで あと29</em></div>
-        <div class="m-br"><span>営業1部</span><i style="--w:82%"></i><em>あと18</em></div>
-        <div class="m-br"><span>営業2部</span><i style="--w:58%"></i><em>あと42</em></div>
-        <div class="m-br"><span>通販</span><i style="--w:91%"></i><em>あと9</em></div>
-        <p>棒＝今の実績　線＝今日の時点で届いていたい位置</p>
-        <b style="margin-top:16px">AIに聞く（見本）</b>
-        <p>「営業2部が遅れている理由は？」→ 取引先ごと・商品ごとの差を、同じデータから答えます。</p>
-        <p style="font-size:11.5px">画面は説明用の見本で、名前と数字は架空です。</p>
-      </div>
-      <div class="m-price"><div><span>モニター（3社まで）</span><b>0<small>円</small></b></div><div><span>通常</span><b class="m-sub">100<small>万円</small></b></div></div>
-      <p class="m-note" style="color:var(--on-dark-2)">モニターの条件は、事例としての掲載と、アンケートへのご協力です。<span class="m-kari">仮</span></p>
+      <div class="m-price"><div><span>3日間</span><b>20〜30<small>万円</small></b></div></div>
+      <p class="m-note" style="color:var(--on-dark-2)">金額は、お話を伺ってからお見積りします。</p>
     </div>
   </div>
+  <div class="ckshots">
+    <img class="ck1" src="img/cockpit-trend.jpg" alt="経営コクピットの画面の見本。週ごとの売上の棒と、粗利率の折れ線" width="1280" height="858" loading="lazy">
+    <img class="ck2" src="img/cockpit-heat.jpg" alt="経営コクピットの画面の見本。得意先と品目ごとの粗利率を、色の濃さで見比べる表" width="1280" height="845" loading="lazy">
+  </div>
+  <p class="m-note ck-note" style="color:var(--on-dark-2)">画面は見本です。社名と数字は架空のものです。</p>
 </div></section>
 
 <section class="m-sec"><div class="m-wrap m-narrow2">
@@ -2272,7 +2303,7 @@ body.hide-kari .m-kari{display:none}
 <section class="m-pgh m-on-photo">
   <div class="m-vbg"><img src="img/svc-ec.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
   <div class="m-wrap">
-    <nav class="m-crumb" aria-label="現在地"><a href="#top">トップ</a><span>/</span><a href="#service">支援の領域</a><span>/</span>ECのリピート売上向上支援</nav>
+    <nav class="m-crumb" aria-label="現在地"><a href="#top">トップ</a><span>/</span><a href="#service">支援の領域</a><span>/</span>顧客のLTV最大化支援</nav>
     <p class="m-eye">Service 04 ／ E-commerce</p>
     <h1>ECのリピート売上を、<br>データと実行で伸ばす。</h1>
     <p class="m-lead">2回目・3回目の購入を増やす支援です。購入・会員・配信のデータをつなぎ、「誰に・いつ・何を届けるか」を決め、LINEとメールの配信づくりから結果の確認まで受け持ちます。</p>
@@ -2493,7 +2524,7 @@ body.hide-kari .m-kari{display:none}
 </div></section>
 <section class="m-sec" style="padding-top:0"><div class="m-wrap m-narrow2">
   <p class="m-eye">Service</p><h2>この課題に向く支援</h2>
-  <div class="m-acards"><a class="m-acard" href="#svc-ec"><span class="m-en">SERVICE</span><h4>ECの新規・リピート売上向上支援</h4><p>新規は取れるのに、2回目・3回目が続かないECに。</p><span class="m-go">詳しく見る<i>→</i></span></a></div>
+  <div class="m-acards"><a class="m-acard" href="#svc-ec"><span class="m-en">SERVICE</span><h4>顧客のLTV最大化支援</h4><p>新規は取れるのに、2回目・3回目が続かないECに。</p><span class="m-go">詳しく見る<i>→</i></span></a></div>
 </div></section>
 <section class="m-sec" style="padding-top:0"><div class="m-wrap m-narrow2">
   <p class="m-eye">FAQ</p><h2>よくある質問</h2>
@@ -2527,7 +2558,7 @@ body.hide-kari .m-kari{display:none}
 </div></section>
 <section class="m-sec" style="padding-top:0"><div class="m-wrap m-narrow2">
   <p class="m-eye">Service</p><h2>この課題に向く支援</h2>
-  <div class="m-acards"><a class="m-acard" href="#svc-ec"><span class="m-en">SERVICE</span><h4>ECの新規・リピート売上向上支援</h4><p>新規は取れるのに、2回目・3回目が続かないECに。</p><span class="m-go">詳しく見る<i>→</i></span></a></div>
+  <div class="m-acards"><a class="m-acard" href="#svc-ec"><span class="m-en">SERVICE</span><h4>顧客のLTV最大化支援</h4><p>新規は取れるのに、2回目・3回目が続かないECに。</p><span class="m-go">詳しく見る<i>→</i></span></a></div>
 </div></section>
 <section class="m-sec" style="padding-top:0"><div class="m-wrap m-narrow2">
   <p class="m-eye">FAQ</p><h2>よくある質問</h2>
