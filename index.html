@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>オモシク | 売上・利益を伸ばす仕組みを、戦略から実装まで。</title>
+<title>オモシク | 売上・利益を伸ばすAI・DXを、戦略から実装まで。</title>
 <meta name="description" content="売上・利益の伸びを止めている所を見つけ、AI・データ・システムで仕組みにして実装します。外資コンサル出身の代表が、戦略づくりから現場での定着まで一貫して担当。まずは無料相談から。">
-<meta property="og:title" content="オモシク | 売上・利益を伸ばす仕組みを、戦略から実装まで。">
+<meta property="og:title" content="オモシク | 売上・利益を伸ばすAI・DXを、戦略から実装まで。">
 <meta property="og:description" content="売上・利益の伸びを止めている所を見つけ、AI・データ・システムで仕組みにして実装します。まずは無料相談から。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://omoshiku.jp/">
@@ -2002,6 +2002,23 @@ header.nav .btn{white-space:nowrap}
   .hero .hero-face .hf-disc{border-width:1.5px;box-shadow:3px 3px 0 rgba(255,110,22,.3)}
 }
 
+/* ===== VISIONの本文の強調 ===== */
+.vision-body .vb-em{font-size:17.5px;font-weight:700;line-height:1.85;color:var(--navy);border-left:3px solid #ff6e16;padding:2px 0 2px 16px;margin-top:14px}
+.vision-body .vb-em+p{margin-top:14px}
+.vision-body .vb-mk{font-weight:700;color:var(--navy);background:linear-gradient(transparent 62%,rgba(255,110,22,.3) 62%);-webkit-box-decoration-break:clone;box-decoration-break:clone}
+@media (max-width:760px){
+  .vision-body .vb-em{font-size:16px;line-height:1.8;padding-left:13px}
+  .vision-body .vb-em br{display:none}
+}
+
+/* ===== スマホの顔の丸: 大きくして、小さい見出し2行の右に ===== */
+.hero .hero-themes{margin-top:clamp(22px,2.6vw,34px)}
+@media (max-width:760px){
+  .hero .hero-face,.hero .hero-grid>div>.hero-face{width:clamp(96px,29vw,116px);margin:0 0 6px 10px}
+  .hero h1 .h1-s{min-height:clamp(100px,30vw,120px);font-size:22px}
+  .hero .hero-assure{margin-top:14px}
+}
+
 /* 本番: 仮の印は表示しない */
 .mk .m-kari{display:none!important}
 </style>
@@ -2031,22 +2048,16 @@ header.nav .btn{white-space:nowrap}
   <div class="wrap hero-grid">
     <div>
       <div class="hero-face"><a class="hf-disc" href="#profile" aria-label="代表 西川太雄の紹介へ"><img src="images/profile-cutout.png" alt="合同会社オモシク 代表 西川太雄" width="236" height="278"></a></div>
-      <h1><span class="h1-s"><span class="p">売上・利益を伸ばす</span><span class="p">仕組みを、</span></span><br><span class="h1-l"><span class="p"><span class="accent">戦略</span>から</span><span class="p"><span class="accent">実装</span>まで。</span></span></h1>
+      <h1><span class="h1-s"><span class="p">売上・利益を伸ばす</span><span class="p">AI・DXを、</span></span><br><span class="h1-l"><span class="p"><span class="accent">戦略</span>から</span><span class="p"><span class="accent">実装</span>まで。</span></span></h1>
       <p class="hero-mid">社長がいなくても成長する組織をつくる</p>
       <p class="hero-sub"><span class="kb">外資コンサル、</span><span class="kb">マーケティング責任者、</span><span class="kb">開発マネージャーを経験し、</span><span class="kb hs-num">事業を<b>一年で10億円</b>伸ばした代表が、</span><br class="hs-pc"><span class="kb hs-pc">戦略づくりから、</span><span class="kb hs-pc">AI・データ・システムづくり、</span><span class="kb hs-pc">現場での定着まで、</span><span class="kb">一貫して伴走します。</span></p>
       <div class="hero-cta">
         <a class="btn btn-primary hero-btn" href="#contact">無料相談する<span class="arw">→</span></a>
         <div class="hero-assure">
-          <p class="ha-main">相談の後、3日以内に<br><span class="ha-l2"><b>「伸びを止めている所と、次の一手」</b>をお渡し</span></p>
-          <p class="ha-note">ご依頼に進まなくても、社内でそのまま使えます。</p>
-          <ul class="ha-list">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.200 4.200L19 7"/></svg>60分・オンライン</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.200 4.200L19 7"/></svg><span class="ha-l">営業のお電話はしません</span><span class="ha-s">営業の電話なし</span></li>
-          </ul>
+          <p class="ha-main"><span class="ha-l2">あなたの事業で、AI・DXをどう活用し伸ばすか、</span><br><span class="ha-l2"><b>ブレイクスルーロードマップ</b>を一緒に描きます。</span></p>
         </div>
       </div>
       <div class="hero-themes">
-        <p class="ht-label">ご相談の多いテーマ</p>
         <ul>
           <li><a href="#svc-keiei"><span class="ht-ico ht-img"><img src="img/ico-keiei.png" alt="" width="224" height="224"></span><span class="ht-tx"><span class="nb">数字で経営を</span><span class="nb">見える化する</span></span><svg class="ht-arw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
           <li><a href="#svc-ai"><span class="ht-ico ht-img"><img src="img/ico-ai.png" alt="" width="224" height="224"></span><span class="ht-tx"><span class="nb">AIで業務自動化</span></span><svg class="ht-arw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
@@ -2144,7 +2155,7 @@ header.nav .btn{white-space:nowrap}
     <div class="apx">
       <p class="apx-eye">Omoshiku Approach</p>
       <h3 class="apx-h"><span class="kb"><span class="accent">人と業務と仕組み</span>を繋いで、</span><br><span class="kb">成果が出るまで</span><span class="kb">とことんコミット</span></h3>
-      <div class="apxs-box"><svg class="apxs apxs-d" viewBox="0 0 1080 500" role="img" aria-label="オモシクの進め方の図。決める（想いの言語化・戦略・業務の見直し）はコンサルティングとコーチング、作る（プロトタイプを見せながら実装）はエンジニアリング、根づかせる（実行と人材育成・定着）はコーチングとコンサルティングで進める。" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="apxg1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff9a1e"/><stop offset=".55" stop-color="#ff6516"/><stop offset="1" stop-color="#f53a16"/></linearGradient></defs><polygon points="0,0 334,0 360,34.0 334,68 0,68" fill="url(#apxg1)"/><text x="176.0" y="44.0" text-anchor="middle" font-size="28" font-weight="900" letter-spacing="2" fill="#fff">決める</text><image href="img/ap-decide.jpg" x="62.0" y="80" width="236" height="236"/><text x="180.0" y="356" text-anchor="middle" font-size="19" font-weight="700" fill="#151826">想いの言語化・戦略・業務の見直し</text><line x1="28" y1="378" x2="332" y2="378" stroke="#ff6e16" stroke-width="2"/><text x="180.0" y="426" text-anchor="middle" font-size="24" font-weight="900" fill="#151826">コンサルティング</text><text x="180.0" y="464" text-anchor="middle" font-size="24" font-weight="900" fill="#151826"><tspan fill="#ff6e16">× </tspan>コーチング</text><polygon points="366,0 694,0 720,34.0 694,68 366,68 392,34.0" fill="url(#apxg1)"/><text x="546.0" y="44.0" text-anchor="middle" font-size="28" font-weight="900" letter-spacing="2" fill="#fff">作る</text><image href="img/ap-build.jpg" x="422.0" y="80" width="236" height="236"/><text x="540.0" y="356" text-anchor="middle" font-size="19" font-weight="700" fill="#151826">プロトタイプを見せながら実装</text><line x1="388" y1="378" x2="692" y2="378" stroke="#ff6e16" stroke-width="2"/><text x="540.0" y="445" text-anchor="middle" font-size="24" font-weight="900" fill="#151826">エンジニアリング</text><line x1="360" y1="82" x2="360" y2="490" stroke="#e1ddd5"/><polygon points="726,0 1054,0 1080,34.0 1054,68 726,68 752,34.0" fill="url(#apxg1)"/><text x="906.0" y="44.0" text-anchor="middle" font-size="28" font-weight="900" letter-spacing="2" fill="#fff">根づかせる</text><image href="img/ap-root.jpg" x="782.0" y="80" width="236" height="236"/><text x="900.0" y="356" text-anchor="middle" font-size="19" font-weight="700" fill="#151826">実行と人材育成・定着</text><line x1="748" y1="378" x2="1052" y2="378" stroke="#ff6e16" stroke-width="2"/><text x="900.0" y="426" text-anchor="middle" font-size="24" font-weight="900" fill="#151826">コーチング</text><text x="900.0" y="464" text-anchor="middle" font-size="24" font-weight="900" fill="#151826"><tspan fill="#ff6e16">× </tspan>コンサルティング</text><line x1="720" y1="82" x2="720" y2="490" stroke="#e1ddd5"/></svg><svg class="apxs apxs-m" viewBox="0 0 360 1092" role="img" aria-label="オモシクの進め方の図。決める（想いの言語化・戦略・業務の見直し）はコンサルティングとコーチング、作る（プロトタイプを見せながら実装）はエンジニアリング、根づかせる（実行と人材育成・定着）はコーチングとコンサルティングで進める。" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="apxg2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff9a1e"/><stop offset=".55" stop-color="#ff6516"/><stop offset="1" stop-color="#f53a16"/></linearGradient></defs><polygon points="0,0 360,0 360,50 180.0,64 0,50" fill="url(#apxg2)"/><text x="180.0" y="35" text-anchor="middle" font-size="22" font-weight="900" letter-spacing="2" fill="#fff">決める</text><image href="img/ap-decide.jpg" x="92.0" y="70" width="176" height="176"/><text x="180.0" y="272" text-anchor="middle" font-size="16" font-weight="700" fill="#151826">想いの言語化・戦略・業務の見直し</text><line x1="40" y1="288" x2="320" y2="288" stroke="#ff6e16" stroke-width="2"/><text x="180.0" y="316" text-anchor="middle" font-size="18" font-weight="900" fill="#151826">コンサルティング</text><text x="180.0" y="342" text-anchor="middle" font-size="18" font-weight="900" fill="#151826"><tspan fill="#ff6e16">× </tspan>コーチング</text><polygon points="0,372 360,372 360,422 180.0,436 0,422" fill="url(#apxg2)"/><text x="180.0" y="407" text-anchor="middle" font-size="22" font-weight="900" letter-spacing="2" fill="#fff">作る</text><image href="img/ap-build.jpg" x="92.0" y="442" width="176" height="176"/><text x="180.0" y="644" text-anchor="middle" font-size="16" font-weight="700" fill="#151826">プロトタイプを見せながら実装</text><line x1="40" y1="660" x2="320" y2="660" stroke="#ff6e16" stroke-width="2"/><text x="180.0" y="701" text-anchor="middle" font-size="18" font-weight="900" fill="#151826">エンジニアリング</text><polygon points="0,744 360,744 360,794 180.0,808 0,794" fill="url(#apxg2)"/><text x="180.0" y="779" text-anchor="middle" font-size="22" font-weight="900" letter-spacing="2" fill="#fff">根づかせる</text><image href="img/ap-root.jpg" x="92.0" y="814" width="176" height="176"/><text x="180.0" y="1016" text-anchor="middle" font-size="16" font-weight="700" fill="#151826">実行と人材育成・定着</text><line x1="40" y1="1032" x2="320" y2="1032" stroke="#ff6e16" stroke-width="2"/><text x="180.0" y="1060" text-anchor="middle" font-size="18" font-weight="900" fill="#151826">コーチング</text><text x="180.0" y="1086" text-anchor="middle" font-size="18" font-weight="900" fill="#151826"><tspan fill="#ff6e16">× </tspan>コンサルティング</text></svg></div>
+      <div class="apxs-box"><svg class="apxs apxs-d" viewBox="0 0 1080 500" role="img" aria-label="オモシクの進め方の図。決める（想いの言語化・戦略・業務の見直し）はコンサルティングとコーチング、作る（プロトタイプを見せながら実装）はエンジニアリング、根づかせる（実行と人材育成・定着）はコーチングとコンサルティングで進める。" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="apxg1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff9a1e"/><stop offset=".55" stop-color="#ff6516"/><stop offset="1" stop-color="#f53a16"/></linearGradient></defs><polygon points="0,0 334,0 360,34.0 334,68 0,68" fill="url(#apxg1)"/><text x="176.0" y="44.0" text-anchor="middle" font-size="28" font-weight="900" letter-spacing="2" fill="#fff">決める</text><image href="img/ap-decide.jpg" x="62.0" y="80" width="236" height="236"/><text x="180.0" y="356" text-anchor="middle" font-size="19" font-weight="700" fill="#151826">想いの言語化・戦略・業務の見直し</text><line x1="28" y1="378" x2="332" y2="378" stroke="#ff6e16" stroke-width="2"/><rect class="apx-pill" x="18.2" y="420.0" width="170.0" height="38" rx="19" fill="#fff3e8" stroke="#ffb27a" stroke-width="1.4"/><text x="103.2" y="445.3" text-anchor="middle" font-size="17.5" font-weight="900" fill="#151826">コンサルティング</text><text x="206.2" y="445.5" text-anchor="middle" font-size="19" font-weight="700" fill="#ff6e16" font-family="Sora,Noto Sans JP,sans-serif">×</text><rect class="apx-pill" x="224.2" y="420.0" width="117.5" height="38" rx="19" fill="#fff3e8" stroke="#ffb27a" stroke-width="1.4"/><text x="283.0" y="445.3" text-anchor="middle" font-size="17.5" font-weight="900" fill="#151826">コーチング</text><polygon points="366,0 694,0 720,34.0 694,68 366,68 392,34.0" fill="url(#apxg1)"/><text x="546.0" y="44.0" text-anchor="middle" font-size="28" font-weight="900" letter-spacing="2" fill="#fff">作る</text><image href="img/ap-build.jpg" x="422.0" y="80" width="236" height="236"/><text x="540.0" y="356" text-anchor="middle" font-size="19" font-weight="700" fill="#151826">プロトタイプを見せながら実装</text><line x1="388" y1="378" x2="692" y2="378" stroke="#ff6e16" stroke-width="2"/><rect class="apx-pill" x="455.0" y="420.0" width="170.0" height="38" rx="19" fill="#fff3e8" stroke="#ffb27a" stroke-width="1.4"/><text x="540.0" y="445.3" text-anchor="middle" font-size="17.5" font-weight="900" fill="#151826">エンジニアリング</text><line x1="360" y1="82" x2="360" y2="490" stroke="#e1ddd5"/><polygon points="726,0 1054,0 1080,34.0 1054,68 726,68 752,34.0" fill="url(#apxg1)"/><text x="906.0" y="44.0" text-anchor="middle" font-size="28" font-weight="900" letter-spacing="2" fill="#fff">根づかせる</text><image href="img/ap-root.jpg" x="782.0" y="80" width="236" height="236"/><text x="900.0" y="356" text-anchor="middle" font-size="19" font-weight="700" fill="#151826">実行と人材育成・定着</text><line x1="748" y1="378" x2="1052" y2="378" stroke="#ff6e16" stroke-width="2"/><rect class="apx-pill" x="738.2" y="420.0" width="117.5" height="38" rx="19" fill="#fff3e8" stroke="#ffb27a" stroke-width="1.4"/><text x="797.0" y="445.3" text-anchor="middle" font-size="17.5" font-weight="900" fill="#151826">コーチング</text><text x="873.8" y="445.5" text-anchor="middle" font-size="19" font-weight="700" fill="#ff6e16" font-family="Sora,Noto Sans JP,sans-serif">×</text><rect class="apx-pill" x="891.8" y="420.0" width="170.0" height="38" rx="19" fill="#fff3e8" stroke="#ffb27a" stroke-width="1.4"/><text x="976.8" y="445.3" text-anchor="middle" font-size="17.5" font-weight="900" fill="#151826">コンサルティング</text><line x1="720" y1="82" x2="720" y2="490" stroke="#e1ddd5"/></svg><svg class="apxs apxs-m" viewBox="0 0 360 1092" role="img" aria-label="オモシクの進め方の図。決める（想いの言語化・戦略・業務の見直し）はコンサルティングとコーチング、作る（プロトタイプを見せながら実装）はエンジニアリング、根づかせる（実行と人材育成・定着）はコーチングとコンサルティングで進める。" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="apxg2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff9a1e"/><stop offset=".55" stop-color="#ff6516"/><stop offset="1" stop-color="#f53a16"/></linearGradient></defs><polygon points="0,0 360,0 360,50 180.0,64 0,50" fill="url(#apxg2)"/><text x="180.0" y="35" text-anchor="middle" font-size="22" font-weight="900" letter-spacing="2" fill="#fff">決める</text><image href="img/ap-decide.jpg" x="92.0" y="70" width="176" height="176"/><text x="180.0" y="272" text-anchor="middle" font-size="16" font-weight="700" fill="#151826">想いの言語化・戦略・業務の見直し</text><line x1="40" y1="288" x2="320" y2="288" stroke="#ff6e16" stroke-width="2"/><text x="180.0" y="329" text-anchor="middle" font-size="17" font-weight="900" fill="#151826">コンサルティング<tspan dx="9" font-size="15" font-weight="700" fill="#ff6e16" font-family="Sora,Noto Sans JP,sans-serif">×</tspan><tspan dx="9">コーチング</tspan></text><polygon points="0,372 360,372 360,422 180.0,436 0,422" fill="url(#apxg2)"/><text x="180.0" y="407" text-anchor="middle" font-size="22" font-weight="900" letter-spacing="2" fill="#fff">作る</text><image href="img/ap-build.jpg" x="92.0" y="442" width="176" height="176"/><text x="180.0" y="644" text-anchor="middle" font-size="16" font-weight="700" fill="#151826">プロトタイプを見せながら実装</text><line x1="40" y1="660" x2="320" y2="660" stroke="#ff6e16" stroke-width="2"/><text x="180.0" y="701" text-anchor="middle" font-size="18" font-weight="900" fill="#151826">エンジニアリング</text><polygon points="0,744 360,744 360,794 180.0,808 0,794" fill="url(#apxg2)"/><text x="180.0" y="779" text-anchor="middle" font-size="22" font-weight="900" letter-spacing="2" fill="#fff">根づかせる</text><image href="img/ap-root.jpg" x="92.0" y="814" width="176" height="176"/><text x="180.0" y="1016" text-anchor="middle" font-size="16" font-weight="700" fill="#151826">実行と人材育成・定着</text><line x1="40" y1="1032" x2="320" y2="1032" stroke="#ff6e16" stroke-width="2"/><text x="180.0" y="1073" text-anchor="middle" font-size="17" font-weight="900" fill="#151826">コーチング<tspan dx="9" font-size="15" font-weight="700" fill="#ff6e16" font-family="Sora,Noto Sans JP,sans-serif">×</tspan><tspan dx="9">コンサルティング</tspan></text></svg></div>
       <p class="apx-foot"><i>DXの課題の半分は、<span>人や組織の課題</span>。</i><i>だから、コンサルティングだけでは変わらない。</i></p>
     </div>
   </div>
@@ -2364,8 +2375,10 @@ header.nav .btn{white-space:nowrap}
       </div>
       <div class="vision-body">
         <p>社会人1年目、私は月200時間の残業をして必死に働いても結果が出ず、「なぜ自分にはできないのか」と悩みました。原因は努力や能力ではなく、自分の活かし方がずれていたことでした。そこを変えると仕事が一気に面白くなり、成果が出続けるようになりました。</p>
-        <p>会社も同じです。想いはあるのに、目の前の忙しさに埋もれて、後回しになっていく。仕組みを入れたのに、使われないまま残っている。営業でも、コンサルでも、事業会社でも、そんな場面を何度も見てきました。足りないのは才能ではありません。人や課題と、仕組みがかみ合っていないだけ、ということが多いのです。</p>
-        <p>いまは、手間のかかる作業をAIに任せられます。空いた時間で、人はお客様と話し、考え、新しいことを試せます。月曜の朝、「今週はこれをやってみたい」と思いながら席に着く。そんな人が1人、また1人と増えていく会社を、経営者と一緒につくります。</p>
+        <p>会社も同じです。</p>
+        <p class="vb-em"><span class="kb">想いはあるのに、</span><span class="kb">目の前の忙しさに埋もれて、</span><span class="kb">後回しになっていく。</span><br><span class="kb">仕組みを入れたのに、</span><span class="kb">使われないまま残っている。</span></p>
+        <p>営業でも、コンサルでも、事業会社でも、そんな場面を何度も見てきました。足りないのは才能ではありません。<b class="vb-mk">人や課題と、仕組みがかみ合っていないだけ</b>、ということが多いのです。</p>
+        <p>いまは、手間のかかる作業をAIに任せられます。空いた時間で、人はお客様と話し、考え、新しいことを試せます。月曜の朝、「今週はこれをやってみたい」と思いながら席に着く。そんな人が1人、また1人と増えていく。夢中が成果を生み、成果が次の夢中を生む。<b class="vb-mk">その好循環で成長し続ける会社</b>を、経営者と一緒につくります。</p>
         <p class="sign">合同会社オモシク 代表　西川 太雄</p>
       </div>
     </div>
@@ -2382,12 +2395,12 @@ header.nav .btn{white-space:nowrap}
   <div class="wrap contact-grid">
     <div>
       <p class="label">Free consultation</p>
-      <h2 class="h2" id="contact-title"><span class="p">無料相談で、</span><span class="p">次の一手が分かる</span><span class="p">1枚を。</span></h2>
-      <p class="lead" style="color:var(--text-dim)">オンラインでお話を伺い、3日以内に、伸ばす数字・伸びを止めている所・次の一手を1枚にまとめてお渡しします。ご依頼に進まなくても、社内でそのまま使えます。課題がまとまっていなくても構いません。</p>
+      <h2 class="h2" id="contact-title"><span class="p">無料相談で、</span><span class="p">「ブレイクスルー</span><span class="p">ロードマップ」を。</span></h2>
+      <p class="lead" style="color:var(--text-dim)">あなたの事業で、AI・DXをどう活用し伸ばすか、「ブレイクスルーロードマップ」を一緒に描きます。3日以内に1枚にまとめてお渡しします。ご依頼に進まなくても、社内でそのまま使えます。課題がまとまっていなくても構いません。</p>
       <div class="flow">
         <div><i>01</i><p><b>無料相談（60分・オンライン）</b><span>売上・利益を分けて見ながら、伸びを止めている所を一緒に探します</span></p></div>
-        <div><i>02</i><p><b>1枚のまとめをお渡し（3日以内）</b><span>伸ばす数字・止めている所・次の一手を1枚にまとめます</span></p></div>
-        <div><i>03</i><p><b>伴走の開始</b><span>お渡しした1枚に納得いただけた場合だけ、契約に進みます</span></p></div>
+        <div><i>02</i><p><b>ブレイクスルーロードマップをお渡し（3日以内）</b><span>伸ばす数字・止めている所・AIとデータの使いどころ・次の一手を1枚にまとめます</span></p></div>
+        <div><i>03</i><p><b>伴走の開始</b><span>ロードマップに納得いただけた場合だけ、契約に進みます</span></p></div>
       </div>
     </div>
     <form id="contactForm" novalidate>
