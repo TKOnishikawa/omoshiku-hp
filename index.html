@@ -2061,6 +2061,13 @@ header.nav .btn{white-space:nowrap}
   .hero .hero-themes a{font-size:clamp(13px,3.5vw,14px);padding:14px 10px 14px 12px}
 }
 
+/* ===== 見出しの中黒: 色を直接指定（iPhone でも出る） ===== */
+.hero h1 .h1-dot{display:inline;margin:0 -.24em;background:none;-webkit-background-clip:border-box;background-clip:border-box;color:#ff7a1c;-webkit-text-fill-color:#ff7a1c}
+/* ===== スマホの顔の丸: 見出し2行の中央、右の端をそろえる ===== */
+@media (max-width:760px){
+  .hero .hero-face,.hero .hero-grid>div>.hero-face{margin:var(--hf-mt,2px) 3px 6px 8px}
+}
+
 /* 本番: 仮の印は表示しない */
 .mk .m-kari{display:none!important}
 </style>
