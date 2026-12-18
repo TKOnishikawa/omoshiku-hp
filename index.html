@@ -662,6 +662,15 @@ body.lite .wc .ic img{width:72px;height:72px;mix-blend-mode:multiply}
 /* 375px 未満: 区切りの1かたまりが行より長ければ、中で折る */
 @media(max-width:374px){.nw{white-space:normal}}
 
+/* 案件が止まる所: 1枚の絵に、段階の名前と番号だけを重ねる */
+.pf2{position:relative;max-width:860px;margin:18px auto 8px}
+.pf2 img{display:block;width:100%;height:auto}
+.pf2 span{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;line-height:1.2}
+.pf2 .pf2-st{top:44.5%;font-size:14.5px;font-weight:900;color:var(--navy)}
+.pf2 .pf2-no{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--accent);color:#fff;font-family:var(--en);font-size:14px;font-weight:700;box-shadow:0 0 0 3px #fff}
+.pf2 .pf2-pool{left:80.6%;top:86%;transform:translate(0,-50%);font-size:13.5px;font-weight:900;color:#6b6772}
+@media(max-width:640px){.pf2{margin-top:14px}.pf2 .pf2-st{font-size:11px}.pf2 .pf2-no{width:20px;height:20px;font-size:11px;box-shadow:0 0 0 2px #fff}.pf2 .pf2-pool{font-size:11px}}
+
 /* 本番用の追加 */
 @media(min-width:981px){.kp-grid{grid-template-columns:repeat(3,1fr)}}
 .hp-trap{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
@@ -756,15 +765,17 @@ footer a{text-decoration:underline}
     <div class="flow">
       <p class="flow-h"><span class="nw">案件は、こんな所で</span><span class="nw">止まっていませんか。</span></p>
       <p class="flow-sub">当てはまる所を押してみてください。</p>
-      <div class="pf" role="img" aria-label="案件の流れの図。初回の相談、概算見積、提案、受注の順に進む。1は初回の相談のあと、2は概算見積のあと、3は提案のときに止まり、4は止まった案件が失注・保留に入って理由が残らないことを表す。">
-        <span class="pf-s">初回の相談</span>
-        <span class="pf-x"><b>1</b><em>次の約束が無い</em><i></i></span>
-        <span class="pf-s">概算見積</span>
-        <span class="pf-x"><b>2</b><em>予算の時期を外す</em><i></i></span>
-        <span class="pf-s">提案</span>
-        <span class="pf-x"><b>3</b><em>価格の勝負</em><i></i></span>
-        <span class="pf-s pf-goal">受注</span>
-        <p class="pf-pool"><b>4</b>止まった案件は「失注・保留」へ。<span class="nw">理由が残らない</span></p>
+      <div class="pf2" role="img" aria-label="案件の流れの絵。初回の相談、概算見積、提案、受注の順に進むあいだに、3か所で案件が落ちて、下の失注・保留にたまっていく。">
+        <img src="img/flow-stalls.jpg" alt="" width="1479" height="575" loading="lazy">
+        <span class="pf2-st" style="left:12.6%">初回の相談</span>
+        <span class="pf2-st" style="left:37.7%">概算見積</span>
+        <span class="pf2-st" style="left:62.3%">提案</span>
+        <span class="pf2-st" style="left:87.4%">受注</span>
+        <span class="pf2-no" style="left:25.5%;top:52.7%">1</span>
+        <span class="pf2-no" style="left:50%;top:52.7%">2</span>
+        <span class="pf2-no" style="left:74.6%;top:52.7%">3</span>
+        <span class="pf2-no" style="left:17.6%;top:86%">4</span>
+        <span class="pf2-pool">失注・保留</span>
       </div>
       <div class="sp-grid">
         <button type="button" class="sp" aria-pressed="false"><span class="sp-no">1</span><span class="sp-at">初回の相談のあと</span><strong>次の約束が、決まらない</strong><span class="d">困りごとは聞けたのに「いつかやる」のまま。次の一手は、担当者任せ。</span><i aria-hidden="true">✓</i></button>
