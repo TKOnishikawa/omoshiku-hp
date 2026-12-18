@@ -780,6 +780,20 @@ body.lite .wc .ic img{width:72px;height:72px;mix-blend-mode:multiply}
   .kp-grid .kp{padding:14px 16px}
 }
 
+/* 冒頭の白い札: スマホ幅では中央ぞろえの2段（build43） */
+@media(max-width:640px){
+  .hero .hero-call{display:block;max-width:none;margin-right:5px;padding:12px 14px 14px;text-align:center}
+  .hero .hero-call{font-size:clamp(14px,4.5vw,17px)}
+  .hero .hero-call .hc-a,.hero .hero-call .hc-b{display:block}
+}
+
+/* 冒頭: スマホ幅に代表の経歴を小さな札で入れる（build44） */
+.only-narrow{display:none}
+@media(max-width:640px){
+  .hero .hero-cv{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-bottom:8px;font-size:13.5px;color:var(--text-dim)}
+  .hero .hero-cv i{font-style:normal;padding:3px 11px;border-radius:999px;border:1px solid rgba(255,138,42,.45);background:rgba(255,138,42,.13);color:#ffcf9f;font-size:12.5px;font-weight:700;line-height:1.5;white-space:nowrap}
+}
+
 /* 本番用の追加 */
 @media(min-width:981px){.kp-grid{grid-template-columns:repeat(3,1fr)}}
 .hp-trap{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
@@ -820,8 +834,8 @@ footer a{text-decoration:underline}
         <h1><span class="s">組織ごと変える</span><span class="l accent">営業DX<span class="h1-dot">・</span>AI参謀</span></h1>
         <div class="hero-face"><div class="hero-face-in"><div class="face"><img src="img/profile.jpg" alt="合同会社オモシク 代表 西川太雄" width="640" height="640"></div><p class="face-cap">代表　西川 太雄</p></div></div>
       </div>
-      <p class="hero-call"><span class="nw">「ツールを入れたのに、</span><span class="nw">変わらない」を、</span><span class="nw">終わらせる。</span></p>
-      <p class="hero-sub"><span class="only-wide">SFAや基幹システムを入れても、現場が動かなければ数字は変わりません。法人営業、新規事業の責任者、外資コンサル、開発マネージャーを経験した</span>代表が、<b>現状診断から、仕組みづくり、現場で使われ続ける所まで</b>を一人で通します。</p>
+      <p class="hero-call"><span class="hc-a"><span class="nw">「ツールを入れたのに、</span><span class="nw">変わらない」</span></span><span class="hc-b nw">を、終わらせる。</span></p>
+      <p class="hero-sub"><span class="only-wide">SFAや基幹システムを入れても、現場が動かなければ数字は変わりません。法人営業、新規事業の責任者、外資コンサル、開発マネージャーを経験した</span><span class="only-narrow hero-cv"><i>法人営業</i><i>新規事業の責任者</i><i>外資コンサル</i><i>開発マネージャー</i><span>を経験した</span></span>代表が、<b>現状診断から、仕組みづくり、現場で使われ続ける所まで</b>を一人で通します。</p>
       <div class="hero-cta">
         <a class="btn" href="#contact">現状診断について無料で相談する →</a>
       </div>
