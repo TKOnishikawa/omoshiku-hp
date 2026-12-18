@@ -654,6 +654,14 @@ body.lite .wc .ic img{width:72px;height:72px;mix-blend-mode:multiply}
 /* 冒頭の見出し（営業DX・AI参謀）: 1行に収める */
 .hero h1 .l{font-size:clamp(40px,7.6vw,88px);white-space:nowrap}
 
+/* 冒頭のボタン: 横の文を外したので、ボタンだけを大きく置く */
+.hero-cta{margin-top:34px}
+.hero-cta .btn{min-height:64px;padding:0 40px;font-size:18px}
+@media(max-width:640px){.hero-cta .btn{width:100%;min-height:60px;padding:0 12px;font-size:clamp(14px,4.2vw,16.5px)}}
+
+/* 375px 未満: 区切りの1かたまりが行より長ければ、中で折る */
+@media(max-width:374px){.nw{white-space:normal}}
+
 /* 本番用の追加 */
 @media(min-width:981px){.kp-grid{grid-template-columns:repeat(3,1fr)}}
 .hp-trap{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
@@ -694,8 +702,7 @@ footer a{text-decoration:underline}
       <p class="hero-call"><span class="nw">「ツールを入れたのに、</span><span class="nw">変わらない」を、</span><span class="nw">終わらせる。</span></p>
       <p class="hero-sub">SFAや基幹システムを入れても、現場が動かなければ数字は変わりません。法人営業、新規事業の責任者、外資コンサル、開発マネージャーを経験した代表が、<b>現状診断から、仕組みづくり、現場で使われ続ける所まで</b>を一人で通します。</p>
       <div class="hero-cta">
-        <a class="btn" href="#entry">現状診断について相談する →</a>
-        <p>1〜2か月で、<b>案件がどこで止まり、部門のどこにずれがあるか</b>を数字にし、最初の一手を決めます。</p>
+        <a class="btn" href="#contact">現状診断について無料で相談する →</a>
       </div>
     </div>
     <div>
