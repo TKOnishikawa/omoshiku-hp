@@ -671,6 +671,58 @@ body.lite .wc .ic img{width:72px;height:72px;mix-blend-mode:multiply}
 .pf2 .pf2-pool{left:80.6%;top:86%;transform:translate(0,-50%);font-size:13.5px;font-weight:900;color:#6b6772}
 @media(max-width:640px){.pf2{margin-top:14px}.pf2 .pf2-st{font-size:11px}.pf2 .pf2-no{width:20px;height:20px;font-size:11px;box-shadow:0 0 0 2px #fff}.pf2 .pf2-pool{font-size:11px}}
 
+/* はじめ方: STEP 2・3 を3つの段に分ける（build33） */
+.st-grid{align-items:start}
+.st-aim{margin-top:14px;font-size:14.5px;line-height:1.7;color:#e9e6ee}
+.st-ph{margin-top:16px}
+.st-tag{display:inline-block;padding:3px 12px;border-radius:999px;background:rgba(255,110,22,.18);color:var(--accent-soft);font-size:12.5px;font-weight:900;letter-spacing:.04em;line-height:1.5}
+.st .st-ph ul{margin-top:8px;gap:6px;font-size:14px}
+.st-ph li b{color:#fff;font-weight:900}
+.st-goal{margin-top:18px;padding:11px 14px;border-radius:12px;background:rgba(255,255,255,.06);font-size:13.5px;line-height:1.65;color:#e9e6ee}
+.st-goal b{display:block;margin-bottom:2px;font-size:12px;font-weight:900;color:var(--accent-soft);letter-spacing:.04em}
+
+/* はじめ方: 3つの STEP を横長の段にして縦に並べる（build34） */
+.st-grid.st-rows{grid-template-columns:1fr;gap:38px;align-items:stretch}
+.st-rows .st+.st::before{content:"↓";left:50%;top:-33px;transform:translateX(-50%)}
+.st-rows .st{display:flex;flex-direction:column}
+.st-rows .st-l,.st-rows .st-r{display:contents}
+.st-rows .st-head{order:1}.st-rows .st-aim{order:2}.st-rows .st-ph,.st-rows .st-two{order:3}.st-rows .st-goal{order:4}.st-rows .st-fee{order:5}
+.st-rows .st-ph li b{display:block;font-size:15px;line-height:1.55}
+.st-rows .st-ph li span{display:block;line-height:1.6}
+.st-rows .st-ph li::before{top:.6em}
+.st-rows .st-ph ul{gap:10px}
+@media(min-width:1081px){
+  .st-rows .st{display:grid;grid-template-columns:330px 1fr;gap:0;align-items:stretch;padding:28px 32px}
+  .st-rows .st-l{display:flex;flex-direction:column;padding-right:34px}
+  .st-rows .st-r{display:block;padding-left:34px;border-left:1px solid var(--line)}
+  .st-rows .st.first .st-r{border-left-color:#e7ddd0;align-self:center;border-left:0;padding-left:0}
+  .st-rows .st-r.st-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:0 26px;align-content:start}
+  .st-rows .st-cols .st-ph{margin-top:0}
+  .st-rows .st-l .st-fee{margin-top:auto}
+  .st-rows .st-l .st-goal{margin-bottom:16px}
+  .st-rows .st.first .st-l .st-fee{margin-top:14px}
+  .st-rows .st-two{margin-top:0;grid-template-columns:1fr 1fr;gap:10px 30px;font-size:15px}
+}
+
+/* はじめ方の段: 文節で折る（build35） */
+.st-rows .st-ph li span,.st-rows .st-aim,.st-rows .st-goal,.st-rows .st-two li{word-break:auto-phrase}
+
+/* 冒頭: 写真をメインコピーと同じ行に置き、上下中央にそろえる（build37） */
+.hero-grid{display:block}
+.hero-head{display:flex;align-items:center;justify-content:space-between;gap:clamp(12px,3vw,48px);margin-top:18px}
+.hero-head h1{margin-top:0;flex:0 0 auto}
+.hero-face{flex:0 1 min(320px,24vw);min-width:0;height:0;display:flex;align-items:center}
+.hero-face-in{position:relative;width:100%;flex:none}
+.hero-face .face{width:100%;margin:0}
+.hero-face .face-cap{position:absolute;left:0;right:0;top:100%;margin-top:22px;white-space:nowrap}
+@media(max-width:640px){
+  .hero-face .face{border-width:2px;box-shadow:6px 6px 0 rgba(255,77,31,.35)}
+  .hero-face .face-cap{display:none}
+}
+@media(max-width:420px){.hero h1 .l{font-size:min(40px,calc(11.64vw - 7px))}.hero-face{flex-basis:20vw}}
+/* プロフィール: 縦1列の幅では写真を中央に（build37） */
+@media(max-width:640px){.prof>img{justify-self:center}}
+
 /* 本番用の追加 */
 @media(min-width:981px){.kp-grid{grid-template-columns:repeat(3,1fr)}}
 .hp-trap{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
@@ -707,16 +759,15 @@ footer a{text-decoration:underline}
   <div class="wrap hero-grid">
     <div>
       <span class="tagline">事業部・営業部門のための</span>
-      <h1><span class="s">組織ごと変える</span><span class="l accent">営業DX<span class="h1-dot">・</span>AI参謀</span></h1>
+      <div class="hero-head">
+        <h1><span class="s">組織ごと変える</span><span class="l accent">営業DX<span class="h1-dot">・</span>AI参謀</span></h1>
+        <div class="hero-face"><div class="hero-face-in"><div class="face"><img src="img/profile.jpg" alt="合同会社オモシク 代表 西川太雄" width="640" height="640"></div><p class="face-cap">代表　西川 太雄</p></div></div>
+      </div>
       <p class="hero-call"><span class="nw">「ツールを入れたのに、</span><span class="nw">変わらない」を、</span><span class="nw">終わらせる。</span></p>
       <p class="hero-sub">SFAや基幹システムを入れても、現場が動かなければ数字は変わりません。法人営業、新規事業の責任者、外資コンサル、開発マネージャーを経験した代表が、<b>現状診断から、仕組みづくり、現場で使われ続ける所まで</b>を一人で通します。</p>
       <div class="hero-cta">
         <a class="btn" href="#contact">現状診断について無料で相談する →</a>
       </div>
-    </div>
-    <div>
-      <div class="face"><img src="img/profile.jpg" alt="合同会社オモシク 代表 西川太雄" width="640" height="640"></div>
-      <p class="face-cap">代表　西川 太雄</p>
     </div>
   </div>
 </section>
@@ -900,36 +951,76 @@ footer a{text-decoration:underline}
     <span class="eye">How to start</span>
     <h2 class="h2"><span class="nw">はじめは、</span><span class="nw"><span class="accent">1〜2か月の現状診断</span>だけ。</span></h2>
     <p class="lead">診断は定額で、それだけで完結します。結果が「いまは進めないほうがいい」でも、そうお伝えします。続けるかどうかは、レポートを見てから決めていただけます。</p>
-    <div class="st-grid">
+    <div class="st-grid st-rows">
       <article class="st first">
-        <div class="st-head"><img src="img/ico-keiei.png" alt="" width="224" height="224"><div><p class="st-step">STEP 1｜1〜2か月・定額</p><h3>現状診断</h3></div></div>
-        <ul>
-          <li>部長・管理職・現場へのアンケートと聞き取り</li>
-          <li>SFAと販売データから、案件の流れと粗利を見える化</li>
-          <li>上位の担当者と全体の差</li>
-          <li>部長と現場の認識のずれ</li>
-          <li>止まっている所と、最初の90日の打ち手</li>
-        </ul>
-        <p class="st-fee">費用：<b class="yen">50万円</b>定額・診断だけで完結</p>
+        <div class="st-l">
+          <div class="st-head"><img src="img/ico-keiei.png" alt="" width="224" height="224"><div><p class="st-step">STEP 1｜1〜2か月・定額</p><h3>現状診断</h3></div></div>
+          <p class="st-fee">費用：<b class="yen">50万円</b><span class="nw">定額・診断だけで完結</span></p>
+        </div>
+        <div class="st-r">
+          <ul class="st-two">
+            <li>部長・管理職・現場へのアンケートと聞き取り</li>
+            <li>SFAと販売データから、案件の流れと粗利を見える化</li>
+            <li>上位の担当者と全体の差</li>
+            <li>部長と現場の認識のずれ</li>
+            <li>止まっている所と、最初の90日の打ち手</li>
+          </ul>
+        </div>
       </article>
       <article class="st">
-        <div class="st-head"><img src="img/sol-sales.png" alt="" width="224" height="224"><div><p class="st-step">STEP 2｜90日</p><h3>型をつくり、根づかせる</h3></div></div>
-        <ol>
-          <li>最初の30日：AIが先に数字を読み、話し合う点を挙げる</li>
-          <li>次の30日：部長と管理職が先に読み、AIが補う</li>
-          <li>最後の30日：現場だけで週次の会議を回す</li>
-        </ol>
-        <p class="st-def">終わりの目安：現場が数字の画面を見て、週次の会議を自分たちで回した回数</p>
-        <p class="st-fee">費用：ご相談</p>
+        <div class="st-l">
+          <div class="st-head"><img src="img/sol-sales.png" alt="" width="224" height="224"><div><p class="st-step">STEP 2｜90日</p><h3>型をつくり、根づかせる</h3></div></div>
+          <p class="st-aim">診断で決めた最初の一手から、現場の方と一緒に形にします。</p>
+          <p class="st-goal"><b>90日後の姿</b>現場のリーダーが数字の画面を見て、週次の会議を自分たちで回している</p>
+          <p class="st-fee">費用：ご相談</p>
+        </div>
+        <div class="st-r st-cols">
+            <div class="st-ph"><span class="st-tag">決める</span>
+              <ul>
+                <li><b>役割の合意</b><span>誰が数字を見て、誰が決め、誰が動くか</span></li>
+                <li><b>売り方の型</b><span>売れている人のやり方を、チームで使える言葉に</span></li>
+                <li><b>追う数字</b><span>日々の行動とつながる数字に絞る</span></li>
+              </ul>
+            </div>
+            <div class="st-ph"><span class="st-tag">作る</span>
+              <ul>
+                <li><b>数字の画面</b><span>行動と数字のつながりが、毎週ひと目で分かる</span></li>
+                <li><b>現場でのAI活用</b><span>入力や転記、会議の前の数字の下読みから</span></li>
+              </ul>
+            </div>
+            <div class="st-ph"><span class="st-tag">根づかせる</span>
+              <ul>
+                <li><b>週次の会議</b><span>はじめはオモシクが進行し、90日で現場のリーダーへ渡す</span></li>
+              </ul>
+            </div>
+        </div>
       </article>
       <article class="st">
-        <div class="st-head"><img src="img/sol-silo.png" alt="" width="224" height="224"><div><p class="st-step">STEP 3｜続ける場合</p><h3>横展開と育成</h3></div></div>
-        <ul>
-          <li>手順書とAIのひな形で、他部門・グループ会社へ</li>
-          <li>社内の推進役を育て、外部の手を離す</li>
-          <li>3か月ごとに同じ物差しで測り直す</li>
-        </ul>
-        <p class="st-fee">費用：ご相談</p>
+        <div class="st-l">
+          <div class="st-head"><img src="img/sol-silo.png" alt="" width="224" height="224"><div><p class="st-step">STEP 3｜続ける場合</p><h3>横展開と育成</h3></div></div>
+          <p class="st-aim">1つの部門でできた型を、ほかの部門でも使える形にします。</p>
+          <p class="st-goal"><b>目指す姿</b>社内の推進役だけで、次の部門へ広げられる</p>
+          <p class="st-fee">費用：ご相談</p>
+        </div>
+        <div class="st-r st-cols">
+            <div class="st-ph"><span class="st-tag">広げる</span>
+              <ul>
+                <li><b>他部門・グループ会社へ</b><span>手順書とAIのひな形で、同じ進め方を次の部門に</span></li>
+                <li><b>数字をつなぐ</b><span>部門をまたぐ数字を、同じ画面で見られるように</span></li>
+              </ul>
+            </div>
+            <div class="st-ph"><span class="st-tag">育てる</span>
+              <ul>
+                <li><b>現場のリーダー</b><span>数字を読み、会議を回し、後輩に教えられる状態に</span></li>
+                <li><b>社内の推進役</b><span>仕組みを自分たちで直せる人を育て、外部の手を離す</span></li>
+              </ul>
+            </div>
+            <div class="st-ph"><span class="st-tag">確かめる</span>
+              <ul>
+                <li><b>3か月ごとの測り直し</b><span>診断と同じ物差しで、進んだ所と次の一手を確かめる</span></li>
+              </ul>
+            </div>
+        </div>
       </article>
     </div>
 
