@@ -723,6 +723,63 @@ body.lite .wc .ic img{width:72px;height:72px;mix-blend-mode:multiply}
 /* プロフィール: 縦1列の幅では写真を中央に（build37） */
 @media(max-width:640px){.prof>img{justify-self:center}}
 
+/* スマホ幅の見直し（build39）。PC は変えない */
+.st-rows .st-more>summary{display:flex;align-items:center;gap:10px;padding:12px 14px;font-size:14.5px;font-weight:900;cursor:pointer;list-style:none;-webkit-tap-highlight-color:transparent}
+.st-rows .st-more>summary::-webkit-details-marker{display:none}
+.st-rows .st-more>summary small{font-size:12px;font-weight:700;color:var(--text-dim)}
+.st-rows .st-more>summary::after{content:"";margin-left:auto;width:9px;height:9px;border-right:2.5px solid var(--accent-soft);border-bottom:2.5px solid var(--accent-soft);transform:translateY(-3px) rotate(45deg)}
+.st-rows .st-more[open]>summary::after{transform:translateY(2px) rotate(-135deg)}
+@media(min-width:641px){.st-rows .st-more[open]>summary{display:none}}
+@media(min-width:1081px){
+  .st-rows .st-more>.st-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:0 26px;align-content:start}
+}
+.st-rows .st-more{order:3}
+@media(max-width:640px){
+  /* 冒頭 */
+  .hero .hero-grid{padding-top:26px;padding-bottom:44px}
+  .hero .hero-head{margin-top:16px}
+  .hero .hero-call{margin-top:22px;padding:12px 18px;box-shadow:5px 5px 0 #ff5a1f;max-width:calc(100% - 5px)}
+  .hero .hero-sub{margin-top:22px;font-size:15.5px;line-height:1.85}
+  .hero .hero-cta{margin-top:26px}
+  .only-wide{display:none}
+  /* はじめ方 */
+  .entry .st.first{box-shadow:5px 5px 0 #ff5a1f;margin-right:5px}
+  .st-rows .st-more{margin-top:14px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.04)}
+  .st-rows .st-more>.st-cols{padding:0 14px 16px}
+  .st-rows .st-more .st-ph:first-child{margin-top:4px}
+  .st-rows .st-goal{margin-top:14px}
+  /* 支援の領域 */
+  .sv-grid{gap:12px}
+  .sv-grid .sv{display:grid;grid-template-columns:104px 1fr}
+  .sv-grid .sv .ill-wrap{position:relative;min-height:118px}
+  .sv-grid .sv .ill-wrap img{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto;object-fit:cover}
+  .sv-grid .sv-body{padding:12px 14px 14px}
+  .sv-grid .sv h3{font-size:16.5px;line-height:1.45}
+  .sv-grid .sv p{margin-top:4px;font-size:13px;line-height:1.6}
+  /* 比較の図 */
+  .cmp-scroll{overflow:visible;margin-top:22px}
+  .cmp-scroll .cmp{min-width:0;grid-template-columns:0 repeat(7,minmax(0,1fr));gap:5px 3px;margin-left:-3px;font-size:11px}
+  .cmp-scroll .cmp .hd{font-size:10.5px;line-height:1.3;align-self:end;padding-bottom:2px}
+  .cmp-scroll .cmp .rw{grid-column:1/-1;margin:8px 0 0 3px;font-size:13.5px}
+  .cmp-scroll .cmp .rw.me{font-size:15px}
+  .cmp-scroll .cmp .bd{padding:6px 4px;font-size:11px;line-height:1.4;text-align:center}
+  .cmp-scroll .cmp .bd.me-bd{padding:10px 12px;font-size:12.5px;line-height:1.55;text-align:left}
+  /* Why の3つ */
+  .apx .apx-col{display:grid;grid-template-columns:96px 1fr;column-gap:14px;align-items:center;text-align:left}
+  .apx .apx-col .apx-bar{grid-column:1/-1;text-align:center}
+  .apx .apx-col img{grid-column:1;width:96px;margin:10px 0 0}
+  .apx .apx-col .apx-what{grid-column:2;margin:10px 0 0;padding-bottom:0;border-bottom:0;font-size:14.5px;line-height:1.65}
+  .apx .apx-col .apx-role{grid-column:1/-1;justify-content:flex-start;margin-top:12px;padding:12px 0 0;border-top:2px solid var(--accent)}
+  .apx .apx-col .apx-role span{font-size:13.5px;padding:3px 12px}
+  .apx .apx-col .apx-solve{grid-column:1/-1;margin:6px 0 0}
+  /* 失敗の3枚 */
+  .pc-grid .pc .ill-wrap{height:112px}
+  .pc-grid .pc .ill-wrap img{width:150px;height:150px}
+  /* 実績の札 */
+  .kp-grid{gap:10px}
+  .kp-grid .kp{padding:14px 16px}
+}
+
 /* 本番用の追加 */
 @media(min-width:981px){.kp-grid{grid-template-columns:repeat(3,1fr)}}
 .hp-trap{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
@@ -764,7 +821,7 @@ footer a{text-decoration:underline}
         <div class="hero-face"><div class="hero-face-in"><div class="face"><img src="img/profile.jpg" alt="合同会社オモシク 代表 西川太雄" width="640" height="640"></div><p class="face-cap">代表　西川 太雄</p></div></div>
       </div>
       <p class="hero-call"><span class="nw">「ツールを入れたのに、</span><span class="nw">変わらない」を、</span><span class="nw">終わらせる。</span></p>
-      <p class="hero-sub">SFAや基幹システムを入れても、現場が動かなければ数字は変わりません。法人営業、新規事業の責任者、外資コンサル、開発マネージャーを経験した代表が、<b>現状診断から、仕組みづくり、現場で使われ続ける所まで</b>を一人で通します。</p>
+      <p class="hero-sub"><span class="only-wide">SFAや基幹システムを入れても、現場が動かなければ数字は変わりません。法人営業、新規事業の責任者、外資コンサル、開発マネージャーを経験した</span>代表が、<b>現状診断から、仕組みづくり、現場で使われ続ける所まで</b>を一人で通します。</p>
       <div class="hero-cta">
         <a class="btn" href="#contact">現状診断について無料で相談する →</a>
       </div>
@@ -810,7 +867,7 @@ footer a{text-decoration:underline}
     <div class="center">
       <span class="eye eye-pill">Why DX fails</span>
       <h2 class="h2" id="failTitle"><span class="nw">ツールやAIを入れたのに、</span><span class="nw">変わらない。</span><br><span class="nw">それは、<span class="or">「道具」の問題</span></span><span class="nw">ではありません。</span></h2>
-      <p class="lead">SFAや基幹システムを入れても、案件が止まる場所は変わりません。止まっているのは、道具の外だからです。</p>
+      <p class="lead"><span class="nw">SFAや基幹システムを入れても、</span><span class="nw">案件が止まる場所は変わりません。</span><span class="nw">止まっているのは、</span><span class="nw">道具の外だからです。</span></p>
     </div>
 
     <div class="flow">
@@ -974,7 +1031,10 @@ footer a{text-decoration:underline}
           <p class="st-goal"><b>90日後の姿</b>現場のリーダーが数字の画面を見て、週次の会議を自分たちで回している</p>
           <p class="st-fee">費用：ご相談</p>
         </div>
-        <div class="st-r st-cols">
+        <div class="st-r">
+          <details class="st-more" open>
+            <summary>何をするかを見る<small>6項目</small></summary>
+            <div class="st-cols">
             <div class="st-ph"><span class="st-tag">決める</span>
               <ul>
                 <li><b>役割の合意</b><span>誰が数字を見て、誰が決め、誰が動くか</span></li>
@@ -993,6 +1053,8 @@ footer a{text-decoration:underline}
                 <li><b>週次の会議</b><span>はじめはオモシクが進行し、90日で現場のリーダーへ渡す</span></li>
               </ul>
             </div>
+            </div>
+          </details>
         </div>
       </article>
       <article class="st">
@@ -1002,7 +1064,10 @@ footer a{text-decoration:underline}
           <p class="st-goal"><b>目指す姿</b>社内の推進役だけで、次の部門へ広げられる</p>
           <p class="st-fee">費用：ご相談</p>
         </div>
-        <div class="st-r st-cols">
+        <div class="st-r">
+          <details class="st-more" open>
+            <summary>何をするかを見る<small>5項目</small></summary>
+            <div class="st-cols">
             <div class="st-ph"><span class="st-tag">広げる</span>
               <ul>
                 <li><b>他部門・グループ会社へ</b><span>手順書とAIのひな形で、同じ進め方を次の部門に</span></li>
@@ -1020,9 +1085,12 @@ footer a{text-decoration:underline}
                 <li><b>3か月ごとの測り直し</b><span>診断と同じ物差しで、進んだ所と次の一手を確かめる</span></li>
               </ul>
             </div>
+            </div>
+          </details>
         </div>
       </article>
     </div>
+    <script>(function(){var q=window.matchMedia&&matchMedia("(max-width:640px)");if(!q)return;var ds=document.querySelectorAll(".st-more");function f(){for(var i=0;i<ds.length;i++)ds[i].open=!q.matches}f();if(q.addEventListener)q.addEventListener("change",f);else if(q.addListener)q.addListener(f)})()</script>
 
     <div class="get">
       <p class="get-h"><span class="nw">診断だけで、</span><span class="nw">ここまで手に入ります。</span></p>
@@ -1111,9 +1179,9 @@ footer a{text-decoration:underline}
     <p class="lead">左は会社の上流にある想い、右は現場の担当が自分で回す所。帯は、それぞれが扱う範囲です。</p>
     <div class="cmp-scroll">
       <div class="cmp">
-        <span></span><span class="hd">想い・方針</span><span class="hd">戦略</span><span class="hd">数字の定義</span><span class="hd">業務の流れ</span><span class="hd">データをつなぐ</span><span class="hd">AIの実装</span><span class="hd">担当が自分で回す</span>
+        <span></span><span class="hd"><span class="nw">想い・</span><span class="nw">方針</span></span><span class="hd">戦略</span><span class="hd"><span class="nw">数字の</span><span class="nw">定義</span></span><span class="hd"><span class="nw">業務の</span><span class="nw">流れ</span></span><span class="hd"><span class="nw">データを</span><span class="nw">つなぐ</span></span><span class="hd"><span class="nw">AIの</span><span class="nw">実装</span></span><span class="hd"><span class="nw">担当が</span><span class="nw">自分で</span><span class="nw">回す</span></span>
         <span class="rw">大手コンサル・開発会社</span><span class="bd" style="grid-column:2/8">全社の構想と大きな開発（単位は会社全体）</span>
-        <span class="rw">道具を入れる会社</span><span class="bd" style="grid-column:6/8">ツール・AIの導入</span>
+        <span class="rw">道具を入れる会社</span><span class="bd" style="grid-column:6/8"><span class="nw">ツール・</span><span class="nw">AIの導入</span></span>
         <span class="rw">業務改善のコンサル</span><span class="bd" style="grid-column:4/6">調査と提案</span>
         <span class="rw">研修の会社</span><span class="bd" style="grid-column:8/9">使い方</span>
         <span class="rw me">オモシク</span><span class="bd me-bd" style="grid-column:2/9">部門の単位で、想いと数字から、作って、現場で使われ続ける所まで一人で通します</span>
