@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>組織ごと変える営業DX・AI参謀｜事業部・営業部門の現状診断｜オモシク</title>
-<meta name="description" content="ツールやAIを入れたのに変わらない事業部・営業部門へ。1〜2か月・定額50万円の現状診断で、止まっている所と最初の一手を決めます。仕組みづくりから現場で使われ続ける所まで、代表が一人で通します。">
-<meta property="og:title" content="組織ごと変える営業DX・AI参謀｜事業部・営業部門の現状診断｜オモシク">
-<meta property="og:description" content="ツールやAIを入れたのに変わらない事業部・営業部門へ。1〜2か月・定額50万円の現状診断で、止まっている所と最初の一手を決めます。仕組みづくりから現場で使われ続ける所まで、代表が一人で通します。">
+<title>売上・利益をのばすDX・AI参謀｜事業責任者・DX推進責任者の方へ｜オモシク</title>
+<meta name="description" content="組織・業務・システムが絡み合い、DXが進まない方へ。事業の目標から逆算し、業務の見直しから、データ・AI・システムの実装、現場への定着まで支援します。代表が一人で通します。まずは60分の無料相談から。">
+<meta property="og:title" content="売上・利益をのばすDX・AI参謀｜事業責任者・DX推進責任者の方へ｜オモシク">
+<meta property="og:description" content="組織・業務・システムが絡み合い、DXが進まない方へ。事業の目標から逆算し、業務の見直しから、データ・AI・システムの実装、現場への定着まで支援します。代表が一人で通します。まずは60分の無料相談から。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://omoshiku.jp/">
 <meta property="og:site_name" content="オモシク">
@@ -794,6 +794,545 @@ body.lite .wc .ic img{width:72px;height:72px;mix-blend-mode:multiply}
   .hero .hero-cv i{font-style:normal;padding:3px 11px;border-radius:999px;border:1px solid rgba(255,138,42,.45);background:rgba(255,138,42,.13);color:#ffcf9f;font-size:12.5px;font-weight:700;line-height:1.5;white-space:nowrap}
 }
 
+/* 第4版の案：中心の支援 */
+.v4-main{border-top:1px solid var(--rule)}
+.v4-pol{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin:34px 0 0;padding:0;list-style:none}
+.v4-pol li{position:relative;background:#fff;border:1px solid var(--rule);border-radius:18px;padding:22px 22px 24px}
+.v4-pol li+li::before{content:"→";position:absolute;left:-11px;top:50%;transform:translate(-50%,-50%);font-size:18px;font-weight:900;color:var(--accent)}
+.v4-pol i{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--accent);color:#fff;font-style:normal;font-family:var(--en);font-size:14px;font-weight:700}
+.v4-pol b{display:block;margin-top:10px;font-size:19px;font-weight:900;line-height:1.5}
+.v4-pol p{margin-top:6px;font-size:14.5px;line-height:1.75;color:var(--navy-dim)}
+.v4-pol-note{margin-top:18px;text-align:center;font-size:15px;font-weight:700;line-height:1.8}
+.v4-pol-note a{color:var(--accent-deep);text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.v4-core{display:inline-block;margin-left:8px;padding:1px 9px;border-radius:999px;background:var(--accent);color:#fff;font-family:"Noto Sans JP",sans-serif;font-size:11.5px;font-weight:900;letter-spacing:.04em}
+@media(max-width:980px){.v4-pol{grid-template-columns:1fr;gap:26px}.v4-pol li+li::before{content:"↓";left:50%;top:-13px}}
+@media(max-width:640px){.v4-pol li{display:grid;grid-template-columns:30px 1fr;column-gap:12px;padding:16px 16px 18px}.v4-pol b{margin-top:0;font-size:17px;align-self:center}.v4-pol p{grid-column:1/3}}
+/* v4-fix46 */
+.st-rows .st:not(.first) .st-fee .yen{color:var(--accent-soft)}
+.st-rows .st-aim+.st-fee{margin-top:16px}
+@media(min-width:1081px){.st-rows .st-l .st-aim+.st-fee{margin-top:auto;padding-top:14px}.st-rows .st-l .st-aim{margin-bottom:16px}}
+
+/* 第4版: はじめ方を横3列の札に戻す（build50） */
+.st-grid.v4-3{align-items:stretch}
+.v4-3 .st{display:flex;flex-direction:column}
+.v4-3 .st>ul{margin-bottom:16px}
+.v4-3 .st>.st-goal{margin-top:0;margin-bottom:16px}
+.v4-3 .st>.st-fee{margin-top:auto}
+.v4-3 .st li,.v4-3 .st-goal{word-break:auto-phrase}
+
+/* 第4版: つまずく3か所の札を軽くする（build51） */
+.pc-say.v4-one{margin-top:14px;margin-bottom:18px}
+.pc-say.v4-one li{padding:12px 14px 12px 36px;border-radius:12px;font-size:14.5px;line-height:1.65}
+.pc-say.v4-one li::before{top:18px}
+.v4-root{margin-top:auto;padding-top:14px;border-top:1px solid var(--rule);display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:start}
+.v4-root i{font-style:normal;margin-top:1px;padding:1px 11px;border-radius:999px;background:var(--accent);color:#fff;font-size:12px;font-weight:900;line-height:1.8;white-space:nowrap}
+.v4-root b{font-size:15.5px;font-weight:900;line-height:1.6;word-break:auto-phrase}
+
+/* 第4版: 案件の図に「受注のあと」を足す（build52） */
+.pf2.v4-ltv{max-width:900px;margin-bottom:40px}
+.pf2.v4-ltv .pf2-st{top:46.8%}
+.pf2.v4-ltv .pf2-no{top:54.2%}
+.pf2.v4-ltv .pf2-pool{left:49.8%;top:100%;transform:translate(-50%,4px)}
+@media(max-width:640px){.pf2.v4-ltv{margin-bottom:30px}.pf2.v4-ltv .pf2-st{top:47.5%;font-size:10.5px}.pf2.v4-ltv .pf2-no{top:62%;width:18px;height:18px;font-size:10.5px}}
+
+/* 第4版: お金の出入りの節（build53） */
+.v4-roi{background:var(--ink-2)}
+.v4-roi-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:36px}
+.v4-roi-col{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-content:start}
+.v4-roi-dir{grid-column:1/-1;display:flex;align-items:center;gap:12px;font-size:19px;font-weight:900;line-height:1.4}
+.v4-roi-dir i{display:grid;place-items:center;flex:none;width:40px;height:40px;border-radius:50%;border:2px solid var(--accent);color:var(--accent-soft);font-style:normal;font-size:22px;font-weight:900;line-height:1}
+.v4-roi-col.up .v4-roi-dir i{background:var(--accent);color:#fff}
+.v4-roi-c{background:var(--ink-3);border:1px solid var(--line);border-radius:16px;padding:18px 18px 20px}
+.v4-roi-c h3{font-size:19px;font-weight:900;line-height:1.5}
+.v4-roi-c .f{margin-top:10px;padding:8px 12px;border-radius:10px;background:rgba(255,110,22,.14);color:#ffcf9f;font-size:14.5px;font-weight:700;line-height:1.6}
+.v4-roi-c .ex{margin-top:10px;font-size:13.5px;line-height:1.7;color:var(--text-dim);word-break:auto-phrase}
+.v4-roi-c .ex b{display:inline-block;margin-right:8px;padding:0 8px;border-radius:6px;border:1px solid var(--line);font-size:11.5px;font-weight:700;color:var(--text-dim);line-height:1.7}
+.v4-roi-note{margin-top:26px;text-align:center;font-size:15px;font-weight:700;line-height:1.9}
+.v4-roi-note a{color:var(--accent-soft);text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+@media(max-width:980px){.v4-roi-grid{grid-template-columns:1fr;gap:30px}}
+@media(max-width:640px){.v4-roi-col{grid-template-columns:1fr;gap:10px}.v4-roi-dir{font-size:17px}.v4-roi-dir i{width:34px;height:34px;font-size:19px}.v4-roi-c{padding:14px 16px 16px}.v4-roi-c h3{font-size:17.5px}.v4-roi-note{text-align:left;font-size:14.5px}}
+/* 第4版: 進め方を、すること3つずつに（build53） */
+.apx-what.v4-do{list-style:none;padding-left:0;text-align:left;display:grid;gap:8px;align-content:start}
+.apx-what.v4-do li{position:relative;padding-left:18px;word-break:auto-phrase}
+.apx-what.v4-do li::before{content:"";position:absolute;left:0;top:.72em;width:8px;height:8px;border-radius:50%;background:var(--accent)}
+/* 第4版: 冒頭の経歴の札の上に、余白を足す（build53） */
+@media(max-width:640px){.hero .hero-sub .hero-cv{margin-top:12px}}
+
+/* 第4版: お金の出入りの4枚の高さをそろえる（build54） */
+@media(min-width:981px){.v4-roi-c{display:flex;flex-direction:column}.v4-roi-c .f{display:flex;flex-wrap:wrap;align-items:center;align-content:center;column-gap:.35em;min-height:calc(3.2em + 16px)}.v4-roi-c .ex{min-height:3.4em}}
+
+/* 第4版: ROI の節を、絵つきの白い札にする（build57） */
+.v4-roi-c{background:#fff;color:var(--navy);border:0;box-shadow:0 18px 36px -26px rgba(0,0,0,.7)}
+.v4-roi-c img{display:block;width:116px;height:116px;margin:0 auto 8px;align-self:center;border-radius:12px}
+.v4-roi-c .f{background:var(--tint);color:var(--accent-deep)}
+.v4-roi-c .ex{color:var(--navy-dim)}
+.v4-roi-c .ex b{border-color:#d9d2c6;color:var(--navy-dim)}
+@media(min-width:641px){.v4-roi-c{text-align:center}}
+@media(min-width:981px){.v4-roi-c .f{justify-content:center}}
+@media(max-width:640px){.v4-roi-c{display:grid;grid-template-columns:78px 1fr;column-gap:14px;align-items:start}.v4-roi-c img{grid-row:1/4;width:78px;height:78px;margin:0}.v4-roi-c .f{margin-top:8px}.v4-roi-c .ex{margin-top:8px}}
+
+/* 第4版: ROI の4枚の高さを、左右の組をまたいでそろえる（build59） */
+@media(min-width:981px){.v4-roi-col{align-content:stretch;grid-template-rows:auto 1fr}}
+
+/* ===== 第4版: 前半の並びの組み直し（build60） ===== */
+/* 相談の一覧 */
+.v4-ask-list{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;column-gap:44px}
+.v4-ask-list li{padding:15px 0 16px;border-bottom:1px solid var(--rule)}
+.v4-ask-list li:nth-child(-n+2){border-top:1px solid var(--rule)}
+.v4-ask-list b{display:block;font-size:17.5px;font-weight:900;line-height:1.55;word-break:auto-phrase}
+.v4-ask-list span{display:block;margin-top:3px;font-size:14px;line-height:1.7;color:var(--navy-dim);word-break:auto-phrase}
+/* ROI の小さな札 */
+.v4-roi2{margin-top:32px;padding:24px 26px 20px;border-radius:22px;background:var(--ink-2);color:#fff;display:grid;grid-template-columns:minmax(0,290px) 1fr;gap:14px 30px;align-items:center;scroll-margin-top:84px}
+.v4-roi2 .eye{color:var(--accent)}
+.v4-roi2-head h3{margin-top:6px;font-size:clamp(21px,2.3vw,27px);font-weight:900;line-height:1.45}
+.v4-roi2-head h3 em{font-style:normal;color:var(--accent)}
+.v4-roi2-head p{margin-top:10px;font-size:14px;line-height:1.75;color:var(--text-dim)}
+.v4-roi2-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.v4-roi2-grid li{background:#fff;color:var(--navy);border-radius:14px;padding:10px 8px 13px;text-align:center}
+.v4-roi2-grid img{display:block;width:64px;height:64px;margin:0 auto 2px}
+.v4-roi2-grid small{display:block;font-size:11.5px;font-weight:700;letter-spacing:.04em;color:var(--navy-mut)}
+.v4-roi2-grid small.up{color:var(--accent-deep)}
+.v4-roi2-grid b{display:block;margin-top:1px;font-size:15.5px;font-weight:900;line-height:1.45}
+.v4-roi2-grid span{display:block;margin-top:5px;font-size:12px;line-height:1.55;color:var(--navy-dim);word-break:auto-phrase}
+.v4-roi2-note{grid-column:1/-1;font-size:13.5px;font-weight:700;line-height:1.8;color:var(--text-dim);text-align:right}
+.v4-roi2-note a{color:var(--accent-soft);text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+@media(max-width:980px){.v4-roi2{grid-template-columns:1fr}.v4-roi2-note{text-align:left}}
+@media(max-width:768px){.v4-ask-list{grid-template-columns:1fr}.v4-ask-list li:nth-child(2){border-top:0}}
+@media(max-width:640px){
+  .v4-ask-list{margin-top:16px}.v4-ask-list li{padding:13px 0 14px}.v4-ask-list b{font-size:16px}.v4-ask-list span{font-size:13.5px}
+  .v4-roi2{margin-top:26px;padding:20px 14px 16px;border-radius:18px}
+  .v4-roi2-grid{grid-template-columns:1fr 1fr;gap:8px}.v4-roi2-grid img{width:54px;height:54px}.v4-roi2-grid b{font-size:14.5px}.v4-roi2-grid span{font-size:11.5px}
+}
+/* 自社だけでは進まない3つの理由 */
+.v4-alone{margin-top:56px}
+.v4-alone h3{text-align:center;font-size:clamp(20px,2.5vw,28px);font-weight:900;line-height:1.5}
+.v4-alone-lead{margin-top:10px;text-align:center;font-size:15px;line-height:1.8;color:var(--text-dim)}
+.v4-alone-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}
+.v4-alone-grid article{background:var(--ink-3);border:1px solid var(--line);border-radius:16px;padding:22px 22px 24px}
+.v4-alone-grid small{display:block;font-size:12.5px;font-weight:700;letter-spacing:.08em;color:var(--accent-soft)}
+.v4-alone-grid b{display:block;margin-top:8px;font-size:18.5px;font-weight:900;line-height:1.5}
+.v4-alone-grid p{margin-top:10px;font-size:14.5px;line-height:1.8;color:var(--text-dim)}
+@media(max-width:860px){.v4-alone{margin-top:40px}.v4-alone-grid{grid-template-columns:1fr;gap:10px}.v4-alone-grid article{padding:16px 18px 18px}.v4-alone-grid b{font-size:17px;margin-top:4px}.v4-alone-grid p{margin-top:6px;font-size:14px}}
+/* 領域の全体像 */
+.v4-hub{margin-top:30px}
+.v4-hub-def{text-align:center;font-size:clamp(15.5px,1.6vw,18px);line-height:1.9;color:var(--navy)}
+.v4-hub-def b{font-weight:900;background:linear-gradient(transparent 62%,rgba(255,110,22,.28) 62%)}
+.v4-hub-grid{display:grid;grid-template-columns:1fr 1.12fr 1fr;grid-template-rows:1fr 1fr;gap:16px 34px;margin-top:26px}
+.v4-hub-grid article{position:relative;background:#fff;border:1px solid var(--rule);border-radius:16px;padding:20px 22px 22px}
+.v4-hub-grid b{display:block;font-size:18px;font-weight:900;line-height:1.5}
+.v4-hub-grid p{margin-top:8px;font-size:14.5px;line-height:1.75;color:var(--navy-dim)}
+.v4-hub-grid .a1{grid-column:1;grid-row:1}.v4-hub-grid .a2{grid-column:1;grid-row:2}
+.v4-hub-grid .a3{grid-column:3;grid-row:1}.v4-hub-grid .a4{grid-column:3;grid-row:2}
+.v4-hub-grid .core{grid-column:2;grid-row:1/3;display:flex;flex-direction:column;justify-content:center;background:var(--navy);color:#fff;border:1.5px solid var(--accent);padding:26px 26px 28px}
+.v4-hub-grid .core small{display:inline-block;align-self:flex-start;padding:2px 12px;border-radius:999px;background:var(--accent);color:#fff;font-size:12px;font-weight:700;letter-spacing:.08em}
+.v4-hub-grid .core b{margin-top:12px;font-size:21px}
+.v4-hub-grid .core p{color:rgba(255,255,255,.78)}
+.v4-hub-grid .a1::after,.v4-hub-grid .a2::after,.v4-hub-grid .a3::before,.v4-hub-grid .a4::before{content:"";position:absolute;top:50%;width:34px;height:1px;background:var(--accent)}
+.v4-hub-grid .a1::after,.v4-hub-grid .a2::after{left:100%}
+.v4-hub-grid .a3::before,.v4-hub-grid .a4::before{right:100%}
+.v4-hub+.v4-pol{margin-top:40px}
+@media(max-width:860px){
+  .v4-hub-grid{grid-template-columns:1fr 1fr;grid-template-rows:auto;gap:10px}
+  .v4-hub-grid .core{grid-column:1/-1;grid-row:auto;order:-1;padding:20px 20px 22px}
+  .v4-hub-grid .a1,.v4-hub-grid .a2,.v4-hub-grid .a3,.v4-hub-grid .a4{grid-column:auto;grid-row:auto}
+  .v4-hub-grid article::before,.v4-hub-grid article::after{display:none}
+  .v4-hub-grid article{padding:14px 14px 16px}.v4-hub-grid b{font-size:15.5px}.v4-hub-grid p{font-size:13px;margin-top:5px}
+  .v4-hub-grid .core b{font-size:19px}.v4-hub-grid .core p{font-size:14px}
+  .v4-hub-def .pc-br{display:none}
+}
+/* 施策だけの時との違い */
+.v4-diff{margin-top:28px;background:#fff;border:1px solid var(--rule);border-radius:18px;overflow:hidden}
+.v4-diff-r{display:grid;grid-template-columns:1fr 1.2fr 1.4fr;gap:0 28px;padding:18px 26px;border-top:1px solid var(--rule);align-items:start}
+.v4-diff-r.hd{border-top:0;background:var(--tint);padding:12px 26px}
+.v4-diff-r.hd span{font-size:12.5px;font-weight:700;letter-spacing:.06em;color:var(--navy-mut)}
+.v4-diff-r.hd span.me{color:var(--accent-deep)}
+.v4-diff-r b{font-size:16.5px;font-weight:900;line-height:1.55}
+.v4-diff-r span{font-size:14.5px;line-height:1.75;color:var(--navy-dim)}
+.v4-diff-r span.me{color:var(--navy);font-weight:500}
+.v4-cmp-h{margin-top:56px;font-size:clamp(20px,2.4vw,26px);font-weight:900;line-height:1.5}
+@media(max-width:768px){
+  .v4-diff-r.hd{display:none}
+  .v4-diff-r{grid-template-columns:1fr;gap:8px;padding:16px 18px 18px}
+  .v4-diff-r:nth-child(2){border-top:0}
+  .v4-diff-r span::before{content:attr(data-h);display:block;font-size:11.5px;font-weight:700;letter-spacing:.04em;color:var(--navy-mut)}
+  .v4-diff-r span.me::before{color:var(--accent-deep)}
+  .v4-cmp-h{margin-top:40px}
+}
+/* 課題から探す（写真つきの4枚を外したあとの余白） */
+#service .sx-grid{margin-top:28px}
+
+/* 第4版: 領域の全体像をスマホ幅で縦1列に（build62） */
+.v4-hub-grid b,.v4-hub-grid p{word-break:auto-phrase}
+@media(max-width:640px){.v4-hub-grid{grid-template-columns:1fr;gap:8px}.v4-hub-grid article{padding:13px 16px 15px}.v4-hub-grid b{font-size:16px}.v4-hub-grid p{font-size:13.5px;margin-top:3px}}
+
+/* 第4版: 3つの理由を失敗の節（明るい地）に置く（build63） */
+.fail .v4-alone{margin-top:44px}
+.fail .v4-alone-lead{color:var(--navy-dim)}
+.v4-alone-grid article{display:flex;flex-direction:column}
+.fail .v4-alone-grid article{background:var(--ink-2);border:0;color:#fff;box-shadow:0 18px 36px -26px rgba(16,18,32,.55)}
+.v4-alone-grid .say{margin-top:auto;padding-top:14px;font-size:13.5px;line-height:1.7;color:var(--accent-soft);word-break:auto-phrase}
+.v4-alone-grid .say::before{content:"";display:block;height:1px;margin-bottom:12px;background:var(--line)}
+.fail .v4-alone+.pnote{margin-top:36px}
+@media(max-width:860px){.fail .v4-alone{margin-top:32px}.v4-alone-grid .say{padding-top:10px;font-size:13px}.v4-alone-grid .say::before{margin-bottom:9px}}
+
+/* 第4版: 3つの理由の札の、声の行の高さをそろえる（build64） */
+@media(min-width:861px){.v4-alone-grid .say{box-sizing:border-box;min-height:74px}}
+
+/* ===== 第4版: つなぐ役の帯を3つの観点に（build65） ===== */
+.gap-fig.v4-tri{grid-template-columns:repeat(3,1fr);gap:0 16px;max-width:900px;align-items:stretch}
+.v4-tri .gnode{position:relative}
+.v4-tri .gnode::after{content:"";position:absolute;left:50%;top:100%;margin-left:-1.5px;height:58px;border-left:3px dashed rgba(255,255,255,.28)}
+.v4-tri .gmid{grid-column:1/-1;height:auto;min-height:0;margin-top:24px}
+.v4-tri .gmid::before{left:calc((100% - 32px)/6);right:calc((100% - 32px)/6);top:50%;bottom:auto;border-left:0;border-top:3px dashed rgba(255,255,255,.28)}
+@media(max-width:640px){
+  .gap-fig.v4-tri{gap:0 6px}
+  .v4-tri .gnode::after{height:36px}
+  .v4-tri .gmid{margin-top:18px}
+  .v4-tri .gmid::before{left:calc((100% - 12px)/6);right:calc((100% - 12px)/6)}
+}
+
+/* ===== 第4版: 全体の余白を広げる（build65） ===== */
+.sec{padding:clamp(72px,9.5vw,136px) 0}
+.when{padding:clamp(64px,8.5vw,120px) 0}
+.gap{padding:clamp(72px,9.5vw,128px) 0}
+.lead{margin-top:20px}
+@media(min-width:981px){
+  .when-head{gap:10px 24px}
+  .v4-ask-list{margin-top:36px;column-gap:72px}
+  .v4-ask-list li{padding:22px 0 23px}
+  .v4-roi2{margin-top:64px;padding:40px 44px 32px;gap:22px 48px}
+  .v4-roi2-grid{gap:14px}
+  .v4-roi2-grid li{padding:16px 12px 20px}
+  .v4-roi2-grid img{width:72px;height:72px;margin-bottom:6px}
+  .fail .v4-alone{margin-top:76px}
+  .v4-alone-lead{margin-top:14px}
+  .v4-alone-grid{gap:24px;margin-top:44px}
+  .v4-alone-grid article{padding:30px 30px 28px}
+  .v4-alone-grid b{margin-top:12px}
+  .v4-alone-grid p{margin-top:14px}
+  .v4-alone-grid .say{padding-top:22px;min-height:82px}
+  .fail .v4-alone+.pnote{margin-top:68px}
+  .gap-ill{margin-top:44px}
+  .gap-fig.v4-tri{margin-top:20px}
+  .gap-next{margin-top:52px}
+  .apx{margin-top:clamp(56px,6vw,84px)}
+  .apx-grid{margin-top:52px}
+  .apx-foot{margin-top:48px}
+  .v4-hub{margin-top:60px}
+  .v4-hub-grid{gap:24px 48px;margin-top:44px}
+  .v4-hub-grid article{padding:26px 28px 28px}
+  .v4-hub-grid .core{padding:32px 32px 34px}
+  .v4-hub-grid .a1::after,.v4-hub-grid .a2::after,.v4-hub-grid .a3::before,.v4-hub-grid .a4::before{width:48px}
+  .v4-hub+.v4-pol{margin-top:92px}
+  .v4-pol{gap:34px}
+  .v4-pol li{padding:28px 28px 30px}
+  .v4-pol li+li::before{left:-17px}
+  .v4-pol-note{margin-top:30px}
+  .st-grid{margin-top:56px}
+  .prof{margin-top:56px;gap:56px}
+  .v4-diff{margin-top:48px}
+  .v4-diff-r{padding:26px 36px;gap:0 40px}
+  .v4-diff-r.hd{padding:14px 36px}
+  .v4-cmp-h{margin-top:104px}
+  .cmp-scroll{margin-top:40px}
+  .dont-grid{margin-top:52px;gap:24px}
+  #service .sx-grid{margin-top:44px;gap:16px}
+  .mt-grid{margin-top:56px}
+}
+@media(max-width:640px){
+  .v4-ask-list{margin-top:24px}
+  .v4-ask-list li{padding:17px 0 18px}
+  .v4-roi2{margin-top:40px;padding:28px 18px 22px}
+  .v4-roi2-grid{gap:10px}
+  .fail .v4-alone{margin-top:52px}
+  .v4-alone-grid{gap:14px;margin-top:28px}
+  .v4-alone-grid article{padding:22px 20px 22px}
+  .fail .v4-alone+.pnote{margin-top:48px}
+  .gap-next{margin-top:36px}
+  .v4-hub{margin-top:38px}
+  .v4-hub-grid{gap:12px;margin-top:28px}
+  .v4-hub-grid article{padding:18px 18px 20px}
+  .v4-hub+.v4-pol{margin-top:56px}
+  .v4-diff{margin-top:30px}
+  .v4-diff-r{padding:22px 20px 24px;gap:12px}
+  .v4-cmp-h{margin-top:68px}
+}
+
+/* 第4版: 領域の図を、スマホ幅でも中核を囲む形に（build67） */
+@media(max-width:860px){
+  .v4-hub-grid{grid-template-columns:1fr 1fr;grid-template-rows:auto;gap:22px 12px}
+  .v4-hub-grid .a1{grid-column:1;grid-row:1}
+  .v4-hub-grid .a3{grid-column:2;grid-row:1}
+  .v4-hub-grid .core{grid-column:1/-1;grid-row:2;order:0;text-align:center;align-items:center;padding:22px 18px 24px}
+  .v4-hub-grid .core small{align-self:center}
+  .v4-hub-grid .a2{grid-column:1;grid-row:3}
+  .v4-hub-grid .a4{grid-column:2;grid-row:3}
+  .v4-hub-grid article{padding:14px 14px 16px}
+  .v4-hub-grid b{font-size:15.5px;line-height:1.45}
+  .v4-hub-grid p{font-size:13px;line-height:1.7;margin-top:6px}
+  .v4-hub-grid .core b{font-size:19px}
+  .v4-hub-grid .core p{font-size:14px}
+  .v4-hub-grid .a1::after,.v4-hub-grid .a3::after,.v4-hub-grid .a2::before,.v4-hub-grid .a4::before{content:"";display:block;position:absolute;left:50%;right:auto;width:2px;height:22px;margin-left:-1px;background:var(--accent)}
+  .v4-hub-grid .a1::after,.v4-hub-grid .a3::after{top:100%;bottom:auto}
+  .v4-hub-grid .a2::before,.v4-hub-grid .a4::before{top:auto;bottom:100%}
+}
+
+/* 第4版: スマホ幅の領域の図の説明文は、行の端まで使って折り返す（build68） */
+@media(max-width:860px){.v4-hub-grid .a1 p,.v4-hub-grid .a2 p,.v4-hub-grid .a3 p,.v4-hub-grid .a4 p{word-break:normal}}
+
+/* 第4版: ROIの札は絵と見出しだけ。見出しを大きく（build69） */
+.v4-roi2-grid li{display:flex;flex-direction:column;align-items:center;justify-content:center}
+.v4-roi2-grid b{margin-top:8px;font-size:18.5px;line-height:1.4}
+@media(min-width:981px){.v4-roi2-grid li{padding:20px 8px 24px}.v4-roi2-grid img{width:80px;height:80px;margin-bottom:0}}
+@media(max-width:640px){.v4-roi2-grid li{padding:14px 8px 18px}.v4-roi2-grid img{width:60px;height:60px}.v4-roi2-grid b{margin-top:6px;font-size:16.5px}}
+
+/* 第4版: ROIの札の見出しの中の区切りは、見出しと同じ字で横に並べる（build70） */
+.v4-roi2-grid b span{display:inline-block;margin:0;font-size:inherit;line-height:inherit;color:inherit}
+
+/* 第4版: スマホ幅のROIの札は、見出しを1行に。札の高さもそろえる（build71） */
+@media(max-width:640px){.v4-roi2-grid{grid-auto-rows:1fr}.v4-roi2-grid b{font-size:15.5px}}
+
+/* ===== 第8版の案（build72） ===== */
+/* 実績の帯 */
+.v5-proof{background:var(--ink-2);padding:26px 0 22px;border-top:1px solid var(--line)}
+.v5-proof-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr)}
+.v5-proof-grid li{padding:4px 22px;border-left:1px solid var(--line)}
+.v5-proof-grid li:first-child{border-left:0;padding-left:0}
+.v5-proof-grid small{display:block;font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--accent-soft)}
+.v5-proof-grid b{display:block;margin-top:4px;font-size:16px;font-weight:700;line-height:1.5;color:#fff}
+.v5-proof-grid em{font-style:normal;font-family:var(--en);font-size:28px;font-weight:700;color:var(--accent);margin:0 4px;letter-spacing:-.01em}
+.v5-proof-grid span{display:block;margin-top:2px;font-size:12.5px;line-height:1.6;color:var(--text-dim)}
+.v5-proof-note{margin-top:14px;font-size:12px;line-height:1.7;color:var(--text-mut)}
+@media(max-width:860px){.v5-proof-grid{grid-template-columns:1fr 1fr;gap:16px 0}.v5-proof-grid li:nth-child(odd){border-left:0;padding-left:0}.v5-proof-grid li{padding:2px 14px}.v5-proof-grid em{font-size:24px}.v5-proof-grid b{font-size:14.5px}}
+/* つなぐ役の帯の一文 */
+.v5-gap-why{margin:36px auto 0;max-width:46em;text-align:center;font-size:15.5px;line-height:1.9;color:var(--text-dim)}
+.v5-gap-why+.gap-next{margin-top:28px}
+@media(max-width:640px){.v5-gap-why{margin-top:26px;font-size:14.5px}.v5-gap-why br{display:none}}
+/* 3つの支援領域 */
+.v5-areas-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:52px}
+.v5-areas-grid article{display:flex;flex-direction:column;background:#fff;border:1px solid var(--rule);border-radius:18px;padding:28px 28px 26px}
+.v5-areas-grid i{font-style:normal;font-family:var(--en);font-size:15px;font-weight:700;letter-spacing:.08em;color:var(--accent-deep)}
+.v5-areas-grid h3{margin-top:8px;font-size:21px;font-weight:900;line-height:1.45}
+.v5-areas-grid .to{margin-top:10px;font-size:15px;font-weight:700;line-height:1.7;color:var(--navy)}
+.v5-areas-grid ul{list-style:none;margin:16px 0 0;padding:16px 0 0;border-top:1px solid var(--rule);display:grid;gap:8px}
+.v5-areas-grid li{position:relative;padding-left:16px;font-size:14.5px;line-height:1.65;color:var(--navy-dim)}
+.v5-areas-grid li::before{content:"";position:absolute;left:0;top:.72em;width:6px;height:6px;border-radius:50%;background:var(--accent)}
+.v5-areas-grid .v5-pf{margin-top:auto;padding-top:18px;font-size:13.5px;line-height:1.7;color:var(--navy)}
+.v5-areas-grid .v5-pf b{display:inline-block;margin-right:8px;padding:0 9px;border-radius:999px;background:var(--tint);color:var(--accent-deep);font-size:12px;font-weight:700;line-height:1.8}
+@media(max-width:980px){.v5-areas-grid{grid-template-columns:1fr;gap:14px;margin-top:32px}.v5-areas-grid article{padding:22px 20px 22px}.v5-areas-grid h3{font-size:19px}.v5-areas-grid ul{gap:6px}}
+
+/* 第8版: 実績の帯の数字は、スマホ幅では数字だけで1行に（build73） */
+@media(max-width:860px){.v5-proof-grid em{display:block;margin:0;line-height:1.25}.v5-proof-grid b{line-height:1.4}}
+
+/* 第8版: 支援領域の3枚で、見出しと一文の高さをそろえる（build74） */
+@media(min-width:981px){.v5-areas-grid h3{min-height:2.9em}.v5-areas-grid .to{min-height:3.4em}}
+
+/* ===== 第8版: つなぐ役の図を1つにまとめる（build75） ===== */
+.gap-fig.v5-tri2{margin-top:44px;max-width:860px;gap:0 18px}
+.v5-tri2 .gnode{padding:20px 14px 18px;color:#f1ebe0}
+.v5-tri2 .gnode svg{display:block;width:60px;height:45px;margin:0 auto 10px;color:#e9e2d6}
+.v5-tri2 .gnode b{font-size:18px}
+.v5-tri2 .gnode::after{height:84px}
+.v5-tri2 .gmid{margin-top:26px}
+.v5-tri2 .gmid::before{left:calc((100% - 36px)/6);right:calc((100% - 36px)/6)}
+.v5-tri2 .gmid div{padding:12px 26px 14px;border-radius:22px}
+.v5-tri2 .gmid b{font-size:13px;letter-spacing:.08em}
+.v5-tri2 .gmid img{display:block;width:auto;height:36px;margin:6px auto 4px}
+.v5-tri2 .gmid span{display:block;font-size:12.5px;color:var(--text-dim)}
+.gap .v5-gap-why{margin-top:40px}
+@media(max-width:640px){
+  .gap-fig.v5-tri2{margin-top:28px;gap:0 6px}
+  .v5-tri2 .gnode{padding:6px 2px 8px}
+  .v5-tri2 .gnode svg{width:44px;height:33px;margin-bottom:6px}
+  .v5-tri2 .gnode b{font-size:14px}
+  .v5-tri2 .gnode::after{height:62px}
+  .v5-tri2 .gmid{margin-top:18px}
+  .v5-tri2 .gmid::before{left:calc((100% - 12px)/6);right:calc((100% - 12px)/6)}
+  .v5-tri2 .gmid div{padding:8px 16px 10px;border-radius:18px}
+  .v5-tri2 .gmid b{font-size:11.5px}
+  .v5-tri2 .gmid img{height:26px;margin:4px auto 2px}
+  .v5-tri2 .gmid span{display:block;font-size:11.5px}
+  .gap .v5-gap-why{margin-top:28px}
+}
+/* ロゴの塊を外したあとの、進め方の箱の上の余白 */
+#why .apx{margin-top:0}
+
+/* 第8版: ROIの札を、つなぐ役の図と同じ調子に（build77） */
+.v4-roi2-grid li{background:var(--ink-3);color:#fff;border:1px solid var(--line)}
+.v4-roi2-grid svg{display:block;width:64px;height:48px;color:#e9e2d6}
+.v4-roi2-grid b{margin-top:12px}
+@media(min-width:981px){.v4-roi2-grid li{padding:26px 8px 26px}}
+@media(max-width:640px){.v4-roi2-grid svg{width:52px;height:39px}.v4-roi2-grid b{margin-top:8px}.v4-roi2-grid li{padding:18px 8px 18px}}
+
+/* 第8版: 中核と4領域の図に、小さなシルエットのアイコン（build78） */
+.v4-hub-grid article>svg{display:block;width:38px;height:28.500px;margin-bottom:10px;color:var(--navy)}
+.v4-hub-grid .core>svg{width:46px;height:34.500px;margin:14px 0 0;color:#efe8dc}
+.v4-hub-grid .core>svg+b{margin-top:10px}
+@media(max-width:860px){.v4-hub-grid article>svg{width:30px;height:22.500px;margin-bottom:6px}.v4-hub-grid .core>svg{width:38px;height:28.500px;margin:10px auto 0}}
+
+/* 第8版: 進め方の絵を小さく（build79） */
+.apx .apx-col img{width:min(150px,54%);margin:14px auto 2px}
+@media(max-width:640px){.apx .apx-col img{width:76px;margin:8px 0 0}.apx .apx-col{grid-template-columns:76px 1fr}}
+
+/* 第8版: 課題から探す 9項目と、下層ページへのリンク（build80） */
+a.sx{color:inherit;text-decoration:none;position:relative;padding-right:40px;transition:border-color .2s,transform .2s}
+a.sx:hover{border-color:var(--accent);transform:translateY(-2px)}
+a.sx small{display:block;font-size:11.500px;font-weight:700;letter-spacing:.06em;color:var(--accent-soft);margin-bottom:2px}
+a.sx>i{position:absolute;right:16px;top:50%;transform:translateY(-50%);font-style:normal;font-weight:900;color:var(--accent)}
+.v5-sx-more{margin-top:22px;font-size:14px;line-height:2;color:var(--text-dim)}
+.v5-sx-more a{display:inline-block;margin:0 6px 0 4px;padding:1px 14px;border-radius:999px;border:1px solid var(--line);color:#fff;font-weight:700;text-decoration:none;white-space:nowrap}
+.v5-sx-more a:hover{border-color:var(--accent)}
+
+/* ===== 第8版: 違いの表（5行・4列）と、頼み先の図（3つの段）（build81） ===== */
+.v8-diff{margin-top:48px;background:#fff;border:1px solid var(--rule);border-radius:18px;overflow:hidden}
+.v8-diff-r{display:grid;grid-template-columns:1.05fr 1.15fr 1.4fr .72fr;gap:0 30px;padding:22px 32px;border-top:1px solid var(--rule);align-items:center}
+.v8-diff-r.hd{border-top:0;background:var(--tint);padding:13px 32px}
+.v8-diff-r.hd span{font-size:12.500px;font-weight:700;letter-spacing:.06em;color:var(--navy-mut)}
+.v8-diff-r.hd span.me{color:var(--accent-deep)}
+.v8-diff-r>b{display:flex;align-items:center;gap:12px;font-size:16px;font-weight:900;line-height:1.5}
+.v8-diff-r>b svg{flex:none;width:28px;height:28px;color:var(--navy)}
+.v8-diff-r>span{font-size:14.500px;line-height:1.75;color:var(--navy-dim)}
+.v8-diff-r>span.me{color:var(--navy);font-weight:500}
+.v8-diff-r .kpi i{display:inline-block;font-style:normal;padding:3px 12px;border-radius:999px;background:var(--tint);color:var(--accent-deep);font-size:13px;font-weight:700;line-height:1.6}
+.v8-cmp{display:grid;grid-template-columns:190px repeat(3,minmax(0,1fr));gap:10px 8px;align-items:center;margin-top:36px}
+.v8-cmp .hd{display:grid;grid-template-columns:auto 1fr;column-gap:10px;align-items:center;padding:0 4px 8px;border-bottom:2px solid var(--navy)}
+.v8-cmp .hd svg{grid-row:1/3;width:26px;height:26px;color:var(--navy)}
+.v8-cmp .hd b{font-size:17px;font-weight:900;line-height:1.3}
+.v8-cmp .hd small{font-size:12px;line-height:1.4;color:var(--navy-dim)}
+.v8-cmp .rw{font-size:14.500px;font-weight:700;line-height:1.5}
+.v8-cmp .rw.me{font-size:17px;font-weight:900;color:var(--accent-deep)}
+.v8-cmp .bd{background:#dcd5c9;color:var(--navy);border-radius:10px;padding:11px 16px;font-size:13.500px;line-height:1.5}
+.v8-cmp .bd.me-bd{background:linear-gradient(90deg,#ff9a1f,#ff6316 55%,#f43d1c);color:#fff;font-weight:700;font-size:15px;padding:15px 18px;box-shadow:0 14px 26px -16px rgba(244,61,28,.7)}
+@media(max-width:860px){
+  .v8-diff{margin-top:30px}
+  .v8-diff-r.hd{display:none}
+  .v8-diff-r{grid-template-columns:1fr;gap:10px;padding:20px 18px 22px;align-items:start}
+  .v8-diff-r:nth-child(2){border-top:0}
+  .v8-diff-r>span::before{content:attr(data-h);display:block;margin-bottom:2px;font-size:11.500px;font-weight:700;letter-spacing:.04em;color:var(--navy-mut)}
+  .v8-diff-r>span.me::before{color:var(--accent-deep)}
+  .v8-cmp{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px 5px;margin-top:26px}
+  .v8-cmp .c0{display:none}
+  .v8-cmp .hd{grid-template-columns:1fr;justify-items:start;row-gap:2px;padding:0 2px 6px}
+  .v8-cmp .hd svg{grid-row:auto;width:22px;height:22px}
+  .v8-cmp .hd b{font-size:14.500px}
+  .v8-cmp .hd small{font-size:10.500px}
+  .v8-cmp .rw{grid-column:1/-1;margin-top:10px;font-size:13.500px}
+  .v8-cmp .rw.me{font-size:15.500px}
+  .v8-cmp .bd{padding:8px 8px;font-size:12px;text-align:center}
+  .v8-cmp .bd[style*="2/4"]{grid-column:1/3!important}
+  .v8-cmp .bd[style*="2/3"]{grid-column:1/2!important}
+  .v8-cmp .bd[style*="3/4"]{grid-column:2/3!important}
+  .v8-cmp .bd[style*="4/5"]{grid-column:3/4!important}
+  .v8-cmp .bd.me-bd{grid-column:1/-1!important;text-align:left;font-size:13.500px;padding:12px 14px}
+}
+
+/* 第8版: 中核と4領域の図を中央ぞろえに（build82） */
+.v4-hub-grid article{text-align:center}
+.v4-hub-grid article>svg{margin-left:auto;margin-right:auto}
+.v4-hub-grid .core{align-items:center}
+.v4-hub-grid .core small{align-self:center}
+.v4-hub-grid .core>svg{margin:16px auto 0}
+
+/* 第8版: 頼み先の図の行の名前は必ず左の列に。表の見出しの区切り（build83） */
+@media(min-width:861px){.v8-cmp .rw{grid-column:1}}
+.v8-diff-r>b i{font-style:normal}
+
+/* ===== 第8版: 支援領域の札にアイコンと大きな実績の数字（build85） ===== */
+.v8-ar article{padding:26px 28px 24px}
+.v8-ar-top{display:flex;align-items:center;justify-content:space-between}
+.v8-ar-top .ic{display:grid;place-items:center;width:60px;height:60px;border-radius:16px;background:var(--navy);color:#f1ebe0}
+.v8-ar-top .ic svg{width:38px;height:28.500px}
+.v8-ar-top i{font-size:22px;letter-spacing:.04em;color:#cfc8bb}
+.v8-ar h3{margin-top:16px}
+.v8-ar-pf{margin-top:auto;padding-top:18px;border-top:1px solid var(--rule);display:grid;grid-template-columns:auto 1fr;column-gap:10px;row-gap:2px;align-items:baseline}
+.v8-ar ul{margin-bottom:18px}
+.v8-ar-pf small{grid-column:1/-1;font-size:11.500px;font-weight:700;letter-spacing:.08em;color:var(--accent-deep)}
+.v8-ar-pf b{grid-column:1/-1;font-size:15px;font-weight:700;line-height:1.3;color:var(--navy)}
+.v8-ar-pf em{font-style:normal;font-family:var(--en);font-size:34px;font-weight:700;color:var(--accent-deep);margin:0 5px;letter-spacing:-.01em}
+.v8-ar-pf span{grid-column:1/-1;font-size:12.500px;line-height:1.6;color:var(--navy-dim)}
+.v8-ar-more{margin-top:14px;font-size:13.500px;font-weight:700;color:var(--accent-deep);text-decoration:underline;text-underline-offset:3px;align-self:flex-start}
+@media(max-width:980px){.v8-ar article{padding:20px 20px 20px}.v8-ar-top .ic{width:50px;height:50px;border-radius:14px}.v8-ar-top .ic svg{width:32px;height:24px}.v8-ar-pf em{font-size:30px}.v8-ar h3{margin-top:12px}}
+
+/* ===== 第8版: スマホ幅の見直し（build86） ===== */
+/* 1) そろえ方: 読む文は左。図と札の中の短い言葉は中央のまま */
+@media(max-width:640px){
+  .fail .center,#main .center,#areas .center{text-align:left}
+  .fail .center .lead,#main .center .lead,#areas .center .lead{margin-left:0;margin-right:0}
+  .v4-alone h3,.v4-alone-lead,.pnote,.v4-hub-def{text-align:left}
+  .v4-alone-lead .m-kari{margin-top:4px}
+}
+/* 2) 違いの表: 行を畳む */
+.v8-diff-r>b .tg{display:none}
+@media(max-width:860px){
+  .v8-diff-r>b{position:relative;padding-right:44px;min-height:44px;cursor:pointer}
+  .v8-diff-r>b .tg{display:block;position:absolute;right:-8px;top:50%;transform:translateY(-50%);width:44px;height:44px;border:0;background:none;cursor:pointer}
+  .v8-diff-r>b .tg i{position:absolute;left:14px;top:21px;width:16px;height:2px;border-radius:1px;background:var(--accent-deep)}
+  .v8-diff-r>b .tg i::after{content:"";position:absolute;left:7px;top:-7px;width:2px;height:16px;border-radius:1px;background:var(--accent-deep);transition:transform .2s}
+  .v8-diff-r.open>b .tg i::after{transform:scaleY(0)}
+  .v8-diff.js .v8-diff-r:not(.open){gap:6px;padding:12px 18px 14px}
+  .v8-diff.js .v8-diff-r:not(.open)>span:not(.kpi){display:none}
+  .v8-diff.js .v8-diff-r:not(.open)>span.kpi::before{display:none}
+  .v8-diff.js .v8-diff-r:not(.open)>span.kpi{padding-left:40px}
+  .v8-diff-r>span::before{font-size:12px}
+}
+/* 3) 小さい字と、押す所の高さ */
+a.sx small{font-size:12px}
+.v8-ar-pf small{font-size:12px}
+.v8-ar-more{display:inline-flex;align-items:center;min-height:44px;margin-top:6px}
+@media(max-width:640px){
+  .v5-tri2 .gmid b,.v5-tri2 .gmid span{font-size:12px}
+  .v8-cmp .hd small{font-size:11.500px}
+  .v5-sx-more{line-height:1.6}
+  .v5-sx-more a{padding:9px 14px;margin:4px 6px 4px 0}
+  .v4-roi2-note a,.ceo a{display:inline-block;padding:11px 0}
+  .v5-proof-note{font-size:12px}
+}
+/* 4) スマホ幅では読む量を減らす: 補足の文は畳み、見出しと絵で分かる形に */
+@media(max-width:640px){
+  .v4-ask-list span{display:none}
+  .v4-ask-list li{padding:15px 0 15px}
+  .v4-alone-grid article>p:not(.say){display:none}
+  .v4-alone-grid .say{margin-top:10px}
+  .v4-hub-grid .a1 p,.v4-hub-grid .a2 p,.v4-hub-grid .a3 p,.v4-hub-grid .a4 p{display:none}
+  .v4-hub-grid .a1,.v4-hub-grid .a2,.v4-hub-grid .a3,.v4-hub-grid .a4{padding:16px 10px 16px}
+  .apx .apx-role,.apx .apx-solve{display:none}
+  .v5-proof-grid span{display:none}
+  .v8-ar .to{min-height:0}
+}
+
+/* 第8版: 頼み先の図の見出し3つは同じ高さにし、下線を一直線に（build87） */
+.v8-cmp .hd{align-self:stretch;align-content:start}
+@media(max-width:860px){
+  .v8-cmp .hd{grid-template-rows:auto auto 1fr}
+  .v8-cmp .hd small{white-space:nowrap}
+  .v8-cmp .v8-pc{display:none}
+}
+
+/* 第8版: 頼み先の図の帯の文は折らない（build88） */
+@media(max-width:860px){.v8-cmp .bd:not(.me-bd){white-space:nowrap}}
+
+/* ===== 第8版: スマホ幅のメニュー（build89） ===== */
+.nav-tgl,.nav-panel{display:none}
+@media(max-width:980px){
+  .nav .wrap{gap:10px}
+  .nav .wrap>.btn{margin-left:auto}
+  .nav-tgl{display:grid;place-content:center;gap:5px;flex:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.04);cursor:pointer;padding:0}
+  .nav-tgl i{display:block;width:18px;height:2px;border-radius:1px;background:#fff;transition:transform .2s,opacity .2s}
+  .nav.open .nav-tgl i:nth-child(1){transform:translateY(7px) rotate(45deg)}
+  .nav.open .nav-tgl i:nth-child(2){opacity:0}
+  .nav.open .nav-tgl i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+  .nav-panel:not([hidden]){display:block;position:absolute;left:0;right:0;top:100%;background:rgba(10,10,20,.98);border-bottom:1px solid var(--line);padding:6px 18px 20px;max-height:calc(100vh - 64px);overflow:auto;box-shadow:0 24px 40px -20px rgba(0,0,0,.7)}
+  .nav .nav-panel nav{display:block;font-size:15.500px;font-weight:700;color:#fff}
+  .nav-panel nav a{display:flex;align-items:center;gap:14px;min-height:50px;border-bottom:1px solid var(--line);color:#fff;text-decoration:none}
+  .nav-panel nav a span{font-family:var(--en);font-size:12px;letter-spacing:.06em;color:var(--accent-soft);width:22px}
+  .nav-panel nav a i{margin-left:auto;font-style:normal;color:var(--accent);font-weight:900}
+  .nav-panel>.btn{display:flex;justify-content:center;width:100%;margin-top:18px;min-height:52px;align-items:center}
+}
+
+/* 第8版: 支援領域の札の見出しをオレンジのグラデーションに（build91） */
+.v8-ar h3{align-self:flex-start;min-height:0;background:linear-gradient(90deg,#f0700f 0%,#e2500f 55%,#d8380f 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:#e2560e}
+@media(min-width:981px) and (max-width:1240px){.v8-ar h3{min-height:2.900em}}
+
 /* 本番用の追加 */
 @media(min-width:981px){.kp-grid{grid-template-columns:repeat(3,1fr)}}
 .hp-trap{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
@@ -803,8 +1342,8 @@ body.lite .wc .ic img{width:72px;height:72px;mix-blend-mode:multiply}
 .form-done{background:#fffaf3;color:#1b1a1f;border-radius:20px;padding:28px}
 .form-done h3{font-size:19px;font-weight:900}
 .form-done p{margin-top:10px;font-size:14.5px;line-height:1.8}
-.why3 p{margin-top:6px;font-size:15px;color:var(--navy-dim)}
 footer a{text-decoration:underline}
+.v8-ar ul+.v8-ar-more{margin-top:auto;padding-top:14px}
 </style>
 </head>
 <body class="lite">
@@ -816,139 +1355,97 @@ footer a{text-decoration:underline}
       <a href="#fail">よくある状況</a>
       <a href="#why">選ばれる理由</a>
       <a href="#entry">はじめ方</a>
-      <a href="#service">支援の領域</a>
+      <a href="#areas">支援の領域</a>
       <a href="#vision">想い</a>
     </nav>
     <a class="btn btn-sm" href="#contact">相談する →</a>
+    <button class="nav-tgl" type="button" id="navTgl" aria-label="メニューを開く" aria-expanded="false" aria-controls="navPanel"><i></i><i></i><i></i></button>
+  </div>
+  <div class="nav-panel" id="navPanel" hidden>
+    <nav aria-label="ページ内のメニュー"><a href="#fit"><span>01</span>こんな時に<i aria-hidden="true">→</i></a><a href="#fail"><span>02</span>成果につながらない理由<i aria-hidden="true">→</i></a><a href="#why"><span>03</span>進め方<i aria-hidden="true">→</i></a><a href="#areas"><span>04</span>支援の領域<i aria-hidden="true">→</i></a><a href="#entry"><span>05</span>はじめ方<i aria-hidden="true">→</i></a><a href="#profile"><span>06</span>代表<i aria-hidden="true">→</i></a><a href="#service"><span>07</span>課題から探す<i aria-hidden="true">→</i></a><a href="#vision"><span>08</span>想い<i aria-hidden="true">→</i></a></nav>
+    <a class="btn" href="#contact">無料の現状チェックを相談する →</a>
   </div>
 </header>
 
 <main id="top">
 
-<!-- 01 FV（第1版） -->
 <section class="hero" aria-label="ファーストビュー">
   <div class="wrap hero-grid">
     <div>
-      <span class="tagline">事業部・営業部門のための</span>
+      <span class="tagline">事業責任者・DX推進責任者のための</span>
       <div class="hero-head">
-        <h1><span class="s">組織ごと変える</span><span class="l accent">営業DX<span class="h1-dot">・</span>AI参謀</span></h1>
+        <h1><span class="s">売上・利益をのばす</span><span class="l accent">DX<span class="h1-dot">・</span>AI参謀</span></h1>
         <div class="hero-face"><div class="hero-face-in"><div class="face"><img src="img/profile.jpg" alt="合同会社オモシク 代表 西川太雄" width="640" height="640"></div><p class="face-cap">代表　西川 太雄</p></div></div>
       </div>
-      <p class="hero-call"><span class="hc-a"><span class="nw">「ツールを入れたのに、</span><span class="nw">変わらない」</span></span><span class="hc-b nw">を、終わらせる。</span></p>
-      <p class="hero-sub"><span class="only-wide">SFAや基幹システムを入れても、現場が動かなければ数字は変わりません。法人営業、新規事業の責任者、外資コンサル、開発マネージャーを経験した</span><span class="only-narrow hero-cv"><i>法人営業</i><i>新規事業の責任者</i><i>外資コンサル</i><i>開発マネージャー</i><span>を経験した</span></span>代表が、<b>現状診断から、仕組みづくり、現場で使われ続ける所まで</b>を一人で通します。</p>
+      <p class="hero-call"><span class="hc-a"><span class="nw">組織・業務・システムが</span><span class="nw">絡み合い、</span></span><span class="hc-b nw">DXが進まない方へ。</span></p>
+      <p class="hero-sub">売上を伸ばす。顧客のLTVを高める。業務のムダを減らす。<b>事業の目標から逆算</b>し、業務の見直しから、データ・AI・システムの実装、現場への定着まで支援します。<span class="only-wide">法人営業、新規事業の立ち上げ、外資コンサル、開発マネージャーを経験した</span><span class="only-narrow hero-cv"><i>法人営業</i><i>新規事業の立ち上げ</i><i>外資コンサル</i><i>開発マネージャー</i><span>を経験した</span></span>代表が、一人で通します。</p>
       <div class="hero-cta">
-        <a class="btn" href="#contact">現状診断について無料で相談する →</a>
+        <a class="btn" href="#contact">無料の現状チェックを相談する →</a>
       </div>
     </div>
   </div>
 </section>
 
-<!-- 02 こんな時に（FOR WHOM を置き換え。場面は第2版） -->
-<section class="when on-paper" id="fit">
+<section class="v5-proof" aria-label="代表の主な実績">
+  <div class="wrap">
+    <ul class="v5-proof-grid">
+      <li><small>新規事業</small><b>初年度売上<em>10億円</em></b><span>に貢献（事業会社）</span></li>
+      <li><small>直販EC</small><b>売上<em>+7億円</em></b><span>1年間の支援（外資コンサル）</span></li>
+      <li><small>CRM・顧客データ</small><b>新規顧客LTV<em>+42%</em></b><span>定期注文率 28%→42%</span></li>
+      <li><small>業務改革・開発</small><b>年<em>3,000万円</em>削減</b><span>外部ツールを自社開発に置き換え</span></li>
+    </ul>
+    <p class="v5-proof-note">代表の前職までの実績です。在籍時の組織・チームでの成果を含みます。</p>
+  </div>
+</section>
+
+<section class="when on-paper v4-ask" id="fit">
   <div class="wrap">
     <div class="when-head">
       <h2><span class="nw">こんな時に、</span><span class="nw">声をかけてください。</span></h2>
-      <p>ご相談が増えるのは、次の4つの時です。</p>
+      <p>DXやAIに投資してきたのに、事業の成果につながっていない時です。</p>
     </div>
-    <div class="when-grid">
-      <article class="wc">
-        <span class="ic" aria-hidden="true"><img src="img/when-ic-1.png" alt="" width="256" height="256"></span>
-        <h3><span class="nw">基幹やSFAを</span><span class="nw">入れたのに、変わらない</span></h3>
-        <p>入れ替えた直後も、前に入れて続かなかった時も。データはあるのに、会議は前と同じ進め方のまま。</p>
-      </article>
-      <article class="wc">
-        <span class="ic" aria-hidden="true"><img src="img/when-ic-2.png" alt="" width="256" height="256"></span>
-        <h3><span class="nw">単品売りから、</span><span class="nw">提案型へ</span></h3>
-        <p>方針は出たが、誰が何をどう変えるかが決まっていない。</p>
-      </article>
-      <article class="wc">
-        <span class="ic" aria-hidden="true"><img src="img/when-ic-3.png" alt="" width="256" height="256"></span>
-        <h3><span class="nw">売上はあるのに、</span><span class="nw">利益が残らない</span></h3>
-        <p>仕事が増えている時も、市場が縮んでいる時も。値引きと、取引先ごとの粗利が見えていない。</p>
-      </article>
-      <article class="wc">
-        <span class="ic" aria-hidden="true"><img src="img/when-ic-4.png" alt="" width="256" height="256"></span>
-        <h3><span class="nw">若手が育たず、</span><span class="nw">事務が増える</span></h3>
-        <p>管理職がプレイヤーのままで、育成と改善の時間が取れない。</p>
-      </article>
+    <ul class="v4-ask-list">
+      <li><b>「DX・AIに投資したが、ROIを説明できない」</b><span>売上・粗利・LTVの何を変えるかを、導入の前に決めていない</span></li>
+      <li><b>「CRM・SFAを入れたのに、定着しない」</b><span>入力した数字を、会議と判断で使う運用が決まっていない</span></li>
+      <li><b>「顧客データはあるのに、LTVを伸ばす施策が回らない」</b><span>誰が、どの数字を見て、次の施策を決めるかが決まっていない</span></li>
+      <li><b>「集計と転記が、手作業のまま」</b><span>業務の流れを変えずに、ツールだけを足している</span></li>
+      <li><b>「改善が、一部の人に依存している」</b><span>暗黙知を言語化して、型にする役がいない</span></li>
+      <li><b>「部門をまたぐと、施策が止まる」</b><span>部門のあいだの論点に、持ち主がいない</span></li>
+    </ul>
+
+    <div class="v4-roi2" id="roi">
+      <div class="v4-roi2-head">
+        <span class="eye">ROI</span>
+        <h3><span class="nw">DXを、</span><span class="nw"><em>ROIで語れる投資</em>に。</span></h3>
+        <p>4つのレバーを御社の数字で試算し、効果の大きい順に実行。投資の回収まで伴走します。</p>
+      </div>
+      <ul class="v4-roi2-grid">
+        <li><svg viewBox="0 0 64 48" aria-hidden="true"><g fill="currentColor"><rect x="2" y="17" width="10" height="14" rx="3"/><rect x="14.500" y="17" width="10" height="14" rx="3"/><g opacity=".38"><rect x="27" y="17" width="10" height="14" rx="3"/><rect x="39.500" y="17" width="10" height="14" rx="3"/><rect x="52" y="17" width="10" height="14" rx="3"/></g></g></svg><b><span class="nw">ツール費用を</span><span class="nw">削減</span></b></li>
+        <li><svg viewBox="0 0 64 48" aria-hidden="true"><g fill="currentColor"><path fill-rule="evenodd" d="M32 4a20 20 0 110 40 20 20 0 010-40zm0 4a16 16 0 100 32 16 16 0 000-32z"/><path d="M30.500 12h3v11.200l7.600 4.400-1.500 2.600-9.100-5.300z"/><path opacity=".38" d="M33.500 9.600A14.500 14.500 0 0146.400 22.500H33.500z"/></g></svg><b><span class="nw">人件費を</span><span class="nw">削減</span></b></li>
+        <li><svg viewBox="0 0 64 48" aria-hidden="true"><g fill="currentColor"><circle cx="25" cy="14" r="9"/><path d="M7 44c0-10 8-17 18-17s18 7 18 17z"/><path opacity=".6" d="M49 7h4v8h8v4h-8v8h-4v-8h-8v-4h8z"/></g></svg><b><span class="nw">新規を</span><span class="nw">拡大</span></b></li>
+        <li><svg viewBox="0 0 64 48" aria-hidden="true"><g fill="currentColor"><circle cx="10" cy="33" r="5" opacity=".38"/><circle cx="26" cy="29" r="9" opacity=".65"/><circle cx="48" cy="24" r="14"/><rect x="2" y="41" width="60" height="3" rx="1.500" opacity=".38"/></g></svg><b><span class="nw">LTVを</span><span class="nw">向上</span></b></li>
+      </ul>
+      <p class="v4-roi2-note"><span class="nw">ROIの試算は、無料の計画でお渡しします。</span> <a href="#entry">はじめ方を見る →</a></p>
     </div>
   </div>
 </section>
 
-<!-- 03 なぜ止まるのか（第1版の3枚＋第2版の中身＋今のサイトの絵） -->
 <section class="sec on-paper fail" id="fail">
   <div class="wrap">
     <div class="center">
       <span class="eye eye-pill">Why DX fails</span>
       <h2 class="h2" id="failTitle"><span class="nw">ツールやAIを入れたのに、</span><span class="nw">変わらない。</span><br><span class="nw">それは、<span class="or">「道具」の問題</span></span><span class="nw">ではありません。</span></h2>
-      <p class="lead"><span class="nw">SFAや基幹システムを入れても、</span><span class="nw">案件が止まる場所は変わりません。</span><span class="nw">止まっているのは、</span><span class="nw">道具の外だからです。</span></p>
+      <p class="lead"><span class="nw">どのご相談も、根は同じです。</span><span class="nw">事業、業務、データ、システムが、</span><span class="nw">分断されたままだからです。</span></p>
     </div>
 
-    <div class="flow">
-      <p class="flow-h"><span class="nw">案件は、こんな所で</span><span class="nw">止まっていませんか。</span></p>
-      <p class="flow-sub">当てはまる所を押してみてください。</p>
-      <div class="pf2" role="img" aria-label="案件の流れの絵。初回の相談、概算見積、提案、受注の順に進むあいだに、3か所で案件が落ちて、下の失注・保留にたまっていく。">
-        <img src="img/flow-stalls.jpg" alt="" width="1479" height="575" loading="lazy">
-        <span class="pf2-st" style="left:12.6%">初回の相談</span>
-        <span class="pf2-st" style="left:37.7%">概算見積</span>
-        <span class="pf2-st" style="left:62.3%">提案</span>
-        <span class="pf2-st" style="left:87.4%">受注</span>
-        <span class="pf2-no" style="left:25.5%;top:52.7%">1</span>
-        <span class="pf2-no" style="left:50%;top:52.7%">2</span>
-        <span class="pf2-no" style="left:74.6%;top:52.7%">3</span>
-        <span class="pf2-no" style="left:17.6%;top:86%">4</span>
-        <span class="pf2-pool">失注・保留</span>
+    <div class="v4-alone">
+      <h3><span class="nw">成果につながらない理由は、</span><span class="nw">3つあります。</span></h3>
+      <p class="v4-alone-lead"><span class="nw">事業、業務・システム、人・組織。</span><span class="nw">3つが分断されたままなので、</span><span class="nw">1か所だけ直しても変わりません。</span></p>
+      <div class="v4-alone-grid">
+        <article><small>事業</small><b><span class="nw">事業目標とDXが、</span><span class="nw">つながっていない</span></b><p>ツールの導入率やAIの利用率は測っている。けれど、売上・粗利・LTVのどれを、どれだけ変えるかが決まっていません。</p></article>
+        <article><small>業務・システム</small><b><span class="nw">業務とシステムが、</span><span class="nw">つながっていない</span></b><p>データは蓄積されても、誰が何を判断し、どんな行動を取るかが設計されていません。集計は手作業のまま残ります。</p></article>
+        <article><small>人・組織</small><b><span class="nw">改善を推進する役割が、</span><span class="nw">ない</span></b><p>現場は日常業務に追われ、DX部門は要件を待ち、ベンダーは依頼された機能を作ります。全体を動かす人がいません。</p></article>
       </div>
-      <div class="sp-grid">
-        <button type="button" class="sp" aria-pressed="false"><span class="sp-no">1</span><span class="sp-at">初回の相談のあと</span><strong>次の約束が、決まらない</strong><span class="d">困りごとは聞けたのに「いつかやる」のまま。次の一手は、担当者任せ。</span><i aria-hidden="true">✓</i></button>
-        <button type="button" class="sp" aria-pressed="false"><span class="sp-no">2</span><span class="sp-at">概算見積のあと</span><strong>予算の時期を外して、1年寝る</strong><span class="d">先方の予算が決まる月と、決める人を聞けていない。</span><i aria-hidden="true">✓</i></button>
-        <button type="button" class="sp" aria-pressed="false"><span class="sp-no">3</span><span class="sp-at">提案のとき</span><strong>価格の勝負になる</strong><span class="d">仕様と価格の説明で終わり、相見積で比べられて値引きに。</span><i aria-hidden="true">✓</i></button>
-        <button type="button" class="sp" aria-pressed="false"><span class="sp-no">4</span><span class="sp-at">止まったあと</span><strong>理由が、残らない</strong><span class="d">どこで何件止まったかが見えず、次の打ち手が勘になる。</span><i aria-hidden="true">✓</i></button>
-      </div>
-      <p class="sp-out" id="spOut" aria-live="polite">担当者の頑張りが足りないのではありません。止まる場所が、誰にも見えていないだけです。</p>
-    </div>
-
-    <div class="why3">
-      <h3><span class="nw">道具を入れても変わらないのは、</span><span class="nw">入れ方の3か所でつまずくからです。</span></h3>
-      <p>それぞれ、よくある場面を2つずつ挙げています。</p>
-    </div>
-
-    <div class="pc-grid">
-      <article class="pc">
-        <div class="pc-top"><span class="pc-no">01</span><span class="pill">入口でつまずく</span></div>
-        <div class="ill-wrap"><img src="img/ill-entry.jpg" alt="何から変えるか決めきれずに考え込む人のイラスト" width="720" height="720"></div>
-        <h3><span><span class="nw">売り方の型を決める前に、</span><span class="nw">道具から入る</span></span></h3>
-        <ul class="pc-say">
-          <li>売れている人のやり方は、本人の頭の中。誰も聞き出していない</li>
-          <li>画面の項目は、現場のリーダーに聞かないまま決まった</li>
-        </ul>
-        <dl class="pc-why"><dt>本当の原因</dt><dd><span class="cz"><i>型</i>売れている人の勝ちパターンが、言葉になっていない</span><span class="cz"><i>人</i>現場のリーダーと、一緒に決めていない</span></dd></dl>
-        <p class="pc-cost"><small>放っておくと</small><b>何を入れても会議は前と同じ進め方のまま。現場には「上が決めた物」として届く</b></p>
-      </article>
-
-      <article class="pc">
-        <div class="pc-top"><span class="pc-no">02</span><span class="pill">あいだで止まる</span></div>
-        <div class="ill-wrap"><img src="img/ill-middle.jpg" alt="頼む側と作る側のあいだで橋が途切れているイラスト" width="720" height="720"></div>
-        <h3><span><span class="nw">営業と、DX部門・ベンダーの</span><span class="nw">あいだで、話が止まる</span></span></h3>
-        <ul class="pc-say">
-          <li>全社のDXは進んでいる。でも営業の案件管理は、手つかずのまま</li>
-          <li>隣の事業部のお客様を知らない。合わせた提案も、紹介もできていない</li>
-        </ul>
-        <dl class="pc-why"><dt>本当の原因</dt><dd><span class="cz"><i>人</i>技術と現場のあいだ、部門と部門のあいだに立つ人が、いない</span></dd></dl>
-        <p class="pc-cost"><small>放っておくと</small><b>現場に合わない物ができあがり、同じお客様への次の提案も生まれない</b></p>
-      </article>
-
-      <article class="pc">
-        <div class="pc-top"><span class="pc-no">03</span><span class="pill">出口で空振り</span></div>
-        <div class="ill-wrap"><img src="img/ill-exit.jpg" alt="新しい画面が使われず、紙で仕事を続ける人たちのイラスト" width="720" height="720"></div>
-        <h3><span><span class="nw">入れたのに、</span><span class="nw">現場で使われない</span></span></h3>
-        <ul class="pc-say">
-          <li>前に入れたSFAは、入力が続かなくてやめた</li>
-          <li>使い方の説明は1回あった。そのあとは、聞ける人がいない</li>
-        </ul>
-        <dl class="pc-why"><dt>本当の原因</dt><dd><span class="cz"><i>人</i>数字を見て自分で決める人を、育てていない</span><span class="cz"><i>型</i>現場が、自分で直せる形になっていない</span></dd></dl>
-        <p class="pc-cost"><small>放っておくと</small><b>手間と月額費用だけが残り、「次もどうせ続かない」が現場に残る</b></p>
-      </article>
     </div>
 
     <div class="pnote">
@@ -958,57 +1455,46 @@ footer a{text-decoration:underline}
   </div>
 </section>
 
-<!-- 04 つなぐ役（第2版の見出しを、図にする） -->
 <section class="gap" aria-labelledby="gapTitle">
   <div class="wrap">
-    <h2 id="gapTitle"><span class="nw">人のせいでも、</span><span class="nw">ツールのせいでもない。</span><br><span class="nw"><span class="accent">数字と人をつなぐ役</span>が、</span><span class="nw">いないだけ。</span></h2>
-    <div class="gap-ill"><img src="img/gap-bridge.jpg" alt="数字と仕組みの側と、人と現場の側のあいだで橋が切れていて、そこに立つはずの人が点線の輪郭だけで描かれているイラスト" width="1536" height="532"></div>
-    <div class="gap-fig" role="img" aria-label="数字と仕組みの側と、人と現場の側のあいだに、つなぐ役がいないことを表す図">
-      <div class="gnode">
-        <b>数字と仕組み</b><span>SFA・基幹システム・集計の画面</span>
-      </div>
-      <div class="gmid"><div><b>つなぐ役</b><span>ここに、誰もいない</span></div></div>
-      <div class="gnode">
-        <b>人と現場</b><span>部長・管理職・担当の毎日</span>
-      </div>
+    <h2 id="gapTitle"><span class="nw">人のせいでも、</span><span class="nw">ツールのせいでもない。</span><br><span class="nw"><span class="accent">組織・業務・システムを</span></span><span class="nw"><span class="accent">つなぐ役</span>が、</span><span class="nw">いないだけ。</span></h2>
+    <div class="gap-fig v4-tri v5-tri2" role="img" aria-label="人・組織、業務、システムの3つをつなぐ役の位置に、オモシクが立つことを表す図">
+      <div class="gnode"><svg viewBox="0 0 64 48" aria-hidden="true"><g fill="currentColor"><circle cx="32" cy="12" r="8"/><path d="M18 44c0-9 6-15 14-15s14 6 14 15z"/><g opacity=".5"><circle cx="12" cy="17" r="6"/><path d="M1 44c0-7 4.500-12 11-12 2.500 0 4.800.8 6.600 2.100C16.300 36.800 15 40.200 15 44z"/><circle cx="52" cy="17" r="6"/><path d="M63 44c0-7-4.500-12-11-12-2.500 0-4.800.8-6.600 2.100C47.700 36.800 49 40.200 49 44z"/></g></g></svg><b>人・組織</b><span>部長・管理職・現場の担当</span></div>
+      <div class="gnode"><svg viewBox="0 0 64 48" aria-hidden="true"><g fill="currentColor"><rect x="3" y="5" width="20" height="13" rx="3"/><rect x="22" y="30" width="20" height="13" rx="3"/><g opacity=".5"><rect x="41" y="5" width="20" height="13" rx="3"/><path d="M23 10.500h18v2H23zM50 18h2v7.500H33V30h-2v-6.500h19z"/></g></g></svg><b>業務</b><span>手順・役割・暗黙知</span></div>
+      <div class="gnode"><svg viewBox="0 0 64 48" aria-hidden="true"><g fill="currentColor"><path fill-rule="evenodd" d="M8 3h48a3 3 0 013 3v27a3 3 0 01-3 3H8a3 3 0 01-3-3V6a3 3 0 013-3zm1 4v25h46V7z"/><rect x="27" y="36" width="10" height="5"/><rect x="19" y="41" width="26" height="3" rx="1.500"/><g opacity=".5"><rect x="15" y="20" width="6" height="9"/><rect x="25" y="15" width="6" height="14"/><rect x="35" y="18" width="6" height="11"/><rect x="45" y="11" width="6" height="18"/></g></g></svg><b>システム</b><span>CRM・基幹システム・ダッシュボード</span></div>
+      <div class="gmid"><div><b>つなぐ役</b><img src="img/logo-on-dark.png" alt="オモシク" width="1200" height="326" loading="lazy"><span>ここに、オモシクが立ちます</span></div></div>
     </div>
-    <p class="gap-next">このあいだに、オモシクが立ちます。<i aria-hidden="true">↓</i></p>
+    <p class="v5-gap-why"><span class="nw">成果を出せる人ほど忙しく、</span><span class="nw">事業と技術の両方が分かる人は少なく、</span><span class="nw">部門のあいだの課題は後回しになる。</span><br><span class="nw">だから、社内だけでは埋まりにくいのです。</span></p>
   </div>
 </section>
 
-<!-- 05 Why オモシク（中身は第1版、見せ方は今のサイトの図解） -->
 <section class="sec on-paper" id="why">
   <div class="wrap">
-    <div class="wb">
-      <span class="eye eye-pill">Why オモシク？</span>
-      <p class="wb-lead"><span class="nw"><b>想い</b>と<b>仕組み</b>をつなぐのを</span><span class="nw">大事にしています</span></p>
-      <div class="wb-logo"><img src="img/logo-on-light.png" alt="オモシク 想いと仕組みで面白く" width="1200" height="326"></div>
-    </div>
     <div class="apx">
       <span class="eye">Omoshiku Approach</span>
       <h3 class="apx-h"><span class="nw"><span class="or">人と業務と仕組み</span>を</span><span class="nw">泥臭くつないで、</span><br><span class="nw">成果が出るまで</span><span class="nw">とことんコミット</span></h3>
-      <p class="apx-lead">コンサルが決めて、ベンダーが作り、現場が取り残される。その分業をやめて、決める・作る・根づかせるを一人で通します。</p>
+      <p class="apx-lead"><b>事業の数字から、現場のシステムまで。</b>コンサルが決めて、ベンダーが作り、現場が取り残される。その分業をやめて、決める・作る・根づかせるを一人で通します。</p>
       <div class="apx-grid">
         <div class="apx-col">
           <div class="apx-bar">決める</div>
-          <img src="img/ap-decide.jpg" alt="ホワイトボードの前で、行き先を一緒に決めている2人のイラスト" width="720" height="720">
-          <p class="apx-what">部門の想いと、売れている人のやり方を言葉にし、現場のリーダーと一緒に、やめること・変えることを決めます。</p>
+          <img src="img/ap2-decide.jpg" alt="ホワイトボードの前で、行き先を2人で決めている絵" width="720" height="720" loading="lazy">
+          <ul class="apx-what v4-do"><li>部長・管理職・現場へ、個別にヒアリング</li><li>トップ層の暗黙知を言語化し、型にする</li><li>やめる・変える業務を、現場リーダーと決める</li></ul>
           <p class="apx-role"><span>コンサルティング</span>×<span>コーチング</span></p>
-          <p class="apx-solve"><b>01 入口でつまずく</b> を解く</p>
+          <p class="apx-solve"><b>事業</b> と目標をつなぐ</p>
         </div>
         <div class="apx-col">
           <div class="apx-bar">作る</div>
-          <img src="img/ap-build.jpg" alt="試作の画面を見せながら、現場の人と話しているイラスト" width="720" height="720">
-          <p class="apx-what">技術と現場のあいだに立ち、試作を早く見せて、現場の声を聞いて直します。古い仕組みとのデータ連携も扱います。</p>
+          <img src="img/ap2-build.jpg" alt="試作の画面を見せながら、2人で話している絵" width="720" height="720" loading="lazy">
+          <ul class="apx-what v4-do"><li>今のCRM・MA・BIのまま、使う項目を絞る</li><li>KPIと案件が見えるダッシュボードを、試作から</li><li>基幹システムやExcelと、データ連携</li></ul>
           <p class="apx-role"><span>エンジニアリング</span></p>
-          <p class="apx-solve"><b>02 あいだで止まる</b> を解く</p>
+          <p class="apx-solve"><b>業務・システム</b> をつなぐ</p>
         </div>
         <div class="apx-col">
           <div class="apx-bar">根づかせる</div>
-          <img src="img/ap-root.jpg" alt="現場の人たちが、自分たちで画面を見ながら話しているイラスト" width="720" height="720">
-          <p class="apx-what">役割を合意し、現場のリーダーが自分で回せる週次の運用と育成まで支えます。</p>
+          <img src="img/ap2-root.jpg" alt="伸びているグラフの前で、端末を手渡している3人の絵" width="720" height="720" loading="lazy">
+          <ul class="apx-what v4-do"><li>役割と権限を合意する</li><li>週次の定例で、実行をフォロー</li><li>90日で、運用を現場リーダーへ移管</li></ul>
           <p class="apx-role"><span>コーチング</span>×<span>コンサルティング</span></p>
-          <p class="apx-solve"><b>03 出口で空振り</b> を解く</p>
+          <p class="apx-solve"><b>人・組織</b> に役割を置く</p>
         </div>
       </div>
       <p class="apx-foot"><span class="nw">DXの課題の半分は、<em>人と組織の課題</em>。</span><span class="nw">だから、コンサルティング</span><span class="nw">だけでは変わらない。</span></p>
@@ -1016,153 +1502,103 @@ footer a{text-decoration:underline}
   </div>
 </section>
 
-<!-- 06 はじめ方（第2版の形。診断は50万円。手に入るものを1層目に出す） -->
-<section class="sec entry" id="entry">
+<section class="sec on-paper v4-main" id="main">
   <div class="wrap">
-    <span class="eye">How to start</span>
-    <h2 class="h2"><span class="nw">はじめは、</span><span class="nw"><span class="accent">1〜2か月の現状診断</span>だけ。</span></h2>
-    <p class="lead">診断は定額で、それだけで完結します。結果が「いまは進めないほうがいい」でも、そうお伝えします。続けるかどうかは、レポートを見てから決めていただけます。</p>
-    <div class="st-grid st-rows">
-      <article class="st first">
-        <div class="st-l">
-          <div class="st-head"><img src="img/ico-keiei.png" alt="" width="224" height="224"><div><p class="st-step">STEP 1｜1〜2か月・定額</p><h3>現状診断</h3></div></div>
-          <p class="st-fee">費用：<b class="yen">50万円</b><span class="nw">定額・診断だけで完結</span></p>
-        </div>
-        <div class="st-r">
-          <ul class="st-two">
-            <li>部長・管理職・現場へのアンケートと聞き取り</li>
-            <li>SFAと販売データから、案件の流れと粗利を見える化</li>
-            <li>上位の担当者と全体の差</li>
-            <li>部長と現場の認識のずれ</li>
-            <li>止まっている所と、最初の90日の打ち手</li>
-          </ul>
-        </div>
-      </article>
-      <article class="st">
-        <div class="st-l">
-          <div class="st-head"><img src="img/sol-sales.png" alt="" width="224" height="224"><div><p class="st-step">STEP 2｜90日</p><h3>型をつくり、根づかせる</h3></div></div>
-          <p class="st-aim">診断で決めた最初の一手から、現場の方と一緒に形にします。</p>
-          <p class="st-goal"><b>90日後の姿</b>現場のリーダーが数字の画面を見て、週次の会議を自分たちで回している</p>
-          <p class="st-fee">費用：ご相談</p>
-        </div>
-        <div class="st-r">
-          <details class="st-more" open>
-            <summary>何をするかを見る<small>6項目</small></summary>
-            <div class="st-cols">
-            <div class="st-ph"><span class="st-tag">決める</span>
-              <ul>
-                <li><b>役割の合意</b><span>誰が数字を見て、誰が決め、誰が動くか</span></li>
-                <li><b>売り方の型</b><span>売れている人のやり方を、チームで使える言葉に</span></li>
-                <li><b>追う数字</b><span>日々の行動とつながる数字に絞る</span></li>
-              </ul>
-            </div>
-            <div class="st-ph"><span class="st-tag">作る</span>
-              <ul>
-                <li><b>数字の画面</b><span>行動と数字のつながりが、毎週ひと目で分かる</span></li>
-                <li><b>現場でのAI活用</b><span>入力や転記、会議の前の数字の下読みから</span></li>
-              </ul>
-            </div>
-            <div class="st-ph"><span class="st-tag">根づかせる</span>
-              <ul>
-                <li><b>週次の会議</b><span>はじめはオモシクが進行し、90日で現場のリーダーへ渡す</span></li>
-              </ul>
-            </div>
-            </div>
-          </details>
-        </div>
-      </article>
-      <article class="st">
-        <div class="st-l">
-          <div class="st-head"><img src="img/sol-silo.png" alt="" width="224" height="224"><div><p class="st-step">STEP 3｜続ける場合</p><h3>横展開と育成</h3></div></div>
-          <p class="st-aim">1つの部門でできた型を、ほかの部門でも使える形にします。</p>
-          <p class="st-goal"><b>目指す姿</b>社内の推進役だけで、次の部門へ広げられる</p>
-          <p class="st-fee">費用：ご相談</p>
-        </div>
-        <div class="st-r">
-          <details class="st-more" open>
-            <summary>何をするかを見る<small>5項目</small></summary>
-            <div class="st-cols">
-            <div class="st-ph"><span class="st-tag">広げる</span>
-              <ul>
-                <li><b>他部門・グループ会社へ</b><span>手順書とAIのひな形で、同じ進め方を次の部門に</span></li>
-                <li><b>数字をつなぐ</b><span>部門をまたぐ数字を、同じ画面で見られるように</span></li>
-              </ul>
-            </div>
-            <div class="st-ph"><span class="st-tag">育てる</span>
-              <ul>
-                <li><b>現場のリーダー</b><span>数字を読み、会議を回し、後輩に教えられる状態に</span></li>
-                <li><b>社内の推進役</b><span>仕組みを自分たちで直せる人を育て、外部の手を離す</span></li>
-              </ul>
-            </div>
-            <div class="st-ph"><span class="st-tag">確かめる</span>
-              <ul>
-                <li><b>3か月ごとの測り直し</b><span>診断と同じ物差しで、進んだ所と次の一手を確かめる</span></li>
-              </ul>
-            </div>
-            </div>
-          </details>
-        </div>
-      </article>
+    <div class="center">
+      <span class="eye eye-pill">Approach</span>
+      <h2 class="h2"><span class="nw">事業成果から逆算して、</span><span class="nw"><span class="or">5つの領域</span>を</span><span class="nw">一体で設計する。</span></h2>
+      <p class="lead"><span class="nw">数字を見て、判断し、行動し、結果を確かめる。</span>この一連の動きが日々の業務に組み込まれて初めて、データやAIが事業成果につながります。</p>
     </div>
-    <script>(function(){var q=window.matchMedia&&matchMedia("(max-width:640px)");if(!q)return;var ds=document.querySelectorAll(".st-more");function f(){for(var i=0;i<ds.length;i++)ds[i].open=!q.matches}f();if(q.addEventListener)q.addEventListener("change",f);else if(q.addListener)q.addListener(f)})()</script>
-
-    <div class="get">
-      <p class="get-h"><span class="nw">診断だけで、</span><span class="nw">ここまで手に入ります。</span></p>
-      <p class="get-sub">お渡しするのは、点数の一覧ではありません。部門が抱えている4つの問いに、数字と現場の声で答えます。</p>
-      <div class="get-grid g2">
-        <article class="gq">
-          <p class="q"><i>Q</i><span><span class="nw">案件は、どこで何件</span><span class="nw">止まっている？</span></span></p>
-          <div class="fig f-pipe" aria-hidden="true">
-            <span><em>相談</em><u style="width:100%"></u></span>
-            <span><em>見積</em><u style="width:66%"></u></span>
-            <span class="stop"><em>提案</em><u style="width:30%"></u><b>ここで止まる</b></span>
-            <span><em>受注</em><u style="width:16%"></u></span>
-          </div>
-          <b>止まっている所の地図</b>
-          <p>SFAと販売データから、段階ごとの件数と、粗利が減っている所を数字にします。</p>
-        </article>
-        <article class="gq">
-          <p class="q"><i>Q</i><span><span class="nw">部長と現場で、見え方は</span><span class="nw">どれだけ違う？</span></span></p>
-          <div class="fig f-gap" aria-hidden="true">
-            <span><em>部長</em><u style="width:82%"></u></span>
-            <span><em>管理職</em><u style="width:56%"></u></span>
-            <span class="low"><em>現場</em><u style="width:24%"></u></span>
-            <b>このずれが、決めたことが進まない理由</b>
-          </div>
-          <b>立場ごとのずれ</b>
-          <p>同じ問いを部長・管理職・現場に聞き、差が大きい所を上から並べます。</p>
-        </article>
-        <article class="gq">
-          <p class="q"><i>Q</i><span><span class="nw">成果を出している人は、</span><span class="nw">何が違う？</span></span></p>
-          <div class="fig f-dots" aria-hidden="true">
-            <div class="dax"><s style="left:14%"></s><s style="left:22%"></s><s style="left:29%"></s><s style="left:35%"></s><s style="left:43%"></s><s style="left:50%"></s><s style="left:58%"></s><s class="top" style="left:78%"></s><s class="top" style="left:85%"></s><s class="top" style="left:92%"></s></div>
-            <div class="lb"><em>全体</em><em class="top">上位の担当者</em></div>
-          </div>
-          <b>上位の担当者と全体の差</b>
-          <p>差が出ている行動を取り出し、チームの型にする材料にします。</p>
-        </article>
-        <article class="gq">
-          <p class="q"><i>Q</i><span>で、何から始める？</span></p>
-          <div class="fig f-plan" aria-hidden="true">
-            <span><i>1</i>最初の30日</span>
-            <span><i>2</i>次の30日</span>
-            <span><i>3</i>最後の30日</span>
-          </div>
-          <b>最初の90日の打ち手</b>
-          <p>順番つきで1枚に。「いまは進めない」という結論も、そのまま出します。</p>
-        </article>
+    <div class="v4-hub">
+      <p class="v4-hub-def"><span class="nw">経営が追う数字から、</span><span class="nw">現場が毎日使う画面までを、</span><br class="pc-br"><b><span class="nw">一つの流れとして</span><span class="nw">設計・実装</span></b>します。</p>
+      <div class="v4-hub-grid">
+        <article class="a1"><svg viewBox="0 0 64 48" aria-hidden="true"><g fill="currentColor"><path fill-rule="evenodd" opacity=".4" d="M30 4a20 20 0 110 40 20 20 0 010-40zm0 5a15 15 0 100 30 15 15 0 000-30z"/><path fill-rule="evenodd" d="M30 14a10 10 0 110 20 10 10 0 010-20zm0 5a5 5 0 100 10 5 5 0 000-10z"/><circle cx="30" cy="24" r="2.500"/><path d="M31.500 22.500L50 4l2 6 6 2-18.500 18.500z" opacity=".75"/></g></svg><b><span class="nw">事業戦略・</span><span class="nw">KPI設計</span></b><p>売上・粗利・LTVから逆算し、ボトルネックを特定します。</p></article>
+        <article class="a2"><svg viewBox="0 0 64 48" aria-hidden="true"><g fill="currentColor"><circle cx="20" cy="17" r="8"/><path d="M4 44c0-9 7-15 16-15s16 6 16 15z"/><path opacity=".5" d="M40 5h18a4 4 0 014 4v10a4 4 0 01-4 4H50l-6 6v-6h-4a4 4 0 01-4-4V9a4 4 0 014-4z"/></g></svg><b><span class="nw">顧客理解・</span><span class="nw">施策設計</span></b><p>営業・CRM・マーケティングの施策と、顧客体験を設計します。</p></article>
+        <article class="core"><small>中核</small><svg viewBox="0 0 64 48" aria-hidden="true"><g fill="currentColor"><rect x="2" y="4" width="20" height="13" rx="3.500"/><rect x="42" y="4" width="20" height="13" rx="3.500"/><rect x="22" y="31" width="20" height="13" rx="3.500"/><g opacity=".55"><path d="M22 9h20v3H22z"/><path d="M50.500 17h3v9.500H33.500V31h-3v-7.500h20z"/></g></g></svg><b><span class="nw">業務設計 ×</span> <span class="nw">改善の実行</span></b><p>誰が、どの数字を見て、何を決めるか。日々の業務に組み込み、回り続ける形にします。</p></article>
+        <article class="a3"><svg viewBox="0 0 64 48" aria-hidden="true"><g fill="currentColor"><ellipse cx="32" cy="10" rx="18" ry="6"/><path opacity=".65" d="M14 15v7c0 3.300 8 6 18 6s18-2.700 18-6v-7c0 3.300-8 6-18 6s-18-2.700-18-6z"/><path opacity=".4" d="M14 27v7c0 3.300 8 6 18 6s18-2.700 18-6v-7c0 3.300-8 6-18 6s-18-2.700-18-6z"/></g></svg><b><span class="nw">データ・AI・</span><span class="nw">システム</span></b><p>CRM・BI・生成AIの活用、データ統合、必要な開発まで行います。</p></article>
+        <article class="a4"><svg viewBox="0 0 64 48" aria-hidden="true"><g fill="currentColor"><circle cx="32" cy="12" r="8"/><path d="M18 44c0-9 6-15 14-15s14 6 14 15z"/><g opacity=".5"><circle cx="12" cy="17" r="6"/><path d="M1 44c0-7 4.500-12 11-12 2.500 0 4.800.8 6.600 2.100C16.300 36.800 15 40.200 15 44z"/><circle cx="52" cy="17" r="6"/><path d="M63 44c0-7-4.500-12-11-12-2.500 0-4.800.8-6.600 2.100C47.700 36.800 49 40.200 49 44z"/></g></g></svg><b><span class="nw">組織・運用・</span><span class="nw">内製化</span></b><p>役割分担、会議と改善サイクル、人材育成。最後は自社で回せる状態にします。</p></article>
       </div>
-      <ol class="get-flow">
-        <li><i>1</i><div><b>数字にする</b><span>アンケートと、SFA・販売データ</span></div></li>
-        <li><i>2</i><div><b>声で確かめる</b><span>立場ごとの聞き取り</span></div></li>
-        <li class="last"><i>3</i><div><b>決める</b><span>報告して終わりにせず、最初の一手を部長と決める</span></div></li>
-      </ol>
-      <p class="get-fine">図は形の見本です。実際のレポートには、御社の数字が入ります。レポートは、社内の検討資料としてそのままお使いいただけます。</p>
     </div>
   </div>
 </section>
 
-<!-- 07 代表（第1版） -->
+<section class="sec on-paper v5-areas" id="areas">
+  <div class="wrap">
+    <div class="center">
+      <span class="eye eye-pill">Services</span>
+      <h2 class="h2"><span class="nw">支援領域は、</span><span class="nw"><span class="or">成果ごとに3つ</span>。</span></h2>
+      <p class="lead">達成したい成果から選べます。3つは別々のサービスではなく、同じ進め方で扱います。</p>
+    </div>
+    <div class="v5-areas-grid v8-ar">
+      <article>
+        <div class="v8-ar-top"><span class="ic"><svg viewBox="0 0 64 48" aria-hidden="true"><g fill="currentColor"><path opacity=".4" d="M5 5h54a2 2 0 011.500 3.300L52 17H12L3.500 8.300A2 2 0 015 5z"/><path d="M15 20h34L39 30.500V41a2 2 0 01-2.900 1.800l-10-5A2 2 0 0125 36V30.500z"/></g></svg></span><i>01</i></div>
+        <h3><span class="nw">営業DX・</span><span class="nw">営業生産性向上</span></h3>
+        <p class="to">顧客や案件の情報を、受注につながる行動へ。</p>
+        <ul><li>営業プロセス・KPIの設計</li><li>SFA・CRMの活用改善</li><li>受注予測・営業ダッシュボード</li></ul>
+        <a class="v8-ar-more" href="pages.html#sol-sales-efficiency">くわしく見る →</a>
+      </article>
+      <article>
+        <div class="v8-ar-top"><span class="ic"><svg viewBox="0 0 64 48" aria-hidden="true"><g fill="currentColor"><circle cx="32" cy="17" r="7"/><path d="M19 40c0-8 6-13 13-13s13 5 13 13z"/></g><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity=".5"><path d="M54 30a23 23 0 00-41-17"/><path d="M12 4v10h10"/><path d="M10 34a23 23 0 0041 6"/><path d="M52 46V37H43"/></g></svg></span><i>02</i></div>
+        <h3><span class="nw">データCRM・</span><span class="nw">LTV向上</span></h3>
+        <p class="to">蓄積した顧客データを、継続購入と売上の成長へ。</p>
+        <ul><li>顧客分析・LTV分析</li><li>CRM戦略・顧客育成シナリオ設計</li><li>MA・顧客データ基盤の活用</li></ul>
+        <p class="v8-ar-pf"><small>実績</small><b>新規顧客LTV<em>+42%</em></b><span>直販ECの売上は+7億円</span></p>
+        <a class="v8-ar-more" href="pages.html#svc-ec">くわしく見る →</a>
+      </article>
+      <article>
+        <div class="v8-ar-top"><span class="ic"><svg viewBox="0 0 64 48" aria-hidden="true"><g fill="currentColor"><rect x="2" y="6" width="18" height="12" rx="3.500"/><rect x="23" y="30" width="18" height="12" rx="3.500"/><g opacity=".5"><rect x="20" y="10.500" width="12" height="3"/><path d="M30.500 10.500h3V30h-3z"/></g><path d="M50 3l2.600 7.400L60 13l-7.400 2.600L50 23l-2.600-7.400L40 13l7.400-2.600z"/><path opacity=".5" d="M56 28l1.300 3.700L61 33l-3.700 1.300L56 38l-1.300-3.700L51 33l3.700-1.300z"/></g></svg></span><i>03</i></div>
+        <h3><span class="nw">部門横断の</span><span class="nw">業務改革・AI活用</span></h3>
+        <p class="to">人の手でつないでいた業務を、仕組みで動かす。</p>
+        <ul><li>業務プロセスの可視化・再設計</li><li>生成AI・AIエージェントの業務実装</li><li>DX推進体制の構築・内製化</li></ul>
+        <p class="v8-ar-pf"><small>実績</small><b>年<em>3,000万円</em>削減</b><span>複数部門のデータ基盤も企画</span></p>
+        <a class="v8-ar-more" href="pages.html#svc-ai">くわしく見る →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec entry" id="entry">
+  <div class="wrap">
+    <span class="eye">How to start</span>
+    <h2 class="h2"><span class="nw">はじめは、</span><span class="nw accent">無料の現状チェックと</span><span class="nw"><span class="accent">計画</span>から。</span></h2>
+    <p class="lead">CRM・SFAの活用状況を確認し、優先順位をつけた計画をお渡しします。計画は、自社で進めてもかまいません。「いまは進めないほうがいい」という結論も、そのままお伝えします。</p>
+    <div class="st-grid v4-3">
+      <article class="st first">
+        <div class="st-head"><img src="img/sol-integration.png" alt="" width="224" height="224"><div><p class="st-step">STEP 1｜ヒアリングから計画まで</p><h3>現状チェックと計画</h3></div></div>
+        <ul>
+          <li>責任者と現場へのヒアリング</li>
+          <li>画面・入力項目と、活用状況の確認</li>
+          <li>案件のボトルネックの特定</li>
+          <li>立場ごとの認識ギャップ</li>
+          <li>ライセンス費用と、活用度の比較</li>
+          <li>ROIの試算と、優先順位つきの計画</li>
+        </ul>
+        <p class="st-fee"><span class="nw">計画まで無料。</span><span class="nw">ここで終えてもかまいません</span></p>
+      </article>
+      <article class="st">
+        <div class="st-head"><img src="img/sol-sales.png" alt="" width="224" height="224"><div><p class="st-step">STEP 2｜90日</p><h3>型をつくり、根づかせる</h3></div></div>
+        <ul>
+          <li>役割・業務の型・KPIを決める</li>
+          <li>ダッシュボードとAI活用を、今のツールで実装</li>
+          <li>週次の定例を、現場リーダーへ移管</li>
+        </ul>
+        <p class="st-goal"><b>90日後の姿</b>現場リーダーがダッシュボードを見て、週次の定例を自走している</p>
+        <p class="st-fee">費用：ご相談</p>
+      </article>
+      <article class="st">
+        <div class="st-head"><img src="img/sol-silo.png" alt="" width="224" height="224"><div><p class="st-step">STEP 3｜続ける場合</p><h3>横展開と育成</h3></div></div>
+        <ul>
+          <li>手順書とAIテンプレートで、他部門・グループ会社へ</li>
+          <li>社内の推進役を育て、内製化する</li>
+          <li>四半期ごとに、同じ指標で効果を測定</li>
+        </ul>
+        <p class="st-goal"><b>目指す姿</b>社内の推進役だけで、次の部門へ展開できる</p>
+        <p class="st-fee">費用：ご相談</p>
+      </article>
+    </div>
+  </div>
+</section>
+
 <section class="sec" id="profile">
   <div class="wrap">
     <span class="eye">Profile</span>
@@ -1185,27 +1621,37 @@ footer a{text-decoration:underline}
   </div>
 </section>
 
-<!-- 08 比較（第1版） -->
 <section class="sec on-paper" id="compare">
   <div class="wrap">
-    <span class="eye">Comparison</span>
-    <h2 class="h2">ほかの頼み先と並べると</h2>
-    <p class="lead">左は会社の上流にある想い、右は現場の担当が自分で回す所。帯は、それぞれが扱う範囲です。</p>
-    <div class="cmp-scroll">
-      <div class="cmp">
-        <span></span><span class="hd"><span class="nw">想い・</span><span class="nw">方針</span></span><span class="hd">戦略</span><span class="hd"><span class="nw">数字の</span><span class="nw">定義</span></span><span class="hd"><span class="nw">業務の</span><span class="nw">流れ</span></span><span class="hd"><span class="nw">データを</span><span class="nw">つなぐ</span></span><span class="hd"><span class="nw">AIの</span><span class="nw">実装</span></span><span class="hd"><span class="nw">担当が</span><span class="nw">自分で</span><span class="nw">回す</span></span>
-        <span class="rw">大手コンサル・開発会社</span><span class="bd" style="grid-column:2/8">全社の構想と大きな開発（単位は会社全体）</span>
-        <span class="rw">道具を入れる会社</span><span class="bd" style="grid-column:6/8"><span class="nw">ツール・</span><span class="nw">AIの導入</span></span>
-        <span class="rw">業務改善のコンサル</span><span class="bd" style="grid-column:4/6">調査と提案</span>
-        <span class="rw">研修の会社</span><span class="bd" style="grid-column:8/9">使い方</span>
-        <span class="rw me">オモシク</span><span class="bd me-bd" style="grid-column:2/9">部門の単位で、想いと数字から、作って、現場で使われ続ける所まで一人で通します</span>
-      </div>
+    <span class="eye">Difference</span>
+    <h2 class="h2"><span class="nw">施策を足すだけの時と、</span><span class="nw"><span class="or">何が違うか</span></span></h2>
+    <p class="lead">CRMも、MAも、ダッシュボードも、生成AIも、有効な打ち手です。ただ、単体で入れても、事業の数字にはつながりません。</p>
+    <div class="v8-diff" role="table" aria-label="施策を単体で入れた時と、オモシクの進め方の違い">
+      <div class="v8-diff-r hd" role="row"><span role="columnheader">施策</span><span role="columnheader">単体で起きやすいこと</span><span role="columnheader" class="me">オモシクの進め方</span><span role="columnheader">つながる数字</span></div>
+      <div class="v8-diff-r" role="row"><b role="cell"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="currentColor"><path opacity=".3" d="M3 5h18a1 1 0 011 1v12a1 1 0 01-1 1H3a1 1 0 01-1-1V6a1 1 0 011-1z"/><circle cx="8.500" cy="10.300" r="2.500"/><path d="M4.300 17c0-2.300 1.900-3.900 4.200-3.900s4.200 1.600 4.200 3.900z"/><rect x="14.200" y="9" width="5.800" height="1.800" rx=".9"/><rect x="14.200" y="12.600" width="4.200" height="1.800" rx=".9"/></g></svg><span><i class="nw">CRM・SFAの</i><i class="nw">導入・リプレース</i></span></b><span role="cell" data-h="単体で起きやすいこと">入力項目だけが増え、会議では別のExcelが使われ続ける</span><span role="cell" class="me" data-h="オモシクの進め方">判断に使う数字から逆算して項目を絞り、会議で使われるまで運用を見ます</span><span role="cell" class="kpi" data-h="つながる数字"><i>受注率・商談数</i></span></div>
+      <div class="v8-diff-r" role="row"><b role="cell"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="currentColor"><path opacity=".3" d="M3 6h18a1 1 0 011 1v10a1 1 0 01-1 1H3a1 1 0 01-1-1V7a1 1 0 011-1z"/><path d="M2.500 7.300l9.500 6.300 9.500-6.300v2.500L12 16.100 2.500 9.800z"/></g></svg><span>MA・顧客データ基盤</span></b><span role="cell" data-h="単体で起きやすいこと">配信は増えるが、誰に何を届けるかが決まらず、LTVが動かない</span><span role="cell" class="me" data-h="オモシクの進め方">顧客を分けて育てる筋書きを先に決め、施策ごとに効果を確かめます</span><span role="cell" class="kpi" data-h="つながる数字"><i>LTV・継続率</i></span></div>
+      <div class="v8-diff-r" role="row"><b role="cell"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="currentColor"><rect x="3" y="12" width="4.500" height="8" rx="1.200" opacity=".4"/><rect x="9.800" y="8" width="4.500" height="12" rx="1.200" opacity=".7"/><rect x="16.500" y="4" width="4.500" height="16" rx="1.200"/></g></svg><span>ダッシュボード・BIの構築</span></b><span role="cell" data-h="単体で起きやすいこと">見る人と場面が決まらず、開かれなくなる</span><span role="cell" class="me" data-h="オモシクの進め方">誰が、いつ、何を決めるために見るかを先に決め、試作から作ります</span><span role="cell" class="kpi" data-h="つながる数字"><i>判断までの日数</i></span></div>
+      <div class="v8-diff-r" role="row"><b role="cell"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="currentColor"><path d="M11 2.500l2.300 6.200 6.200 2.300-6.200 2.300L11 19.500l-2.300-6.200L2.500 11l6.200-2.300z"/><path opacity=".5" d="M19 15l.9 2.600 2.600.9-2.600.9L19 22l-.9-2.600-2.600-.9 2.600-.9z"/></g></svg><span>生成AI・ツールの導入</span></b><span role="cell" data-h="単体で起きやすいこと">一部の人の利用で止まり、業務の流れは変わらない</span><span role="cell" class="me" data-h="オモシクの進め方">業務を棚卸しし、どの作業を任せるかを決めてから組み込みます</span><span role="cell" class="kpi" data-h="つながる数字"><i>工数・人件費</i></span></div>
+      <div class="v8-diff-r" role="row"><b role="cell"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="currentColor"><ellipse cx="12" cy="6" rx="8" ry="3"/><path opacity=".65" d="M4 8.700V12c0 1.700 3.600 3 8 3s8-1.300 8-3V8.700c0 1.700-3.600 3-8 3s-8-1.300-8-3z"/><path opacity=".4" d="M4 14.700V18c0 1.700 3.600 3 8 3s8-1.300 8-3v-3.300c0 1.700-3.600 3-8 3s-8-1.300-8-3z"/></g></svg><span>基幹システムの刷新</span></b><span role="cell" data-h="単体で起きやすいこと">今の業務をそのまま載せ替え、二重入力と属人化が残る</span><span role="cell" class="me" data-h="オモシクの進め方">やめる・変える業務を先に決め、必要な範囲だけ置き換えます</span><span role="cell" class="kpi" data-h="つながる数字"><i>ツール費用・工数</i></span></div>
+    </div>
+
+    <h3 class="v4-cmp-h">ほかの頼み先と並べると</h3>
+    <p class="lead">横は、進め方の3つの段です。帯は、それぞれが主に扱う範囲です。</p>
+    <div class="v8-cmp" role="img" aria-label="頼み先ごとに、決める・作る・根づかせるのどこを扱うかを比べた図。オモシクは3つを通して扱う">
+      <span class="c0"></span>
+      <span class="hd"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="currentColor"><path fill-rule="evenodd" opacity=".4" d="M11 3a8.500 8.500 0 110 17 8.500 8.500 0 010-17zm0 2.500a6 6 0 100 12 6 6 0 000-12z"/><circle cx="11" cy="11.500" r="2.600"/><path d="M12 10.500l7.500-7.500.8 2.700 2.700.8-7.500 7.500z" opacity=".8"/></g></svg><b>決める</b><small><span class="v8-pc">事業の</span>数字・KPI・<span class="v8-pc">業務</span>設計</small></span>
+      <span class="hd"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="currentColor"><path fill-rule="evenodd" d="M3 3h18a1 1 0 011 1v11.500a1 1 0 01-1 1H3a1 1 0 01-1-1V4a1 1 0 011-1zm1 2v9.500h16V5z"/><rect x="9.500" y="16.500" width="5" height="2.500"/><rect x="6.500" y="19" width="11" height="2" rx="1"/><rect x="6" y="7" width="5" height="5.500" opacity=".5"/><rect x="12.500" y="7" width="5.500" height="2.200" opacity=".5"/><rect x="12.500" y="10.300" width="5.500" height="2.200" opacity=".5"/></g></svg><b>作る</b><small>データ・AI<span class="v8-pc">・システム</span></small></span>
+      <span class="hd"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><path d="M19.500 12.500a7.500 7.500 0 11-2.500-6.200"/><path d="M19 2.500v5h-5"/></g></svg><b>根づかせる</b><small>運用<span class="v8-pc">・役割</span>・内製化</small></span>
+      <span class="rw">大手コンサル・開発会社</span><span class="bd" style="grid-column:2/4">全社の構想と、大きな開発</span>
+      <span class="rw">業務改善のコンサル</span><span class="bd" style="grid-column:2/3">調査と提案</span>
+      <span class="rw">ツール・AIの導入会社</span><span class="bd" style="grid-column:3/4">ツール・AI導入</span>
+      <span class="rw">研修の会社</span><span class="bd" style="grid-column:4/5">使い方の研修</span>
+      <span class="rw me">オモシク</span><span class="bd me-bd" style="grid-column:2/5"><span class="nw">事業の数字から、</span><span class="nw">現場のシステムまで。</span><span class="nw">1つのテーマ・1つの部門から、</span><span class="nw">一人で通します</span></span>
     </div>
     <p class="fine">それぞれの一般的な範囲を、オモシクが整理したものです。会社によって扱う範囲は異なります。</p>
   </div>
 </section>
 
-<!-- 09 やらないこと（添付3） -->
 <section class="sec" id="dont">
   <div class="wrap">
     <span class="eye">What we don’t do</span>
@@ -1220,31 +1666,27 @@ footer a{text-decoration:underline}
   </div>
 </section>
 
-<!-- 10 支援の領域（第1版） -->
 <section class="sec on-ink2" id="service">
   <div class="wrap">
     <span class="eye">Services</span>
-    <h2 class="h2">支援の領域は4つ。</h2>
-    <div class="sv-grid">
-      <article class="sv"><div class="ill-wrap"><img src="img/svc-sales.jpg" alt="ホワイトボードの付せんを2人で見ている写真" width="1200" height="800"></div><div class="sv-body"><small>Sales</small><h3>営業の型と運用づくり</h3><p>案件がどこで止まるかが見え、トップのやり方がチームに広がる部門に。</p></div></article>
-      <article class="sv"><div class="ill-wrap"><img src="img/svc-keiei.jpg" alt="数字の画面を見ている写真" width="1200" height="800"></div><div class="sv-body"><small>Management</small><h3>部門の経営コクピット</h3><p>数字を見て、やめる・変えるをその週のうちに決めたい部門長に。</p></div></article>
-      <article class="sv"><div class="ill-wrap"><img src="img/svc-systems.jpg" alt="古い端末と新しいノートパソコンが、1本のケーブルでつながっている机の写真" width="1200" height="800"></div><div class="sv-body"><small>Systems</small><h3><span class="nw">古い仕組みの</span><span class="nw">連携・置き換え</span></h3><p>データがつながらず、同じ数字を何度も打っている部門に。</p></div></article>
-      <article class="sv"><div class="ill-wrap"><img src="img/svc-ai.jpg" alt="AIを使って仕事をしている写真" width="1200" height="800"></div><div class="sv-body"><small>AI &amp; Operations</small><h3><span class="nw">生成AIを活用した</span><span class="nw">業務改善</span></h3><p>入力と転記に追われ、考える時間が取れない部門に。</p></div></article>
+    <h2 class="h2"><span class="nw">課題から</span><span class="nw accent">探す</span></h2>
+    
+    <div class="sx-grid v5-sx9">
+      <a class="sx" href="pages.html#sol-sales-efficiency"><img src="img/sol-sales.png" alt="" width="224" height="224" loading="lazy"><span><small>営業・顧客管理</small>案件の進み具合が、会議の前に分かる</span><i aria-hidden="true">→</i></a>
+      <a class="sx" href="pages.html#sol-customer-engagement"><img src="img/sol-engage.png" alt="" width="224" height="224" loading="lazy"><span><small>お客様との接点</small>1回きりのお客様を、また来るお客様に</span><i aria-hidden="true">→</i></a>
+      <a class="sx" href="pages.html#sol-web-leads"><img src="img/sol-web.png" alt="" width="224" height="224" loading="lazy"><span><small>Web集客</small>見られているサイトを、問い合わせが来るサイトに</span><i aria-hidden="true">→</i></a>
+      <a class="sx" href="pages.html#sol-knowledge-silo"><img src="img/sol-silo.png" alt="" width="224" height="224" loading="lazy"><span><small>属人化</small>誰が休んでも、仕事が止まらない会社へ</span><i aria-hidden="true">→</i></a>
+      <a class="sx" href="pages.html#sol-system-integration"><img src="img/sol-integration.png" alt="" width="224" height="224" loading="lazy"><span><small>システム連携</small>同じ数字を打つのは、1回だけに</span><i aria-hidden="true">→</i></a>
+      <a class="sx" href="pages.html#sol-labor-shortage"><img src="img/sol-labor.png" alt="" width="224" height="224" loading="lazy"><span><small>人手不足</small>人を増やさずに、仕事が回る</span><i aria-hidden="true">→</i></a>
+      <a class="sx" href="pages.html#sol-genai-adoption"><img src="img/sol-genai.png" alt="" width="224" height="224" loading="lazy"><span><small>生成AIの定着</small>AIを、全員が毎日使うツールに</span><i aria-hidden="true">→</i></a>
+      <a class="sx" href="pages.html#sol-inquiry-automation"><img src="img/sol-inquiry.png" alt="" width="224" height="224" loading="lazy"><span><small>問い合わせ対応</small>同じ質問に、何度も答えなくて済むように</span><i aria-hidden="true">→</i></a>
+      <a class="sx" href="pages.html#sol-security"><img src="img/sol-security.png" alt="" width="224" height="224" loading="lazy"><span><small>セキュリティ</small>取引先の安全確認に、すぐ答えられる</span><i aria-hidden="true">→</i></a>
     </div>
-    <p class="sx-h">課題から探す</p>
-    <div class="sx-grid">
-      <div class="sx"><img src="img/sol-sales.png" alt="" width="224" height="224"><span>案件の進み具合が、会議の前に分かる</span></div>
-      <div class="sx"><img src="img/sol-silo.png" alt="" width="224" height="224"><span>誰が休んでも、仕事が止まらない</span></div>
-      <div class="sx"><img src="img/sol-integration.png" alt="" width="224" height="224"><span>同じ数字を打つのは、1回だけに</span></div>
-      <div class="sx"><img src="img/sol-genai.png" alt="" width="224" height="224"><span>AIを、全員が毎日使う道具に</span></div>
-      <div class="sx"><img src="img/sol-security.png" alt="" width="224" height="224"><span>取引先からのセキュリティの質問に、すぐ答えられる</span></div>
-      <div class="sx"><img src="img/sol-labor.png" alt="" width="224" height="224"><span>人を増やさずに、仕事が回る</span></div>
-    </div>
+    <p class="v5-sx-more">サービスの詳しい中身：<a href="pages.html#svc-keiei">経営コクピット</a><a href="pages.html#svc-ai">生成AIの活用</a><a href="pages.html#svc-ec">ECのリピート売上</a></p>
     <p class="ceo">経営者の方、小さな会社の方へ：会社全体の経営の見える化や、生成AIの活用もご相談いただけます。<a href="#contact">経営者向けのご相談はこちら →</a></p>
   </div>
 </section>
 
-<!-- 11 メソッド（7つの手順。決める3・作る2・根づかせる2。スマホでは隠す） -->
 <section class="sec on-paper" id="method">
   <div class="wrap">
     <span class="eye">Method</span>
@@ -1277,7 +1719,6 @@ footer a{text-decoration:underline}
   </div>
 </section>
 
-<!-- 12 想い（今のサイトの作り。MISSION を小さめに足す） -->
 <section class="sec vision" id="vision" aria-labelledby="vision-title">
   <div class="wrap">
     <span class="eye vz-eye">Vision</span>
@@ -1309,28 +1750,26 @@ footer a{text-decoration:underline}
   </div>
 </section>
 
-<!-- 13 相談（第1版） -->
 <section class="sec contact" id="contact">
   <div class="wrap ct-grid">
     <div>
       <span class="eye">Contact</span>
-      <h2 class="h2"><span class="nw">まずは60分の無料相談で、</span><br><span class="nw"><span class="accent">診断の進め方</span>を一緒に。</span></h2>
-      <p class="lead">部門の数字と体制を伺い、止まっていそうな所と、現状診断で何を明らかにするかを1枚にまとめてお渡しします。ご依頼に進まなくても、社内の検討資料としてそのまま使えます。</p>
+      <h2 class="h2"><span class="nw">まずは60分の無料相談で、</span><br><span class="nw"><span class="accent">現状の整理</span>から。</span></h2>
+      <p class="lead">今お使いのツールと、課題を伺います。そのあと活用状況を確認し、優先順位つきの計画をお渡しします。ご依頼に進まなくても、社内の検討資料として使えます。</p>
       <ol class="ct-steps">
-        <li><i>1</i><div><b>無料相談（60分・オンライン）</b><span>部門の数字と体制、これまでの取り組みを伺います</span></div></li>
-        <li><i>2</i><div><b>診断のご提案（3日以内）</b><span>範囲・期間・費用・最初に見る数字を1枚に</span></div></li>
-        <li><i>3</i><div><b>現状診断の開始</b><span>ご提案に納得いただけた場合だけ、契約に進みます</span></div></li>
+        <li><i>1</i><div><b>無料相談（60分・オンライン）</b><span>今お使いのツールと、課題を伺います</span></div></li>
+        <li><i>2</i><div><b>現状チェックと計画（無料）</b><span>計画をお渡し。自社で進めてもかまいません</span></div></li>
+        <li><i>3</i><div><b>進め方を選ぶ</b><span>自社で進めるか、伴走を依頼するかを選べます</span></div></li>
       </ol>
     </div>
-
     <form id="contactForm" novalidate>
       <h3>無料相談の申し込み</h3>
-      <label for="f-topic">気になっているテーマ<select id="f-topic" name="category"><option>まだ決まっていない</option><option>営業の型と運用づくり</option><option>部門の経営コクピット</option><option>古い仕組みの連携・置き換え</option><option>生成AIを活用した業務改善</option><option>そのほか</option></select></label>
+      <label for="f-topic">気になっているテーマ<select id="f-topic" name="category"><option>まだ決まっていない</option><option>営業DX・営業生産性向上</option><option>データCRM・LTV向上</option><option>部門横断の業務改革・AI活用</option><option>そのほか</option></select></label>
       <label for="f-name">お名前（必須）<input id="f-name" name="name" autocomplete="name" required placeholder="山田 太郎"></label>
       <label for="f-co">会社名・部署名（必須）<input id="f-co" name="company" autocomplete="organization" required placeholder="株式会社〇〇 営業本部"></label>
       <label for="f-size">部門の人数（任意）<input id="f-size" name="size" placeholder="例：営業50名"></label>
       <label for="f-mail">メールアドレス（必須）<input id="f-mail" name="email" type="email" autocomplete="email" required placeholder="you@example.com"></label>
-      <label for="f-body">いま気になっていること（任意）<textarea id="f-body" name="message" placeholder="例：SFAを入れたが続かず、案件の進み具合が会議まで分からない"></textarea></label>
+      <label for="f-body">いま気になっていること（任意）<textarea id="f-body" name="message" placeholder="例：顧客管理を入れたが入力が続かず、案件の進み具合が会議まで分からない"></textarea></label>
       <div class="hp-trap" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
       <label class="consent"><input type="checkbox" id="f-consent" required><span><a href="privacy.html" target="_blank" rel="noopener">プライバシーポリシー</a>に同意する</span></label>
       <button class="btn" type="submit" id="formSubmit">無料相談を申し込む →</button>
@@ -1348,14 +1787,32 @@ footer a{text-decoration:underline}
 </footer>
 
 <script>
+/* 違いの表: スマホ幅では行を畳む（build86） */
 (function(){
-  var out=document.getElementById('spOut'),sps=document.querySelectorAll('.sp'),base=out.textContent;
-  sps.forEach(function(b){b.addEventListener('click',function(){
-    b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')==='true'?'false':'true');
-    var n=document.querySelectorAll('.sp[aria-pressed="true"]').length;
-    if(!n){out.textContent=base;return;}
-    out.innerHTML=(n<3?n+'つ当てはまりました。止まっている所は、数えられます。':n+'つ当てはまりました。担当者の頑張りではなく、流れの決め方で直せる所です。')+'<br><a href="#entry">現状診断で、どこで何件止まっているかを数字にします →</a>';
-  });});
+  var box=document.querySelector('.v8-diff');if(!box)return;
+  var rows=box.querySelectorAll('.v8-diff-r:not(.hd)');
+  rows.forEach(function(r,i){
+    var b=r.querySelector('b'),btn=document.createElement('button');
+    btn.type='button';btn.className='tg';btn.innerHTML='<i aria-hidden="true"></i>';
+    b.appendChild(btn);
+    function set(on){r.classList.toggle('open',on);btn.setAttribute('aria-expanded',on?'true':'false');btn.setAttribute('aria-label',on?'たたむ':'ひらく')}
+    set(i===0);
+    b.addEventListener('click',function(){if(window.matchMedia('(max-width:860px)').matches)set(!r.classList.contains('open'))});
+  });
+  box.classList.add('js');
+})();
+</script>
+<script>
+/* スマホ幅のメニュー（build89） */
+(function(){
+  var hd=document.querySelector('header.nav'),tg=document.getElementById('navTgl'),pn=document.getElementById('navPanel');
+  if(!hd||!tg||!pn)return;
+  function set(on){pn.hidden=!on;hd.classList.toggle('open',on);tg.setAttribute('aria-expanded',on?'true':'false');tg.setAttribute('aria-label',on?'メニューを閉じる':'メニューを開く')}
+  tg.addEventListener('click',function(e){e.stopPropagation();set(pn.hidden)});
+  pn.addEventListener('click',function(e){if(e.target.closest('a'))set(false)});
+  document.addEventListener('click',function(e){if(!pn.hidden&&!hd.contains(e.target))set(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!pn.hidden){set(false);tg.focus()}});
+  window.addEventListener('resize',function(){if(window.innerWidth>980&&!pn.hidden)set(false)});
 })();
 </script>
 <script>
@@ -1370,7 +1827,7 @@ footer a{text-decoration:underline}
     btn.disabled=true;btn.innerHTML='送信中...';
     var get=function(n){var el=form.querySelector('[name="'+n+'"]');return el?el.value:'';};
     var size=get('size'),msg=get('message');
-    var data={name:get('name'),email:get('email'),company:get('company'),phone:'',category:'現状診断の相談: '+get('category'),message:(size?'【部門の人数】'+size+'\n':'')+msg};
+    var data={name:get('name'),email:get('email'),company:get('company'),phone:'',category:'無料相談: '+get('category'),message:(size?'【部門の人数】'+size+'\n':'')+msg};
     fetch(GAS_URL,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},body:JSON.stringify(data)})
       .then(function(){form.hidden=true;var ok=document.getElementById('formSuccess');ok.hidden=false;ok.scrollIntoView({behavior:'smooth',block:'center'});})
       .catch(function(){btn.disabled=false;btn.innerHTML=orig;alert('送信に失敗しました。お手数ですが info@omoshiku.jp まで直接ご連絡ください。');});
