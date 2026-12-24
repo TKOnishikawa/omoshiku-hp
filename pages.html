@@ -981,7 +981,7 @@ body.hide-kari .m-kari{display:none}
 
   --s1:4px; --s2:8px; --s3:12px; --s4:16px; --s5:24px; --s6:32px; --s7:48px; --s8:64px; --s9:96px;
 
-  --r-sm:8px; --r-md:14px; --r-lg:20px; --r-xl:28px;
+  --r-sm:8px; --r-md:8px; --r-lg:10px; --r-xl:12px;
 
   --shadow-md:0 12px 32px rgba(0,0,0,.35);
 
@@ -1035,7 +1035,7 @@ body.hide-kari .m-kari{display:none}
 .o8 .nav-links a:hover,.o8 .nav-links a.active{color:var(--text)}
 .o8 .nav-links a:hover::after,.o8 .nav-links a.active::after{width:100%}
 .o8 .nav-cta{display:flex;align-items:center;gap:10px}
-.o8 .hamburger{display:none;width:42px;height:42px;border-radius:10px;border:1px solid var(--border);flex-direction:column;
+.o8 .hamburger{display:none;width:42px;height:42px;border-radius:6px;border:1px solid var(--border);flex-direction:column;
 
   align-items:center;justify-content:center;gap:5px;margin-left:auto}
 .o8 .hamburger span{width:20px;height:2px;background:var(--text);border-radius:2px;transition:.3s}
@@ -1127,7 +1127,7 @@ body.hide-kari .m-kari{display:none}
   margin:calc(var(--node,92px)/-2);
 
   transform:rotate(var(--angle)) translate(var(--radius)) rotate(calc(-1*var(--angle)))}
-.o8 .orbit-node-inner{width:100%;height:100%;border-radius:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;
+.o8 .orbit-node-inner{width:100%;height:100%;border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;
 
   gap:3px;text-align:center;padding:6px;background:rgba(20,20,31,.78);border:1px solid var(--border-2);
 
@@ -1168,7 +1168,7 @@ body.hide-kari .m-kari{display:none}
 .o8 .fail-col--omoshiku .fail-col-tag{color:var(--accent-soft)}
 .o8 .flow{display:flex;align-items:center;justify-content:center;gap:6px;flex-wrap:wrap;margin:10px 0 4px}
 .o8 .flow-step{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:.78rem;font-weight:700}
-.o8 .flow-ico{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;color:var(--accent);
+.o8 .flow-ico{width:44px;height:44px;border-radius:6px;display:grid;place-items:center;color:var(--accent);
 
   background:rgba(255,122,24,.1);border:1px solid var(--border-accent)}
 .o8 .flow-arrow{color:var(--accent);font-weight:800}
@@ -1211,7 +1211,7 @@ body.hide-kari .m-kari{display:none}
 
   transition:transform .25s,border-color .25s,background .25s}
 .o8 .strength-card:hover{transform:translateY(-5px);border-color:var(--border-accent);background:var(--surface-2)}
-.o8 .strength-ico{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;color:var(--accent);
+.o8 .strength-ico{width:46px;height:46px;border-radius:6px;display:grid;place-items:center;color:var(--accent);
 
   background:rgba(255,122,24,.1);border:1px solid var(--border-accent);margin-bottom:16px}
 .o8 .strength-card h3{font-size:.98rem;font-weight:700;margin-bottom:10px;line-height:1.5}
@@ -1224,7 +1224,7 @@ body.hide-kari .m-kari{display:none}
 .o8 .service-card::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--grad-accent);transform:scaleX(0);transform-origin:left;transition:transform .3s}
 .o8 .service-card:hover{transform:translateY(-6px);border-color:var(--border-accent);box-shadow:var(--shadow-md)}
 .o8 .service-card:hover::before{transform:scaleX(1)}
-.o8 .service-ico{width:56px;height:56px;border-radius:14px;display:grid;place-items:center;color:#fff;background:var(--grad-accent);
+.o8 .service-ico{width:56px;height:56px;border-radius:8px;display:grid;place-items:center;color:#fff;background:var(--grad-accent);
 
   box-shadow:var(--shadow-accent);margin-bottom:16px}
 .o8 .service-en{font-family:var(--font-en);font-weight:700;font-size:1.16rem;letter-spacing:.01em;margin-bottom:2px}
@@ -1296,7 +1296,7 @@ body.hide-kari .m-kari{display:none}
 .o8 .about-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .o8 .about-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-md);padding:22px 20px;transition:transform .25s,border-color .25s}
 .o8 .about-card:hover{transform:translateY(-4px);border-color:var(--border-accent)}
-.o8 .about-card-ico{width:42px;height:42px;border-radius:11px;display:grid;place-items:center;color:var(--accent);
+.o8 .about-card-ico{width:42px;height:42px;border-radius:6px;display:grid;place-items:center;color:var(--accent);
 
   background:rgba(255,122,24,.1);border:1px solid var(--border-accent);margin-bottom:14px}
 .o8 .about-card h4{font-size:.94rem;font-weight:700;margin-bottom:8px}
@@ -1328,7 +1328,7 @@ body.hide-kari .m-kari{display:none}
 
   display:flex;align-items:center;gap:16px;transition:transform .25s,border-color .25s,background .25s}
 .o8 .pain-card:hover{transform:translateY(-4px);border-color:var(--border-accent);background:var(--surface-2)}
-.o8 .pain-ico{flex-shrink:0;width:48px;height:48px;border-radius:12px;display:grid;place-items:center;color:var(--accent);
+.o8 .pain-ico{flex-shrink:0;width:48px;height:48px;border-radius:6px;display:grid;place-items:center;color:var(--accent);
 
   background:rgba(255,122,24,.1);border:1px solid var(--border-accent)}
 .o8 .pain-card p{font-size:.92rem;font-weight:500;line-height:1.72}
@@ -1359,7 +1359,7 @@ body.hide-kari .m-kari{display:none}
 .o8 .required{color:var(--accent)}
 .o8 .form-group input,.o8 .form-group select,.o8 .form-group textarea{font-family:inherit;font-size:.92rem;color:var(--text);
 
-  background:var(--navy);border:1px solid var(--border-2);border-radius:10px;padding:12px 14px;transition:border-color .2s,box-shadow .2s}
+  background:var(--navy);border:1px solid var(--border-2);border-radius:6px;padding:12px 14px;transition:border-color .2s,box-shadow .2s}
 .o8 .form-group input::placeholder,.o8 .form-group textarea::placeholder{color:var(--text-mut)}
 .o8 .form-group input:focus,.o8 .form-group select:focus,.o8 .form-group textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-glow)}
 .o8 .form-group textarea{resize:vertical;min-height:104px;line-height:1.7}
@@ -1385,7 +1385,7 @@ body.hide-kari .m-kari{display:none}
 .o8 .footer-links a{font-size:.82rem;color:var(--text-dim);transition:color .2s}
 .o8 .footer-links a:hover{color:var(--accent-soft)}
 .o8 .footer-social{display:flex;gap:12px}
-.o8 .footer-social a{width:40px;height:40px;border-radius:10px;display:grid;place-items:center;color:var(--text-dim);
+.o8 .footer-social a{width:40px;height:40px;border-radius:6px;display:grid;place-items:center;color:var(--text-dim);
 
   border:1px solid var(--border);transition:color .2s,border-color .2s,transform .2s}
 .o8 .footer-social a:hover{color:var(--accent);border-color:var(--border-accent);transform:translateY(-3px)}
@@ -1466,7 +1466,7 @@ body.hide-kari .m-kari{display:none}
 .mk .m-band .m-btn{color:#fff}
 .mk details{border-color:var(--line)}
 .mk-kari{position:fixed;left:16px;bottom:16px;z-index:80;background:rgba(26,26,33,.92);color:#fff;border:1px solid #6a6a78;border-radius:999px;padding:7px 14px;font-size:12px;cursor:pointer;font-family:inherit}
-.o8{--navy:#0a0a14;--navy-2:#0e0e1a;--surface:#14141f;--surface-2:#1b1b29;--border:rgba(255,255,255,.08);--border-2:rgba(255,255,255,.14);--border-accent:rgba(255,122,24,.34);--text:#f3efe9;--text-dim:rgba(243,239,233,.66);--text-mut:rgba(243,239,233,.40);--accent:#ff6e16;--accent-soft:#ffa867;--grad-accent:linear-gradient(135deg,#ff8a1e 0%,#ff531c 50%,#f53a16 100%);--grad-text:linear-gradient(120deg,#ffa83f 0%,#ff6516 52%,#f53a16 100%);--shadow-accent:0 12px 40px rgba(255,90,31,.28);--r-lg:20px;--font-ja:'Noto Sans JP','Hiragino Kaku Gothic ProN',sans-serif;--font-en:'Sora','Noto Sans JP',sans-serif;--font-mono:'JetBrains Mono','Sora',monospace;--max:1200px;font-size:16px;color:var(--text)}
+.o8{--navy:#0a0a14;--navy-2:#0e0e1a;--surface:#14141f;--surface-2:#1b1b29;--border:rgba(255,255,255,.08);--border-2:rgba(255,255,255,.14);--border-accent:rgba(255,122,24,.34);--text:#f3efe9;--text-dim:rgba(243,239,233,.66);--text-mut:rgba(243,239,233,.40);--accent:#ff6e16;--accent-soft:#ffa867;--grad-accent:linear-gradient(135deg,#ff8a1e 0%,#ff531c 50%,#f53a16 100%);--grad-text:linear-gradient(120deg,#ffa83f 0%,#ff6516 52%,#f53a16 100%);--shadow-accent:0 12px 40px rgba(255,90,31,.28);--r-lg:10px;--font-ja:'Noto Sans JP','Hiragino Kaku Gothic ProN',sans-serif;--font-en:'Sora','Noto Sans JP',sans-serif;--font-mono:'JetBrains Mono','Sora',monospace;--max:1200px;font-size:16px;color:var(--text)}
 .o8 .accent{background:var(--grad-text);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
 .o8 .section-head,.o8 .method-step{opacity:1!important;transform:none!important}
 .o8 .section-problem .section-head{margin-inline:auto;text-align:center}
@@ -1485,7 +1485,7 @@ body.hide-kari .m-kari{display:none}
 .mk .sx-lead{font-size:15px;line-height:1.9;color:#4a4d5c;max-width:44em;margin-top:14px}
 .mk .solx .m-kari{color:#c94a10}
 .mk .sx-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px}
-.mk .sx{position:relative;display:flex;flex-direction:column;gap:12px;padding:24px;background:#fff;border:1px solid #e1ddd5;border-radius:10px;color:#151826;transition:transform .3s,box-shadow .3s,border-color .3s}
+.mk .sx{position:relative;display:flex;flex-direction:column;gap:12px;padding:24px;background:#fff;border:1px solid #e1ddd5;border-radius:6px;color:#151826;transition:transform .3s,box-shadow .3s,border-color .3s}
 .mk .sx:hover,.mk .sx:focus-visible{transform:translateY(-3px);border-color:#ff6e16;box-shadow:0 16px 32px -18px rgba(21,24,38,.4)}
 .mk .sx-head{display:flex;gap:10px;align-items:flex-start;padding-right:46px;min-height:54px}
 .mk .sx-head svg{flex:none;width:24px;height:24px;margin-top:2px;color:#151826;transition:color .3s}
@@ -1504,7 +1504,7 @@ body.hide-kari .m-kari{display:none}
 
 /* ===== 一人三役の図（Why Omoshiku の見出しの下） ===== */
 .cred.sec.cred-top{padding-bottom:clamp(56px,7vw,88px)}
-.apx{margin-top:clamp(44px,6vw,72px);padding:clamp(28px,4vw,52px) clamp(20px,3.4vw,48px);background:#14141f;border:1px solid rgba(255,255,255,.1);border-radius:20px}
+.apx{margin-top:clamp(44px,6vw,72px);padding:clamp(28px,4vw,52px) clamp(20px,3.4vw,48px);background:#14141f;border:1px solid rgba(255,255,255,.1);border-radius:10px}
 .apx-eye{font-family:"Sora","Noto Sans JP",sans-serif;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
 .apx-h{font-size:clamp(20px,2.5vw,32px);font-weight:900;line-height:1.5;margin-top:12px;color:var(--text);word-break:auto-phrase}
 .apx-grid{display:grid;grid-template-columns:repeat(3,1fr);margin-top:clamp(26px,3.4vw,44px)}
@@ -1534,7 +1534,7 @@ body.hide-kari .m-kari{display:none}
 .o8.o8-light .pcard-title{color:#151826}
 /* ===== 明るい地: ほかの頼み先との比較 ===== */
 .mk.mk-light{--kinari:#f6f5f2;--paper:#fff;--sumi:#fff;--ink:#151826;--sub:#4a4d5c;--line:#e1ddd5;--or-deep:#c94a10;background:#f6f5f2;color:#151826}
-.mk.mk-light .cmpx-box{background:#fff;border:1px solid #e1ddd5;border-radius:16px;padding:clamp(18px,3vw,36px);margin-top:36px}
+.mk.mk-light .cmpx-box{background:#fff;border:1px solid #e1ddd5;border-radius:8px;padding:clamp(18px,3vw,36px);margin-top:36px}
 .mk.mk-light .cmpx{display:block;width:100%;height:auto;font-family:"Noto Sans JP",sans-serif}
 .mk.mk-light .cmpx-m{display:none;max-width:420px;margin:0 auto}
 @media(max-width:760px){.mk.mk-light .cmpx-d{display:none}.mk.mk-light .cmpx-m{display:block}}
@@ -1589,7 +1589,7 @@ body.hide-kari .m-kari{display:none}
 
 /* ===== 上の目次: ロゴのリンクと、スマホのメニュー ===== */
 .nav .logo-link{display:inline-flex;align-items:center}
-.nav-tgl{display:none;width:44px;height:44px;border:1px solid rgba(255,255,255,.18);border-radius:10px;background:transparent;cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:5px;margin-left:10px;flex:none}
+.nav-tgl{display:none;width:44px;height:44px;border:1px solid rgba(255,255,255,.18);border-radius:6px;background:transparent;cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:5px;margin-left:10px;flex:none}
 .nav-tgl i{display:block;width:18px;height:2px;background:#f3efe9;border-radius:2px;transition:transform .25s,opacity .25s}
 .nav.open .nav-tgl i:nth-child(1){transform:translateY(7px) rotate(45deg)}
 .nav.open .nav-tgl i:nth-child(2){opacity:0}
@@ -1614,7 +1614,7 @@ body.hide-kari .m-kari{display:none}
 
 /* ===== 経営コクピット: 画面の見本を2枚ずらして重ねる ===== */
 .mk .ckshots{position:relative;aspect-ratio:100/84;margin-bottom:14px}
-.mk .ckshots img{position:absolute;width:82%;height:auto;border-radius:10px;border:1px solid rgba(255,255,255,.18);box-shadow:0 26px 50px -20px rgba(0,0,0,.75);transition:transform .35s}
+.mk .ckshots img{position:absolute;width:82%;height:auto;border-radius:6px;border:1px solid rgba(255,255,255,.18);box-shadow:0 26px 50px -20px rgba(0,0,0,.75);transition:transform .35s}
 .mk .ckshots .ck1{left:0;top:0}
 .mk .ckshots .ck2{right:0;bottom:0}
 .mk .ckshots img:hover{transform:translateY(-4px);z-index:2}
@@ -1635,9 +1635,9 @@ body.hide-kari .m-kari{display:none}
 .hero .ht-label{display:flex;align-items:center;gap:14px;margin:0 0 14px;color:var(--text-dim)}
 .hero .ht-label::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(255,255,255,.18),transparent)}
 .hero .hero-themes ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
-.hero .hero-themes a{display:flex;align-items:center;gap:12px;height:100%;padding:14px 14px 14px 16px;border-radius:14px;border:1px solid rgba(255,255,255,.12);border-bottom:1px solid rgba(255,255,255,.12);background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.02));color:var(--text);font-size:14.5px;font-weight:700;line-height:1.45;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);transition:transform .3s,border-color .3s,background .3s,box-shadow .3s}
+.hero .hero-themes a{display:flex;align-items:center;gap:12px;height:100%;padding:14px 14px 14px 16px;border-radius:8px;border:1px solid rgba(255,255,255,.12);border-bottom:1px solid rgba(255,255,255,.12);background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.02));color:var(--text);font-size:14.5px;font-weight:700;line-height:1.45;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);transition:transform .3s,border-color .3s,background .3s,box-shadow .3s}
 .hero .hero-themes a::before{content:none}
-.hero .ht-ico{flex:none;width:38px;height:38px;border-radius:10px;display:grid;place-items:center;color:#ff8a3d;background:rgba(255,110,22,.13);transition:background .3s,color .3s}
+.hero .ht-ico{flex:none;width:38px;height:38px;border-radius:6px;display:grid;place-items:center;color:#ff8a3d;background:rgba(255,110,22,.13);transition:background .3s,color .3s}
 .hero .ht-ico svg{width:20px;height:20px}
 .hero .ht-tx{flex:1;word-break:auto-phrase}
 .hero .ht-arw{flex:none;width:16px;height:16px;color:var(--text-mut);transition:transform .3s,color .3s}
@@ -1691,7 +1691,7 @@ body.hide-kari .m-kari{display:none}
 .o8.o8-light .pb-lead{font-size:clamp(22px,3vw,38px);font-weight:900;line-height:1.5;color:#151826;letter-spacing:.01em}
 .o8.o8-light .pb-lead b{color:#e2560e;font-weight:900}
 .o8.o8-light .pb-lead .nw{display:inline-block}
-.o8.o8-light .pb-logo{display:inline-block;margin-top:clamp(20px,2.6vw,30px);background:#0a0a14;border-radius:22px;padding:clamp(20px,2.6vw,30px) clamp(30px,5vw,64px);box-shadow:0 24px 50px -30px rgba(10,10,20,.7)}
+.o8.o8-light .pb-logo{display:inline-block;margin-top:clamp(20px,2.6vw,30px);background:#0a0a14;border-radius:10px;padding:clamp(20px,2.6vw,30px) clamp(30px,5vw,64px);box-shadow:0 24px 50px -30px rgba(10,10,20,.7)}
 .o8.o8-light .pb-logo img{display:block;height:clamp(52px,7vw,88px);width:auto}
 
 /* ===== 冒頭: ボタンと、相談で手に入る物 ===== */
@@ -1754,7 +1754,7 @@ body.hide-kari .m-kari{display:none}
 .hero h1{line-height:1.2}
 .hero h1 .h1-s{display:inline-block;font-size:.5em;font-weight:800;letter-spacing:.04em;color:var(--text);line-height:1.5}
 .hero h1 .h1-l{display:inline-block;font-size:1.16em;letter-spacing:0;line-height:1.15;margin-top:.06em;white-space:nowrap}
-.hero .hero-mid{display:inline-block;background:#fff;color:#151826;border:2.5px solid #151826;border-left:2.5px solid #151826;border-radius:14px;padding:10px 22px;font-weight:900;transform:rotate(-1.6deg);box-shadow:6px 6px 0 #ff6e16;margin-top:clamp(18px,2.2vw,28px)}
+.hero .hero-mid{display:inline-block;background:#fff;color:#151826;border:2.5px solid #151826;border-left:2.5px solid #151826;border-radius:8px;padding:10px 22px;font-weight:900;transform:rotate(-1.6deg);box-shadow:6px 6px 0 #ff6e16;margin-top:clamp(18px,2.2vw,28px)}
 .hero .hero-sub{margin-top:clamp(20px,2.4vw,30px)}
 .hero .hero-themes{clear:both}
 @media (max-width:760px){
@@ -1807,7 +1807,7 @@ body.hide-kari .m-kari{display:none}
 .hero .hf-name{position:relative;z-index:2;width:max-content;max-width:100%;margin:-18px auto 0;padding:8px 18px;border-radius:999px;background:#fff;color:#151826;text-align:center;line-height:1.3;box-shadow:0 10px 24px -10px rgba(0,0,0,.6)}
 .hero .hf-name b{display:block;font-size:15px;font-weight:900;letter-spacing:.06em}
 .hero .hf-name span{display:block;font-size:11px;color:#5a5d6b}
-.hero .hf-shot{position:absolute;left:-34%;bottom:16%;width:60%;border-radius:10px;overflow:hidden;border:1px solid rgba(255,255,255,.22);box-shadow:0 20px 40px -14px rgba(0,0,0,.8);transition:transform .3s;z-index:1}
+.hero .hf-shot{position:absolute;left:-34%;bottom:16%;width:60%;border-radius:6px;overflow:hidden;border:1px solid rgba(255,255,255,.22);box-shadow:0 20px 40px -14px rgba(0,0,0,.8);transition:transform .3s;z-index:1}
 .hero .hero-face .hf-shot img{display:block;position:static;left:auto;top:auto;transform:none;filter:none;width:100%;height:auto}
 .hero .hf-shot:hover{transform:translateY(-4px)}
 .hero .hero-mid{transform:none;box-shadow:0 4px 0 #ff6e16;border-width:2px;border-left-width:2px}
@@ -2081,6 +2081,38 @@ header.nav .btn{white-space:nowrap}
 
 /* 本番: 仮の印は表示しない */
 .mk .m-kari{display:none!important}
+
+/* ===== v9 build102: 色と影の整理 ===== */
+.btn.btn-primary{color:#16141b;box-shadow:0 6px 14px rgba(0,0,0,.22)}
+.btn.btn-primary:hover{box-shadow:0 8px 18px rgba(0,0,0,.28)}
+
+/* ===== v9 build110: 下層ページの導線と表 ===== */
+@media(min-width:861px){.mk .m-three.m-next.v9-two{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){
+  .mk .m-tbl.v9-stack,.mk .m-tbl.v9-stack tbody,.mk .m-tbl.v9-stack tr,.mk .m-tbl.v9-stack td{display:block;width:auto}
+  .mk .m-tbl.v9-stack tr:first-child{display:none}
+  .mk .m-tbl.v9-stack tr{padding:16px 0;border-bottom:1px solid var(--line)}
+  .mk .m-tbl.v9-stack td{padding:0;border-bottom:0;white-space:normal}
+  .mk .m-tbl.v9-stack td:first-child{font-size:16px;white-space:normal;margin-bottom:8px}
+  .mk .m-tbl.v9-stack td[data-h]{margin-top:8px;font-size:14.5px;line-height:1.75}
+  .mk .m-tbl.v9-stack td[data-h]::before{content:attr(data-h);display:block;font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--sub)}
+  .mk .m-tbl.v9-stack tr td:last-child{color:inherit}
+}
+
+/* ===== v9 build112: 相談ボタンの色 ===== */
+.mk .m-btn,.mk .m-band .m-btn,.mk .m-hd-cta{color:#16141b;box-shadow:0 6px 14px rgba(0,0,0,.22)}
+.mk .m-btn .m-ar,.mk .m-band .m-btn .m-ar{background:rgba(22,20,27,.16);color:#16141b}
+.mk .m-btn:hover{box-shadow:0 8px 18px rgba(0,0,0,.28)}
+.mk .m-btn.m-ghost{color:inherit;box-shadow:none}
+
+/* ===== v9 build142: ボタンの文字を白に ===== */
+.btn.btn-primary{color:#fff}
+.mk .m-btn,.mk .m-band .m-btn,.mk .m-hd-cta{color:#fff}
+.mk .m-btn .m-ar,.mk .m-band .m-btn .m-ar{background:rgba(255,255,255,.22);color:#fff}
+.mk .m-btn.m-ghost{color:inherit}
+
+/* ===== v9 build157: 箱の角丸を一段小さく ===== */
+/* 角丸の値は、この直しで各ルールの中の数字を書き替えた */
 </style>
 </head>
 <body>
@@ -2090,13 +2122,12 @@ header.nav .btn{white-space:nowrap}
   <div class="wrap">
     <a class="logo-link" href="#top" aria-label="オモシク トップへ"><img class="logo" src="images/logo-2026.png" alt="オモシク 想いと仕組みで面白く" width="138" height="32"></a>
     <nav aria-label="メインナビゲーション">
-      <a href="#cred">選ばれる理由</a>
-      <a href="#service">支援の領域</a>
-      <a href="#solution">課題から探す</a>
-      <a href="#method">進め方</a>
-      <a href="#vision">想い</a>
+      <a href="#proof">実績</a>
+      <a href="#areas">支援領域</a>
+      <a href="#entry">進め方と費用</a>
+      <a href="#profile">担当者</a>
     </nav>
-    <a class="btn btn-primary btn-sm" href="#contact">無料相談<span class="arw">→</span></a>
+    <a class="btn btn-primary btn-sm" href="#contact">無料相談（60分）</a>
     <button class="nav-tgl" type="button" id="navTgl" aria-label="メニューを開く" aria-expanded="false"><i></i><i></i><i></i></button>
   </div>
 </header>
@@ -2221,7 +2252,7 @@ header.nav .btn{white-space:nowrap}
     <p class="m-eye">Service 02 ／ AI &amp; Operations</p>
     <h1>人の手でつないでいた業務を、<br>仕組みで動かす。</h1>
     <p class="m-lead">部門をまたぐ業務プロセスを可視化し、再設計します。見直しは、やめる・減らす・まとめる・自動化するの順に進めます。残った業務に、生成AIとAIエージェントを実装します。最後は推進体制を作り、自社で改善を回せる状態にします。</p>
-    <div class="m-cta"><a class="m-btn" href="#contact">無料で相談する<span class="m-ar">→</span></a><a class="m-btn m-ghost" href="#ai-fail">成果が出ない進め方を見る</a></div>
+    <div class="m-cta"><a class="m-btn" href="index.html?theme=ai#contact">無料で相談する<span class="m-ar">→</span></a><a class="m-btn m-ghost" href="#ai-fail">成果が出ない進め方を見る</a></div>
   </div>
 </section>
 <section class="m-sec"><div class="m-wrap">
@@ -2271,11 +2302,11 @@ header.nav .btn{white-space:nowrap}
 <section class="m-sec" style="padding-top:0"><div class="m-wrap m-narrow2">
   <p class="m-eye">Options</p><h2>今あるツールを活かし、手段は最後に選びます</h2>
   <p class="m-lead">あるべき姿と現状の差を確認してから、手段を選びます。現在のExcelで足りる場合は、そのままお伝えします。</p>
-  <table class="m-tbl m-light"><tr><th>手段</th><th>向いている場面</th><th>注意点</th></tr>
-    <tr><td>現在のExcelを改修する</td><td>毎月、同じ集計や転記を繰り返している</td><td>作成者しか直せない、属人化した形にしない</td></tr>
-    <tr><td>パッケージ製品を使う</td><td>どの企業でも進め方が共通の業務</td><td>業務のほうを、製品の仕様に合わせる必要がある</td></tr>
-    <tr><td>既存のサービスを組み合わせて構築する</td><td>自社固有の進め方があり、変更が多い業務</td><td>担当者が自分で改修できるよう、手順を残す</td></tr>
-    <tr><td>スクラッチで開発する</td><td>独自の仕組みが、自社の強みになっている</td><td>費用と期間が大きいため、範囲を絞って始める</td></tr></table>
+  <table class="m-tbl m-light v9-stack"><tr><th>手段</th><th>向いている場面</th><th>注意点</th></tr>
+    <tr><td>現在のExcelを改修する</td><td data-h="向いている場面">毎月、同じ集計や転記を繰り返している</td><td data-h="注意点">作成者しか直せない、属人化した形にしない</td></tr>
+    <tr><td>パッケージ製品を使う</td><td data-h="向いている場面">どの企業でも進め方が共通の業務</td><td data-h="注意点">業務のほうを、製品の仕様に合わせる必要がある</td></tr>
+    <tr><td>既存のサービスを組み合わせて構築する</td><td data-h="向いている場面">自社固有の進め方があり、変更が多い業務</td><td data-h="注意点">担当者が自分で改修できるよう、手順を残す</td></tr>
+    <tr><td>スクラッチで開発する</td><td data-h="向いている場面">独自の仕組みが、自社の強みになっている</td><td data-h="注意点">費用と期間が大きいため、範囲を絞って始める</td></tr></table>
 </div></section>
 
 
@@ -2299,7 +2330,7 @@ header.nav .btn{white-space:nowrap}
   <p class="m-eye">FAQ</p><h2>よくいただく質問</h2>
   <div class="m-faq"><details><summary>社内にAIに詳しい人材がいなくても、進められますか</summary><p>進められます。担当者が自分で運用できる状態になるまで、伴走します。</p></details><details><summary>どの業務から着手すべきか、決まっていません</summary><p>無料相談で、現在の課題を3つ伺います。その中から、最初に着手する業務を1つ決めます。</p></details><details><summary>現場の担当者まで、定着しますか</summary><p>再設計した自社の業務を題材に、担当者が自分で手順を作る練習を行います。目安は、同僚がその手順書で1件を処理できることです。</p></details><details><summary>社内の情報をAIに入力しても、問題ありませんか</summary><p>入力してよい情報と入力しない情報を、最初に決めます。AIの学習に使われない設定にし、ツールはお客様名義の環境に置きます。</p></details><details><summary>構築の後も、支援を受けられますか</summary><p>受けられます。数字を確認する定例と、手順や動画の更新を月次でお受けします。</p></details></div>
 </div></section>
-<div class="m-band"><div class="m-wrap"><div><h2>まずは60分、現状の課題をお聞かせください。</h2><p>オンラインで、無料です。営業のお電話はしません。まずはメールでご連絡します。</p></div><a class="m-btn" href="#contact">無料で相談する<span class="m-ar">→</span></a></div></div>
+<div class="m-band"><div class="m-wrap"><div><h2>まずは60分、現状の課題をお聞かせください。</h2><p>オンラインで、無料です。営業のお電話はしません。まずはメールでご連絡します。</p></div><a class="m-btn" href="index.html?theme=ai#contact">無料で相談する<span class="m-ar">→</span></a></div></div>
 </div>
 <div class="m-pg" id="pg-svc-ec" hidden>
 <section class="m-pgh m-on-photo">
@@ -2309,7 +2340,7 @@ header.nav .btn{white-space:nowrap}
     <p class="m-eye">Service 04 ／ CRM &amp; LTV</p>
     <h1>蓄積した顧客データを、<br>継続購入と売上の成長へ。</h1>
     <p class="m-lead">顧客データを統合し、LTVを伸ばす施策を設計から効果検証まで支援します。購入・会員・配信のデータから「誰に・いつ・何を届けるか」を決めます。LINEとメールの配信制作、結果の検証まで担当します。</p>
-    <div class="m-cta"><a class="m-btn" href="#contact">無料で相談する<span class="m-ar">→</span></a><a class="m-btn m-ghost" href="#ec-menu">支援内容を見る</a></div>
+    <div class="m-cta"><a class="m-btn" href="index.html?theme=crm#contact">無料で相談する<span class="m-ar">→</span></a><a class="m-btn m-ghost" href="#ec-menu">支援内容を見る</a></div>
     <dl class="m-facts"><div><dt>LTV</dt><dd>+42<small>%</small></dd><dd class="m-j">代表の前職での担当実績</dd></div><div><dt>Scope</dt><dd>分析〜検証</dd><dd class="m-j">設計・制作・設定・検証まで</dd></div><div><dt>Channel</dt><dd>チャネル横断</dd><dd class="m-j">自社EC・LINE・メール・モール</dd></div></dl>
   </div>
 </section>
@@ -2393,14 +2424,13 @@ header.nav .btn{white-space:nowrap}
 </div></section>
 
 <section class="m-sec" style="padding-top:0"><div class="m-wrap">
-  <p class="m-eye">Next step</p><h2>相談・現状チェック・資料から選べます</h2>
-  <div class="m-three m-next">
-    <div><span class="m-for">今すぐ相談したい</span><h3>無料相談（60分）</h3><p class="m-sm">配信と継続購入の課題を伺い、最初に見直す箇所を整理します。</p><a class="m-btn" href="#contact">無料で相談する<span class="m-ar">→</span></a></div>
-    <div><span class="m-for">比較検討している</span><h3>CRM・LTVの現状チェック</h3><p class="m-sm">現在の配信とデータ活用の状況を確認し、改善できる箇所を整理します。</p><a class="m-tlink" href="#contact">現状チェックを申し込む<i>→</i></a></div>
-    <div><span class="m-for">まず情報を集めたい</span><h3>購入後90日のシナリオ設計ガイド</h3><p class="m-sm">購入後に届ける内容、追うKPI、顧客セグメントの分け方をまとめた資料です。</p><a class="m-tlink" href="#contact">資料を受け取る<i>→</i></a></div>
+  <p class="m-eye">Next step</p><h2>相談か、現状チェックから選べます</h2>
+  <div class="m-three m-next v9-two">
+    <div><span class="m-for">今すぐ相談したい</span><h3>無料相談（60分）</h3><p class="m-sm">配信と継続購入の課題を伺い、最初に見直す箇所を整理します。</p><a class="m-btn" href="index.html?theme=crm#contact">無料で相談する<span class="m-ar">→</span></a></div>
+    <div><span class="m-for">比較検討している</span><h3>CRM・LTVの現状チェック</h3><p class="m-sm">現在の配信とデータ活用の状況を確認し、改善できる箇所を整理します。</p><a class="m-tlink" href="index.html?theme=crm&amp;want=check#contact">現状チェックを申し込む<i>→</i></a></div>
   </div>
 </div></section>
-<div class="m-band"><div class="m-wrap"><div><h2>まずは60分、無料でご相談ください。</h2><p>相談内容が固まっていない段階でも構いません。営業のお電話はしません。</p></div><a class="m-btn" href="#contact">無料で相談する<span class="m-ar">→</span></a></div></div>
+<div class="m-band"><div class="m-wrap"><div><h2>まずは60分、無料でご相談ください。</h2><p>相談内容が固まっていない段階でも構いません。営業のお電話はしません。</p></div><a class="m-btn" href="index.html?theme=crm#contact">無料で相談する<span class="m-ar">→</span></a></div></div>
 </div>
 <div class="m-pg" id="pg-sol-knowledge-silo" hidden>
 <section class="m-pgh m-on-photo">
@@ -2594,13 +2624,13 @@ header.nav .btn{white-space:nowrap}
 </div></section>
 <section class="m-sec" style="padding-top:0"><div class="m-wrap m-narrow2">
   <p class="m-eye">Service</p><h2>この課題には、2つの支援が向いています</h2>
-  <div class="m-acards"><a class="m-acard" href="#contact"><span class="m-en">SERVICE</span><h4>営業強化支援</h4><p>トップ営業の進め方を型にして、チーム全体に展開したい組織に向いています。</p><span class="m-go">まず相談する<i>→</i></span></a><a class="m-acard" href="#svc-keiei"><span class="m-en">SERVICE</span><h4>経営支援</h4><p>KPIを見て、次の施策をその週のうちに決めたい事業責任者に向いています。</p><span class="m-go">詳しく見る<i>→</i></span></a></div>
+  <div class="m-acards"><a class="m-acard" href="index.html?theme=sales#contact"><span class="m-en">SERVICE</span><h4>営業強化支援</h4><p>トップ営業の進め方を型にして、チーム全体に展開したい組織に向いています。</p><span class="m-go">まず相談する<i>→</i></span></a><a class="m-acard" href="#svc-keiei"><span class="m-en">SERVICE</span><h4>経営支援</h4><p>KPIを見て、次の施策をその週のうちに決めたい事業責任者に向いています。</p><span class="m-go">詳しく見る<i>→</i></span></a></div>
 </div></section>
 <section class="m-sec" style="padding-top:0"><div class="m-wrap m-narrow2">
   <p class="m-eye">FAQ</p><h2>よくある質問</h2>
   <div class="m-faq"><details><summary>SFA・CRMのデータが整っていない状態でも、相談できますか</summary><p>できます。整っていないことを前提に、現在の営業プロセスと課題のヒアリングから始めます。</p></details><details><summary>導入済みのSFA・CRMは、そのまま使えますか</summary><p>使えるものはそのまま活かします。リプレースが必要な場合は、理由と費用を添えてお伝えします。</p></details><details><summary>一部のチームで試してから、展開できますか</summary><p>できます。1つの業務か1つのチームで試し、数字で確かめてから展開します。</p></details></div>
 </div></section>
-<div class="m-band"><div class="m-wrap"><div><h2>近い状況があれば、ご相談ください。</h2><p>現在の課題を3つ、お聞かせください。進め方からご提案します。</p></div><a class="m-btn" href="#contact">無料で相談する<span class="m-ar">→</span></a></div></div>
+<div class="m-band"><div class="m-wrap"><div><h2>近い状況があれば、ご相談ください。</h2><p>気になることが一つあれば、ご相談ください。進め方からご提案します。</p></div><a class="m-btn" href="index.html?theme=sales#contact">無料で相談する<span class="m-ar">→</span></a></div></div>
 <section class="m-sec"><div class="m-wrap m-narrow2">
   <p class="m-eye">Solution</p><h2>ほかの課題</h2>
   <div class="m-olist"><a href="#sol-knowledge-silo"><span>01</span>属人化をなくす</a><a href="#sol-inquiry-automation"><span>02</span>問い合わせ対応を軽くする</a><a href="#sol-genai-adoption"><span>03</span>生成AIを仕事に根づかせる</a><a href="#sol-customer-engagement"><span>04</span>お客様との接点を強くする</a><a href="#sol-web-leads"><span>05</span>Webからの問い合わせを増やす</a><a href="#sol-security"><span>07</span>安全に使える状態にする</a><a href="#sol-labor-shortage"><span>08</span>人手不足を自動化で補う</a><a href="#sol-system-integration"><span>09</span>システムをつなぎ、二重入力をなくす</a></div>
